@@ -1,0 +1,25 @@
+frame,track,reason,detail
+2,1,overlap,with track 2
+3,1,overlap,with track 2
+4,1,overlap,with track 2
+5,1,overlap,with track 2
+6,1,overlap,with track 2
+7,1,overlap,with track 2
+8,2,ambiguous,best 0.81 vs rival 0.78
+8,1,overlap,with track 2
+9,1,ambiguous,best 0.98 vs rival 0.89
+9,1,overlap,with track 2
+10,1,ambiguous,best 1.00 vs rival 0.90
+10,1,overlap,with track 2
+11,1,ambiguous,best 0.96 vs rival 0.86
+11,1,overlap,with track 2
+12,1,overlap,with track 2
+33,1,ambiguous,best 0.83 vs rival 0.72
+39,1,ambiguous,best 0.83 vs rival 0.71
+41,1,ambiguous,best 0.87 vs rival 0.74
+46,1,ambiguous,best 0.79 vs rival 0.71
+46,7,resumed,after 11 frames unmatched
+48,1,ambiguous,best 0.82 vs rival 0.75
+48,2,ended,unmatched for 31 frames
+87,7,ended,unmatched for 31 frames
+110,8,ended,unmatched for 31 frames

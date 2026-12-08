@@ -1,0 +1,12 @@
+﻿frames,class,description
+全部,track,"【已按用户决定修改，待用户确认，2026-10-18】右侧环形弯内侧的红白路肩（上段和右下段）原被颜色规则分为 runoff_grass，已改为 track。路肩内缘在第 150 帧上手描，用环形弯附近局部拟合的单应变换映射到各帧（全局单应变换在这里偏差 7–140 px）。每帧只有 runoff_grass→track 的变化，约 790–1,300 px。逐帧特写见 review/review_20261018_user_decisions/<帧号>_kerb_closeup_before_after.jpg。本片段只看到这一处红白路肩。"
+全部,track / runoff_grass,【与用户判断不一致，待用户决定】用户 2026-10-18 认为浅灰色砂石带没有被划成赛道（未改动）。但逐像素核对发现，多处砂石带和弯角顶点的浅色砂土被颜色规则分为 track，例如第 150 帧右下环形弯外侧、主直道旁的长条砂石带、左侧弯角顶点。预览中 track 叠加的是灰色，砂石看起来与原图几乎一样，所以不容易看出。证据图：review/review_20261018_user_decisions/gravel_band_check_frame150.jpg（品红 = track，绿 = runoff_grass）。
+150,runoff_grass（应为 track）,"【新发现，未改】黄色赛车车身被颜色规则当成被沥青包围的草地岛，标成 runoff_grass（2,346 px）；按类别口径，车下地面应为 track。"
+375,runoff_grass（应为 track）,"【新发现，未改】环形弯出口路面上一块偏暗的沥青（约 1,118 px，中心约 (1846,698)）被标成 runoff_grass。"
+88,runoff_grass（应为 fixed_scene）,"【新发现，未改】维修墙末端护栏旁的轮胎堆（约 2,255 px，中心约 (785,1046)）被标成 runoff_grass。"
+全部,track / runoff_grass,其余颜色规则边界：彩色标线可能被分到 runoff_grass，阴影边缘有锯齿。被沥青包围的其他草地岛见 review/review_20261018_user_decisions/runoff_islands_inside_track.jpg。
+全部,fixed_scene,森林线、远山、幼树林和天空合为一个多边形（由第 150 帧映射），与地面交界可能偏差。
+"0, 25, 50",pit / fixed_scene / parking_paddock,近处维修楼、维修区、维修墙和左下停车场按第 0 帧手画后映射到 25、50 帧，边缘请核对。
+"88, 375",pit / fixed_scene,近处维修区和维修墙在本帧单独手画（单应变换对近处建筑偏差大）。
+375,uncertain,维修楼旁的树木和围栏。
+全部,pit,维修区范围（维修楼到维修墙之间，含停车的围场边缘）为初判，请确认。

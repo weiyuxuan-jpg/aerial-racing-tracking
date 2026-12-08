@@ -1,0 +1,9 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,cut_orphans
+素材/航拍赛车画面3.mp4,model.onnx,nms,car,0.3,0.5,0.8,4.0,0.25,336,317,255,81,62,0.804,0.759,0.781,0.803,0.82,0.843,1.938,215,0.67,121,0.917,0,,0.0,0.0,0.0,24.0,38.0,6
+素材/航拍赛车画面3.mp4,model.onnx,nms,car_iou03,0.3,0.3,0.8,4.0,0.25,336,317,255,81,62,0.804,0.759,0.781,0.803,0.82,0.843,1.938,215,0.67,121,0.917,0,,,,,,,6
+素材/航拍赛车画面3.mp4,model.onnx,nms,car@0.1,0.1,0.5,0.8,4.0,0.25,336,462,295,41,167,0.639,0.878,0.739,0.803,0.806,0.833,5.219,215,0.819,121,0.983,0,,,,,,,6
+素材/航拍赛车画面3.mp4,model.onnx,nms,car@0.5,0.5,0.5,0.8,4.0,0.25,336,174,160,176,14,0.92,0.476,0.627,0.803,0.848,0.873,0.438,215,0.316,121,0.76,0,,,,,,,6
+素材/航拍赛车画面3.mp4,model.onnx,contained,car,0.3,0.5,0.8,4.0,0.25,336,299,255,81,44,0.853,0.759,0.803,0.826,0.82,0.843,1.375,215,0.67,121,0.917,0,,0.0,0.0,0.0,24.0,20.0,6
+素材/航拍赛车画面3.mp4,model.onnx,contained,car_iou03,0.3,0.3,0.8,4.0,0.25,336,299,255,81,44,0.853,0.759,0.803,0.826,0.82,0.843,1.375,215,0.67,121,0.917,0,,,,,,,6
+素材/航拍赛车画面3.mp4,model.onnx,contained,car@0.1,0.1,0.5,0.8,4.0,0.25,336,425,295,41,130,0.694,0.878,0.775,0.826,0.806,0.833,4.062,215,0.819,121,0.983,0,,,,,,,6
+素材/航拍赛车画面3.mp4,model.onnx,contained,car@0.5,0.5,0.5,0.8,4.0,0.25,336,171,160,176,11,0.936,0.476,0.631,0.826,0.848,0.873,0.344,215,0.316,121,0.76,0,,,,,,,6

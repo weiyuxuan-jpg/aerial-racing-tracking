@@ -1,0 +1,269 @@
+[
+ {
+  "time": "2026-10-23T09:22:40-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 5,
+  "ground": "track band of the reviewed region mask of frame 0",
+  "car_boxes": 22
+ },
+ {
+  "time": "2026-12-07T15:11:27-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 28,
+    "rejected": {
+     "ambiguous": 13,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 96,
+    "matched": 27,
+    "rejected": {
+     "ambiguous": 13,
+     "weak match": 1,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 144,
+    "matched": 27,
+    "rejected": {
+     "ambiguous": 13,
+     "out of view": 1,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 192,
+    "matched": 24,
+    "rejected": {
+     "ambiguous": 14,
+     "out of view": 1,
+     "weak match": 1,
+     "off the homography": 2
+    },
+    "new": 0,
+    "total": 24
+   },
+   {
+    "frame": 240,
+    "matched": 21,
+    "rejected": {
+     "ambiguous": 13,
+     "weak match": 3,
+     "peak at the edge of the search window": 1,
+     "out of view": 1,
+     "off the homography": 3
+    },
+    "new": 0,
+    "total": 21
+   },
+   {
+    "frame": 288,
+    "matched": 22,
+    "rejected": {
+     "ambiguous": 15,
+     "weak match": 2,
+     "out of view": 1,
+     "off the homography": 2
+    },
+    "new": 0,
+    "total": 22
+   },
+   {
+    "frame": 336,
+    "matched": 22,
+    "rejected": {
+     "ambiguous": 14,
+     "weak match": 5,
+     "peak at the edge of the search window": 1
+    },
+    "new": 0,
+    "total": 22
+   },
+   {
+    "frame": 384,
+    "matched": 23,
+    "rejected": {
+     "ambiguous": 12,
+     "weak match": 7
+    },
+    "new": 0,
+    "total": 23
+   },
+   {
+    "frame": 432,
+    "matched": 22,
+    "rejected": {
+     "ambiguous": 14,
+     "weak match": 3,
+     "off the homography": 3
+    },
+    "new": 0,
+    "total": 22
+   },
+   {
+    "frame": 480,
+    "matched": 17,
+    "rejected": {
+     "ambiguous": 16,
+     "weak match": 7,
+     "off the homography": 2
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 528,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 3,
+     "off the homography": 2
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 576,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 16,
+     "weak match": 6
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 624,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 5
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 672,
+    "matched": 19,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 5,
+     "off the homography": 1
+    },
+    "new": 0,
+    "total": 19
+   },
+   {
+    "frame": 720,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 16,
+     "weak match": 5,
+     "peak at the edge of the search window": 1
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 768,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 4
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 816,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 4
+    },
+    "new": 0,
+    "total": 20
+   },
+   {
+    "frame": 864,
+    "matched": 18,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 6
+    },
+    "new": 0,
+    "total": 18
+   },
+   {
+    "frame": 912,
+    "matched": 18,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 6
+    },
+    "new": 0,
+    "total": 18
+   },
+   {
+    "frame": 960,
+    "matched": 19,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 5,
+     "off the homography": 1
+    },
+    "new": 0,
+    "total": 19
+   },
+   {
+    "frame": 1008,
+    "matched": 18,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 5,
+     "off the homography": 1
+    },
+    "new": 0,
+    "total": 18
+   },
+   {
+    "frame": 1056,
+    "matched": 22,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 3
+    },
+    "new": 0,
+    "total": 22
+   },
+   {
+    "frame": 1104,
+    "matched": 22,
+    "rejected": {
+     "ambiguous": 18,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 22
+   }
+  ],
+  "provenance": {
+   "ai_draft": 531,
+   "person": 0
+  }
+ }
+]

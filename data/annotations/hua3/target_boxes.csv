@@ -1,0 +1,69 @@
+frame,t_s,x,y,w,h,visibility,annotator,checked_by,notes
+0,0.000,1641.1,1185.1,86.7,38.2,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+10,0.417,1697.9,1193.6,83.3,35.0,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+20,0.833,1750.2,1198.9,83.0,33.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+30,1.250,1804.7,1200.9,66.2,33.2,partial,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude); light-pole structure hides the nose"
+40,1.667,1873.6,1198.2,71.5,34.2,partial,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude); light-pole structure hides the rear and wing"
+48,2.000,1918.2,1195.4,79.2,32.4,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+50,2.083,1936.3,1192.9,78.8,33.1,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+60,2.500,2027.7,1184.2,78.0,33.7,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+70,2.917,2137.5,1173.3,79.2,33.0,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+80,3.333,2263.0,1159.7,79.3,31.7,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+90,3.750,2400.6,1142.0,74.8,31.0,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+96,4.000,2482.4,1130.3,76.2,30.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+100,4.167,2537.3,1121.9,70.7,31.0,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+110,4.583,2644.7,1107.1,73.3,28.8,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+120,5.000,2722.6,1093.8,70.5,29.5,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+130,5.417,2782.2,1083.8,71.2,28.7,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+140,5.833,2843.7,1073.5,69.2,27.2,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+144,6.000,2869.9,1068.3,69.1,27.2,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",box drawn by Claude from the frame; detector box widened 8 px left to include the wing tip
+150,6.250,2913.2,1061.7,68.4,27.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+160,6.667,2987.4,1049.6,65.6,27.5,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+170,7.083,3066.9,1036.3,67.6,28.1,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+180,7.500,3156.0,1024.0,68.8,26.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+190,7.917,3255.1,1011.0,66.9,25.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+192,8.000,3275.1,1008.7,67.0,25.1,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+200,8.333,3346.9,998.8,69.6,25.1,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+210,8.750,3414.4,985.9,65.6,27.3,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+220,9.167,3462.6,976.4,57.3,24.9,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+230,9.583,3503.0,964.2,69.5,26.2,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+240,10.000,3553.5,954.4,66.0,25.2,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+250,10.417,3615.5,943.7,60.4,23.8,partial,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude); checkered flag covers the lower rear corner"
+260,10.833,3679.5,931.4,70.3,25.6,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+270,11.250,3758.7,921.0,60.4,23.8,full,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)","detector box, checked by eye (Claude)"
+280,11.667,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+288,12.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+290,12.083,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+300,12.500,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+310,12.917,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+320,13.333,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+330,13.750,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+336,14.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+340,14.167,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+350,14.583,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+360,15.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+370,15.417,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+380,15.833,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+384,16.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+390,16.250,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+400,16.667,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+410,17.083,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+420,17.500,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+430,17.917,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+432,18.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+440,18.333,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+450,18.750,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+460,19.167,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+470,19.583,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+480,20.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+490,20.417,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+500,20.833,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+510,21.250,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+520,21.667,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+528,22.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+530,22.083,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+540,22.500,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+550,22.917,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+560,23.333,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+570,23.750,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)
+576,24.000,,,,,not_visible,Claude,"Claude (delegated by Yuxuan Wei, 2026-12-07)",target left the frame at the right edge around frame 275; it is ahead of the pack and does not come back (Claude)

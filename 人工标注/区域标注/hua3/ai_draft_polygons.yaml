@@ -1,0 +1,3141 @@
+# AI DRAFT (Claude), hand-placed polygons drawn per frame from its picture (zoomed grid views
+# and column colour probes for the wall, oval, warm-up lane, grass strips, fences and stands);
+# no segmentation model, no SAM. Painted in order; later shapes cover earlier ones.
+# The polygons reviewed by Yuxuan Wei on 2026-10-17 (car-park exclusion zones) are kept ON TOP
+# of this draft (apply_ai_drafts.py --keep-existing).
+# Status: draft_pending_review. NOT ground truth until a person reviews it.
+frames:
+  0:
+  - label: uncertain
+    note: 'base: lawns / golf course and trees outside the oval, grass slopes and footpaths beyond the inner fence, far left trailers'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees and industrial tanks
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 480.0
+    - - 2600.0
+      - 480.0
+    - - 2200.0
+      - 430.0
+    - - 1200.0
+      - 500.0
+    - - 0.0
+      - 500.0
+  - label: fixed_scene
+    note: white building behind the car park
+    points:
+    - - 1640.0
+      - 540.0
+    - - 2000.0
+      - 540.0
+    - - 2000.0
+      - 660.0
+    - - 1640.0
+      - 660.0
+  - label: parking_paddock
+    note: car park behind the outer wall
+    points:
+    - - 1640.0
+      - 680.0
+    - - 2120.0
+      - 680.0
+    - - 2120.0
+      - 800.0
+    - - 1640.0
+      - 800.0
+  - label: fixed_scene
+    note: suite / media building behind the outer wall
+    points:
+    - - 320.0
+      - 820.0
+    - - 1520.0
+      - 720.0
+    - - 1540.0
+      - 760.0
+    - - 1560.0
+      - 900.0
+    - - 800.0
+      - 1036.0
+    - - 320.0
+      - 1078.0
+  - label: fixed_scene
+    note: large grandstand behind the outer wall
+    points:
+    - - 2120.0
+      - 620.0
+    - - 3840.0
+      - 610.0
+    - - 3840.0
+      - 853.0
+    - - 3200.0
+      - 860.0
+    - - 2400.0
+      - 866.0
+    - - 2120.0
+      - 870.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1100.0
+    - - 800.0
+      - 1036.0
+    - - 1600.0
+      - 904.0
+    - - 2400.0
+      - 866.0
+    - - 3200.0
+      - 860.0
+    - - 3840.0
+      - 853.0
+    - - 3840.0
+      - 862.0
+    - - 3200.0
+      - 868.0
+    - - 2400.0
+      - 874.0
+    - - 1600.0
+      - 914.0
+    - - 800.0
+      - 1046.0
+    - - 0.0
+      - 1130.0
+  - label: track
+    note: oval (dark asphalt)
+    points:
+    - - 0.0
+      - 1130.0
+    - - 800.0
+      - 1046.0
+    - - 1600.0
+      - 914.0
+    - - 2400.0
+      - 874.0
+    - - 3200.0
+      - 868.0
+    - - 3840.0
+      - 862.0
+    - - 3840.0
+      - 1006.0
+    - - 3200.0
+      - 992.0
+    - - 2400.0
+      - 969.0
+    - - 1600.0
+      - 1022.0
+    - - 800.0
+      - 1111.0
+    - - 0.0
+      - 1228.0
+  - label: runoff_grass
+    note: thin grass strip between the oval and the warm-up lane
+    points:
+    - - 0.0
+      - 1228.0
+    - - 800.0
+      - 1111.0
+    - - 1600.0
+      - 1022.0
+    - - 2400.0
+      - 969.0
+    - - 3200.0
+      - 992.0
+    - - 3840.0
+      - 1006.0
+    - - 3840.0
+      - 1007.0
+    - - 3200.0
+      - 993.0
+    - - 2400.0
+      - 984.0
+    - - 1600.0
+      - 1040.0
+    - - 800.0
+      - 1136.0
+    - - 0.0
+      - 1242.0
+  - label: track
+    note: warm-up lane (merges with the second lane on the right)
+    points:
+    - - 0.0
+      - 1242.0
+    - - 800.0
+      - 1136.0
+    - - 1600.0
+      - 1040.0
+    - - 2400.0
+      - 984.0
+    - - 3200.0
+      - 993.0
+    - - 3840.0
+      - 1007.0
+    - - 3840.0
+      - 1034.0
+    - - 3200.0
+      - 1031.0
+    - - 2400.0
+      - 1014.0
+    - - 1600.0
+      - 1070.0
+    - - 800.0
+      - 1171.0
+    - - 0.0
+      - 1279.0
+  - label: runoff_grass
+    note: grass between the warm-up lane and the second lane (tapers out at x ~2800)
+    points:
+    - - 0.0
+      - 1279.0
+    - - 800.0
+      - 1171.0
+    - - 1600.0
+      - 1070.0
+    - - 2400.0
+      - 1014.0
+    - - 3200.0
+      - 1031.0
+    - - 3840.0
+      - 1034.0
+    - - 3840.0
+      - 1034.0
+    - - 3200.0
+      - 1031.0
+    - - 2400.0
+      - 1086.0
+    - - 1600.0
+      - 1210.0
+    - - 800.0
+      - 1316.0
+    - - 0.0
+      - 1443.0
+  - label: track
+    note: second lane with the cars
+    points:
+    - - 0.0
+      - 1443.0
+    - - 800.0
+      - 1316.0
+    - - 1600.0
+      - 1210.0
+    - - 2400.0
+      - 1086.0
+    - - 3200.0
+      - 1031.0
+    - - 3840.0
+      - 1034.0
+    - - 3840.0
+      - 1036.0
+    - - 3200.0
+      - 1066.0
+    - - 2400.0
+      - 1165.0
+    - - 1600.0
+      - 1297.0
+    - - 800.0
+      - 1428.0
+    - - 0.0
+      - 1560.0
+  - label: runoff_grass
+    note: grass between the second lane and the inner fence
+    points:
+    - - 0.0
+      - 1560.0
+    - - 800.0
+      - 1428.0
+    - - 1600.0
+      - 1297.0
+    - - 2400.0
+      - 1165.0
+    - - 3200.0
+      - 1066.0
+    - - 3840.0
+      - 1036.0
+    - - 3840.0
+      - 1058.0
+    - - 3200.0
+      - 1100.0
+    - - 2400.0
+      - 1207.0
+    - - 1600.0
+      - 1326.0
+    - - 800.0
+      - 1450.0
+    - - 0.0
+      - 1576.0
+  - label: fixed_scene
+    note: inner fence / barrier
+    points:
+    - - 0.0
+      - 1576.0
+    - - 800.0
+      - 1450.0
+    - - 1600.0
+      - 1326.0
+    - - 2400.0
+      - 1207.0
+    - - 3200.0
+      - 1100.0
+    - - 3840.0
+      - 1058.0
+    - - 3840.0
+      - 1073.0
+    - - 3200.0
+      - 1113.0
+    - - 2400.0
+      - 1216.0
+    - - 1600.0
+      - 1341.0
+    - - 800.0
+      - 1475.0
+    - - 0.0
+      - 1600.0
+  - label: parking_paddock
+    note: car parks and service roads (bottom)
+    points:
+    - - 0.0
+      - 1900.0
+    - - 1220.0
+      - 1760.0
+    - - 1300.0
+      - 1880.0
+    - - 1800.0
+      - 1870.0
+    - - 1800.0
+      - 1660.0
+    - - 2320.0
+      - 1650.0
+    - - 2700.0
+      - 1560.0
+    - - 2700.0
+      - 1400.0
+    - - 3840.0
+      - 1360.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: long garage building (bottom left)
+    points:
+    - - 0.0
+      - 1720.0
+    - - 1120.0
+      - 1600.0
+    - - 1220.0
+      - 1680.0
+    - - 1200.0
+      - 1780.0
+    - - 0.0
+      - 1900.0
+  - label: fixed_scene
+    note: trees around the screen
+    points:
+    - - 1280.0
+      - 1480.0
+    - - 1800.0
+      - 1480.0
+    - - 1800.0
+      - 1860.0
+    - - 1280.0
+      - 1860.0
+  - label: fixed_scene
+    note: Gainbridge screen and pole
+    points:
+    - - 1610.0
+      - 1240.0
+    - - 1940.0
+      - 1240.0
+    - - 1940.0
+      - 1440.0
+    - - 1800.0
+      - 1440.0
+    - - 1800.0
+      - 1600.0
+    - - 1750.0
+      - 1600.0
+    - - 1750.0
+      - 1440.0
+    - - 1610.0
+      - 1440.0
+  - label: fixed_scene
+    note: fenced equipment enclosure
+    points:
+    - - 1800.0
+      - 1450.0
+    - - 2320.0
+      - 1450.0
+    - - 2320.0
+      - 1650.0
+    - - 1800.0
+      - 1650.0
+  - label: fixed_scene
+    note: shed
+    points:
+    - - 2530.0
+      - 1410.0
+    - - 2720.0
+      - 1410.0
+    - - 2720.0
+      - 1550.0
+    - - 2530.0
+      - 1550.0
+  - label: fixed_scene
+    note: building (right)
+    points:
+    - - 3280.0
+      - 1240.0
+    - - 3580.0
+      - 1240.0
+    - - 3580.0
+      - 1380.0
+    - - 3280.0
+      - 1380.0
+  - label: fixed_scene
+    note: small hut (right)
+    points:
+    - - 3640.0
+      - 1250.0
+    - - 3730.0
+      - 1250.0
+    - - 3730.0
+      - 1340.0
+    - - 3640.0
+      - 1340.0
+  48:
+  - label: uncertain
+    note: 'base: lawns / golf course and trees outside the oval, grass slopes and footpaths beyond the inner fence'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees, industrial tanks and water tower
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 500.0
+    - - 2600.0
+      - 500.0
+    - - 1700.0
+      - 470.0
+    - - 1100.0
+      - 420.0
+    - - 600.0
+      - 440.0
+    - - 0.0
+      - 480.0
+  - label: fixed_scene
+    note: white building behind the car park
+    points:
+    - - 1120.0
+      - 560.0
+    - - 1520.0
+      - 560.0
+    - - 1520.0
+      - 690.0
+    - - 1120.0
+      - 690.0
+  - label: parking_paddock
+    note: car park behind the outer wall
+    points:
+    - - 1200.0
+      - 690.0
+    - - 1740.0
+      - 690.0
+    - - 1740.0
+      - 830.0
+    - - 1200.0
+      - 830.0
+  - label: fixed_scene
+    note: suite / media building behind the outer wall
+    points:
+    - - 0.0
+      - 900.0
+    - - 1080.0
+      - 780.0
+    - - 1120.0
+      - 800.0
+    - - 1120.0
+      - 1000.0
+    - - 800.0
+      - 1036.0
+    - - 0.0
+      - 1165.0
+  - label: fixed_scene
+    note: large grandstand behind the outer wall
+    points:
+    - - 1720.0
+      - 660.0
+    - - 3680.0
+      - 660.0
+    - - 3690.0
+      - 885.0
+    - - 3200.0
+      - 887.0
+    - - 2400.0
+      - 900.0
+    - - 1720.0
+      - 940.0
+  - label: fixed_scene
+    note: small grandstand (right edge)
+    points:
+    - - 3740.0
+      - 780.0
+    - - 3840.0
+      - 780.0
+    - - 3840.0
+      - 893.0
+    - - 3740.0
+      - 893.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1165.0
+    - - 800.0
+      - 1036.0
+    - - 1600.0
+      - 948.0
+    - - 2400.0
+      - 900.0
+    - - 3200.0
+      - 887.0
+    - - 3840.0
+      - 895.0
+    - - 3840.0
+      - 911.0
+    - - 3200.0
+      - 900.0
+    - - 2400.0
+      - 912.0
+    - - 1600.0
+      - 962.0
+    - - 800.0
+      - 1056.0
+    - - 0.0
+      - 1190.0
+  - label: track
+    note: oval (dark asphalt)
+    points:
+    - - 0.0
+      - 1190.0
+    - - 800.0
+      - 1056.0
+    - - 1600.0
+      - 962.0
+    - - 2400.0
+      - 912.0
+    - - 3200.0
+      - 900.0
+    - - 3840.0
+      - 911.0
+    - - 3840.0
+      - 1012.0
+    - - 3200.0
+      - 1033.0
+    - - 2400.0
+      - 1010.0
+    - - 1600.0
+      - 1068.0
+    - - 800.0
+      - 1160.0
+    - - 0.0
+      - 1288.0
+  - label: runoff_grass
+    note: thin grass strip between the oval and the warm-up lane
+    points:
+    - - 0.0
+      - 1288.0
+    - - 800.0
+      - 1160.0
+    - - 1600.0
+      - 1068.0
+    - - 2400.0
+      - 1010.0
+    - - 3200.0
+      - 1033.0
+    - - 3840.0
+      - 1012.0
+    - - 3840.0
+      - 1013.0
+    - - 3200.0
+      - 1034.0
+    - - 2400.0
+      - 1029.0
+    - - 1600.0
+      - 1088.0
+    - - 800.0
+      - 1192.0
+    - - 0.0
+      - 1322.0
+  - label: track
+    note: warm-up lane (merges with the second lane on the right)
+    points:
+    - - 0.0
+      - 1322.0
+    - - 800.0
+      - 1192.0
+    - - 1600.0
+      - 1088.0
+    - - 2400.0
+      - 1029.0
+    - - 3200.0
+      - 1034.0
+    - - 3840.0
+      - 1013.0
+    - - 3840.0
+      - 1025.0
+    - - 3200.0
+      - 1048.0
+    - - 2400.0
+      - 1058.0
+    - - 1600.0
+      - 1122.0
+    - - 800.0
+      - 1230.0
+    - - 0.0
+      - 1365.0
+  - label: runoff_grass
+    note: grass between the warm-up lane and the second lane
+    points:
+    - - 0.0
+      - 1365.0
+    - - 800.0
+      - 1230.0
+    - - 1600.0
+      - 1122.0
+    - - 2400.0
+      - 1058.0
+    - - 3200.0
+      - 1048.0
+    - - 3840.0
+      - 1025.0
+    - - 3840.0
+      - 1025.0
+    - - 3200.0
+      - 1048.0
+    - - 2400.0
+      - 1115.0
+    - - 1600.0
+      - 1268.0
+    - - 800.0
+      - 1426.0
+    - - 0.0
+      - 1575.0
+  - label: track
+    note: second lane with the cars
+    points:
+    - - 0.0
+      - 1575.0
+    - - 800.0
+      - 1426.0
+    - - 1600.0
+      - 1268.0
+    - - 2400.0
+      - 1115.0
+    - - 3200.0
+      - 1048.0
+    - - 3840.0
+      - 1025.0
+    - - 3840.0
+      - 1071.0
+    - - 3200.0
+      - 1100.0
+    - - 2400.0
+      - 1207.0
+    - - 1600.0
+      - 1373.0
+    - - 800.0
+      - 1559.0
+    - - 0.0
+      - 1705.0
+  - label: runoff_grass
+    note: grass between the second lane and the inner fence
+    points:
+    - - 0.0
+      - 1705.0
+    - - 800.0
+      - 1559.0
+    - - 1600.0
+      - 1373.0
+    - - 2400.0
+      - 1207.0
+    - - 3200.0
+      - 1100.0
+    - - 3840.0
+      - 1071.0
+    - - 3840.0
+      - 1078.0
+    - - 3200.0
+      - 1138.0
+    - - 2400.0
+      - 1255.0
+    - - 1600.0
+      - 1424.0
+    - - 800.0
+      - 1592.0
+    - - 0.0
+      - 1750.0
+  - label: fixed_scene
+    note: inner fence / barrier
+    points:
+    - - 0.0
+      - 1750.0
+    - - 800.0
+      - 1592.0
+    - - 1600.0
+      - 1424.0
+    - - 2400.0
+      - 1255.0
+    - - 3200.0
+      - 1138.0
+    - - 3840.0
+      - 1078.0
+    - - 3840.0
+      - 1100.0
+    - - 3200.0
+      - 1150.0
+    - - 2400.0
+      - 1265.0
+    - - 1600.0
+      - 1438.0
+    - - 800.0
+      - 1619.0
+    - - 0.0
+      - 1778.0
+  - label: parking_paddock
+    note: car parks and service roads (bottom right)
+    points:
+    - - 1660.0
+      - 2160.0
+    - - 1660.0
+      - 1900.0
+    - - 2160.0
+      - 1880.0
+    - - 2600.0
+      - 1680.0
+    - - 3200.0
+      - 1480.0
+    - - 3840.0
+      - 1440.0
+    - - 3840.0
+      - 2160.0
+  - label: fixed_scene
+    note: long garage building (bottom left)
+    points:
+    - - 0.0
+      - 1960.0
+    - - 800.0
+      - 1880.0
+    - - 930.0
+      - 1960.0
+    - - 900.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: trees around the screen
+    points:
+    - - 1020.0
+      - 1720.0
+    - - 1660.0
+      - 1720.0
+    - - 1660.0
+      - 2160.0
+    - - 1020.0
+      - 2160.0
+  - label: fixed_scene
+    note: Gainbridge screen and pole
+    points:
+    - - 1360.0
+      - 1430.0
+    - - 1730.0
+      - 1430.0
+    - - 1730.0
+      - 1660.0
+    - - 1580.0
+      - 1660.0
+    - - 1580.0
+      - 1800.0
+    - - 1530.0
+      - 1800.0
+    - - 1530.0
+      - 1660.0
+    - - 1360.0
+      - 1660.0
+  - label: fixed_scene
+    note: fenced equipment enclosure
+    points:
+    - - 1600.0
+      - 1660.0
+    - - 2160.0
+      - 1660.0
+    - - 2160.0
+      - 1890.0
+    - - 1600.0
+      - 1890.0
+  - label: fixed_scene
+    note: shed
+    points:
+    - - 2380.0
+      - 1580.0
+    - - 2600.0
+      - 1580.0
+    - - 2600.0
+      - 1740.0
+    - - 2380.0
+      - 1740.0
+  - label: fixed_scene
+    note: building (right)
+    points:
+    - - 3120.0
+      - 1340.0
+    - - 3460.0
+      - 1340.0
+    - - 3460.0
+      - 1480.0
+    - - 3120.0
+      - 1480.0
+  - label: fixed_scene
+    note: small hut (right)
+    points:
+    - - 3500.0
+      - 1340.0
+    - - 3600.0
+      - 1340.0
+    - - 3600.0
+      - 1440.0
+    - - 3500.0
+      - 1440.0
+  132:
+  - label: uncertain
+    note: 'base: lawns, trees and roads outside the oval, a lot with trucks (top right), the grass inside the inner fence'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees, industrial tanks, water tower and buildings
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 560.0
+    - - 3300.0
+      - 560.0
+    - - 2600.0
+      - 480.0
+    - - 0.0
+      - 480.0
+  - label: fixed_scene
+    note: white building (upper left)
+    points:
+    - - 100.0
+      - 620.0
+    - - 780.0
+      - 620.0
+    - - 780.0
+      - 770.0
+    - - 100.0
+      - 770.0
+  - label: parking_paddock
+    note: car park behind the outer wall
+    points:
+    - - 280.0
+      - 760.0
+    - - 960.0
+      - 760.0
+    - - 960.0
+      - 1000.0
+    - - 280.0
+      - 1000.0
+  - label: fixed_scene
+    note: suite / media building (left edge)
+    points:
+    - - 0.0
+      - 930.0
+    - - 300.0
+      - 930.0
+    - - 300.0
+      - 1235.0
+    - - 0.0
+      - 1235.0
+  - label: fixed_scene
+    note: large grandstand behind the outer wall
+    points:
+    - - 940.0
+      - 700.0
+    - - 2900.0
+      - 660.0
+    - - 3040.0
+      - 900.0
+    - - 2400.0
+      - 925.0
+    - - 1600.0
+      - 985.0
+    - - 1000.0
+      - 1030.0
+    - - 940.0
+      - 1040.0
+  - label: fixed_scene
+    note: second grandstand (right)
+    points:
+    - - 3080.0
+      - 780.0
+    - - 3840.0
+      - 780.0
+    - - 3840.0
+      - 893.0
+    - - 3200.0
+      - 895.0
+    - - 3080.0
+      - 898.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1235.0
+    - - 800.0
+      - 1095.0
+    - - 1600.0
+      - 985.0
+    - - 2400.0
+      - 925.0
+    - - 3200.0
+      - 895.0
+    - - 3840.0
+      - 893.0
+    - - 3840.0
+      - 914.0
+    - - 3200.0
+      - 916.0
+    - - 2400.0
+      - 948.0
+    - - 1600.0
+      - 1017.0
+    - - 800.0
+      - 1129.0
+    - - 0.0
+      - 1325.0
+  - label: track
+    note: oval (dark asphalt)
+    points:
+    - - 0.0
+      - 1325.0
+    - - 800.0
+      - 1129.0
+    - - 1600.0
+      - 1017.0
+    - - 2400.0
+      - 948.0
+    - - 3200.0
+      - 916.0
+    - - 3840.0
+      - 914.0
+    - - 3840.0
+      - 1007.0
+    - - 3200.0
+      - 1028.0
+    - - 2400.0
+      - 1106.0
+    - - 1600.0
+      - 1140.0
+    - - 800.0
+      - 1265.0
+    - - 0.0
+      - 1429.0
+  - label: runoff_grass
+    note: thin grass strip between the oval and the warm-up lane
+    points:
+    - - 0.0
+      - 1429.0
+    - - 800.0
+      - 1265.0
+    - - 1600.0
+      - 1140.0
+    - - 2400.0
+      - 1106.0
+    - - 3200.0
+      - 1028.0
+    - - 3840.0
+      - 1007.0
+    - - 3840.0
+      - 1008.0
+    - - 3200.0
+      - 1029.0
+    - - 2400.0
+      - 1110.0
+    - - 1600.0
+      - 1163.0
+    - - 800.0
+      - 1300.0
+    - - 0.0
+      - 1476.0
+  - label: track
+    note: warm-up lane (merges with the second lane on the right)
+    points:
+    - - 0.0
+      - 1476.0
+    - - 800.0
+      - 1300.0
+    - - 1600.0
+      - 1163.0
+    - - 2400.0
+      - 1110.0
+    - - 3200.0
+      - 1029.0
+    - - 3840.0
+      - 1008.0
+    - - 3840.0
+      - 1019.0
+    - - 3200.0
+      - 1058.0
+    - - 2400.0
+      - 1112.0
+    - - 1600.0
+      - 1236.0
+    - - 800.0
+      - 1350.0
+    - - 0.0
+      - 1534.0
+  - label: runoff_grass
+    note: grass between the warm-up lane and the second lane
+    points:
+    - - 0.0
+      - 1534.0
+    - - 800.0
+      - 1350.0
+    - - 1600.0
+      - 1236.0
+    - - 2400.0
+      - 1112.0
+    - - 3200.0
+      - 1058.0
+    - - 3840.0
+      - 1019.0
+    - - 3840.0
+      - 1019.0
+    - - 3200.0
+      - 1058.0
+    - - 2400.0
+      - 1112.0
+    - - 1600.0
+      - 1330.0
+    - - 800.0
+      - 1614.0
+    - - 0.0
+      - 1878.0
+  - label: track
+    note: second lane with the cars (incl. the blue / white kerb)
+    points:
+    - - 0.0
+      - 1878.0
+    - - 800.0
+      - 1614.0
+    - - 1600.0
+      - 1330.0
+    - - 2400.0
+      - 1112.0
+    - - 3200.0
+      - 1058.0
+    - - 3840.0
+      - 1019.0
+    - - 3840.0
+      - 1073.0
+    - - 3200.0
+      - 1100.0
+    - - 2400.0
+      - 1226.0
+    - - 1600.0
+      - 1495.0
+    - - 800.0
+      - 1805.0
+    - - 0.0
+      - 2097.0
+  - label: runoff_grass
+    note: grass between the second lane and the inner fence
+    points:
+    - - 0.0
+      - 2097.0
+    - - 800.0
+      - 1805.0
+    - - 1600.0
+      - 1495.0
+    - - 2400.0
+      - 1226.0
+    - - 3200.0
+      - 1100.0
+    - - 3840.0
+      - 1073.0
+    - - 3840.0
+      - 1075.0
+    - - 3200.0
+      - 1121.0
+    - - 2400.0
+      - 1296.0
+    - - 1600.0
+      - 1590.0
+    - - 800.0
+      - 1908.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: inner fence / barrier
+    points:
+    - - 0.0
+      - 2160.0
+    - - 800.0
+      - 1908.0
+    - - 1600.0
+      - 1590.0
+    - - 2400.0
+      - 1296.0
+    - - 3200.0
+      - 1121.0
+    - - 3840.0
+      - 1075.0
+    - - 3840.0
+      - 1090.0
+    - - 3200.0
+      - 1132.0
+    - - 2400.0
+      - 1307.0
+    - - 1600.0
+      - 1607.0
+    - - 800.0
+      - 1932.0
+    - - 0.0
+      - 2160.0
+  - label: parking_paddock
+    note: service road and car park (bottom right)
+    points:
+    - - 2480.0
+      - 2160.0
+    - - 2600.0
+      - 2060.0
+    - - 3000.0
+      - 1840.0
+    - - 3400.0
+      - 1660.0
+    - - 3840.0
+      - 1460.0
+    - - 3840.0
+      - 2160.0
+  - label: fixed_scene
+    note: Gainbridge screen
+    points:
+    - - 1280.0
+      - 1860.0
+    - - 1770.0
+      - 1860.0
+    - - 1770.0
+      - 2160.0
+    - - 1280.0
+      - 2160.0
+  - label: fixed_scene
+    note: light pole
+    points:
+    - - 1810.0
+      - 1580.0
+    - - 1900.0
+      - 1580.0
+    - - 1900.0
+      - 2160.0
+    - - 1810.0
+      - 2160.0
+  - label: fixed_scene
+    note: building (right)
+    points:
+    - - 2880.0
+      - 1480.0
+    - - 3300.0
+      - 1480.0
+    - - 3300.0
+      - 1640.0
+    - - 2880.0
+      - 1640.0
+  - label: fixed_scene
+    note: small hut (right)
+    points:
+    - - 3310.0
+      - 1450.0
+    - - 3410.0
+      - 1450.0
+    - - 3410.0
+      - 1550.0
+    - - 3310.0
+      - 1550.0
+  - label: fixed_scene
+    note: shed (bottom)
+    points:
+    - - 2360.0
+      - 1900.0
+    - - 2630.0
+      - 1900.0
+    - - 2630.0
+      - 2080.0
+    - - 2360.0
+      - 2080.0
+  288:
+  - label: uncertain
+    note: 'base: car park / lawns outside the stands, the grass and structures inside the oval beyond the inner fence (right), the grey structure
+      by the pit exit'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees, buildings and water towers
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 500.0
+    - - 2000.0
+      - 450.0
+    - - 900.0
+      - 460.0
+    - - 0.0
+      - 520.0
+  - label: parking_paddock
+    note: large paved car park with trees behind the stands
+    points:
+    - - 880.0
+      - 500.0
+    - - 3500.0
+      - 480.0
+    - - 3500.0
+      - 600.0
+    - - 3460.0
+      - 600.0
+    - - 3540.0
+      - 750.0
+    - - 2800.0
+      - 770.0
+    - - 2720.0
+      - 800.0
+    - - 1930.0
+      - 820.0
+    - - 1660.0
+      - 730.0
+    - - 1000.0
+      - 760.0
+    - - 880.0
+      - 700.0
+  - label: fixed_scene
+    note: big grandstand (left)
+    points:
+    - - 0.0
+      - 960.0
+    - - 360.0
+      - 860.0
+    - - 1000.0
+      - 760.0
+    - - 1660.0
+      - 730.0
+    - - 1920.0
+      - 940.0
+    - - 1900.0
+      - 990.0
+    - - 1800.0
+      - 1005.0
+    - - 1200.0
+      - 1150.0
+    - - 600.0
+      - 1293.0
+    - - 100.0
+      - 1455.0
+    - - 0.0
+      - 1480.0
+  - label: fixed_scene
+    note: middle grandstand
+    points:
+    - - 1930.0
+      - 820.0
+    - - 2720.0
+      - 800.0
+    - - 2740.0
+      - 895.0
+    - - 2400.0
+      - 925.0
+    - - 1930.0
+      - 995.0
+  - label: fixed_scene
+    note: right grandstand
+    points:
+    - - 2800.0
+      - 770.0
+    - - 3540.0
+      - 750.0
+    - - 3560.0
+      - 860.0
+    - - 3000.0
+      - 862.0
+    - - 2800.0
+      - 875.0
+  - label: fixed_scene
+    note: far right grandstand
+    points:
+    - - 3460.0
+      - 600.0
+    - - 3840.0
+      - 600.0
+    - - 3840.0
+      - 866.0
+    - - 3560.0
+      - 860.0
+    - - 3540.0
+      - 750.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1480.0
+    - - 100.0
+      - 1455.0
+    - - 600.0
+      - 1293.0
+    - - 1200.0
+      - 1150.0
+    - - 1800.0
+      - 1005.0
+    - - 2400.0
+      - 925.0
+    - - 3000.0
+      - 862.0
+    - - 3400.0
+      - 863.0
+    - - 3840.0
+      - 866.0
+    - - 3840.0
+      - 880.0
+    - - 3400.0
+      - 877.0
+    - - 3000.0
+      - 890.0
+    - - 2400.0
+      - 946.0
+    - - 1800.0
+      - 1036.0
+    - - 1200.0
+      - 1180.0
+    - - 600.0
+      - 1326.0
+    - - 100.0
+      - 1490.0
+    - - 0.0
+      - 1490.0
+  - label: track
+    note: oval, warm-up lane and road course (incl. the blue / white kerb)
+    points:
+    - - 0.0
+      - 1490.0
+    - - 100.0
+      - 1490.0
+    - - 600.0
+      - 1326.0
+    - - 1200.0
+      - 1180.0
+    - - 1800.0
+      - 1036.0
+    - - 2400.0
+      - 946.0
+    - - 3000.0
+      - 890.0
+    - - 3400.0
+      - 877.0
+    - - 3840.0
+      - 880.0
+    - - 3840.0
+      - 1013.0
+    - - 3400.0
+      - 1032.0
+    - - 3000.0
+      - 1055.0
+    - - 2830.0
+      - 1100.0
+    - - 2375.0
+      - 1200.0
+    - - 2112.0
+      - 1300.0
+    - - 1770.0
+      - 1500.0
+    - - 1565.0
+      - 1700.0
+    - - 1420.0
+      - 1900.0
+    - - 1328.0
+      - 2100.0
+    - - 1310.0
+      - 2160.0
+    - - 790.0
+      - 2160.0
+    - - 820.0
+      - 2100.0
+    - - 961.0
+      - 1900.0
+    - - 1134.0
+      - 1700.0
+    - - 1279.0
+      - 1500.0
+    - - 1340.0
+      - 1420.0
+    - - 1200.0
+      - 1462.0
+    - - 1074.0
+      - 1500.0
+    - - 600.0
+      - 1710.0
+    - - 300.0
+      - 1856.0
+    - - 100.0
+      - 1970.0
+    - - 0.0
+      - 1975.0
+  - label: runoff_grass
+    note: thin grass strip between the oval and the warm-up lane
+    points:
+    - - 0.0
+      - 1772.0
+    - - 100.0
+      - 1767.0
+    - - 300.0
+      - 1694.0
+    - - 600.0
+      - 1556.0
+    - - 763.0
+      - 1500.0
+    - - 1200.0
+      - 1345.0
+    - - 1374.0
+      - 1300.0
+    - - 1410.0
+      - 1288.0
+    - - 1392.0
+      - 1300.0
+    - - 1200.0
+      - 1385.0
+    - - 875.0
+      - 1500.0
+    - - 600.0
+      - 1612.0
+    - - 300.0
+      - 1747.0
+    - - 100.0
+      - 1838.0
+    - - 0.0
+      - 1842.0
+  - label: runoff_grass
+    note: grass wedge between the warm-up lane and the road course (bottom left)
+    points:
+    - - 0.0
+      - 1975.0
+    - - 100.0
+      - 1970.0
+    - - 300.0
+      - 1856.0
+    - - 600.0
+      - 1710.0
+    - - 1074.0
+      - 1500.0
+    - - 1200.0
+      - 1462.0
+    - - 1340.0
+      - 1420.0
+    - - 1340.0
+      - 1420.0
+    - - 1279.0
+      - 1500.0
+    - - 1134.0
+      - 1700.0
+    - - 961.0
+      - 1900.0
+    - - 820.0
+      - 2100.0
+    - - 790.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: runoff_grass
+    note: grass between the road course's kerb and the inner fence
+    points:
+    - - 3000.0
+      - 1055.0
+    - - 2830.0
+      - 1100.0
+    - - 2375.0
+      - 1200.0
+    - - 2112.0
+      - 1300.0
+    - - 1770.0
+      - 1500.0
+    - - 1565.0
+      - 1700.0
+    - - 1420.0
+      - 1900.0
+    - - 1328.0
+      - 2100.0
+    - - 1310.0
+      - 2160.0
+    - - 1666.0
+      - 2160.0
+    - - 1676.0
+      - 2100.0
+    - - 1749.0
+      - 1900.0
+    - - 1859.0
+      - 1700.0
+    - - 2048.0
+      - 1500.0
+    - - 2327.0
+      - 1300.0
+    - - 2486.0
+      - 1200.0
+    - - 2650.0
+      - 1130.0
+    - - 3000.0
+      - 1062.0
+  - label: fixed_scene
+    note: inner fence / barrier
+    points:
+    - - 3000.0
+      - 1062.0
+    - - 2650.0
+      - 1130.0
+    - - 2486.0
+      - 1200.0
+    - - 2327.0
+      - 1300.0
+    - - 2048.0
+      - 1500.0
+    - - 1859.0
+      - 1700.0
+    - - 1749.0
+      - 1900.0
+    - - 1676.0
+      - 2100.0
+    - - 1666.0
+      - 2160.0
+    - - 1695.0
+      - 2160.0
+    - - 1705.0
+      - 2110.0
+    - - 1769.0
+      - 1910.0
+    - - 1876.0
+      - 1710.0
+    - - 2066.0
+      - 1510.0
+    - - 2341.0
+      - 1310.0
+    - - 2509.0
+      - 1210.0
+    - - 2665.0
+      - 1140.0
+    - - 3010.0
+      - 1070.0
+  - label: parking_paddock
+    note: service road (right)
+    points:
+    - - 3480.0
+      - 1200.0
+    - - 3700.0
+      - 1200.0
+    - - 3840.0
+      - 1320.0
+    - - 3840.0
+      - 2160.0
+    - - 3580.0
+      - 2160.0
+    - - 3520.0
+      - 1600.0
+  - label: parking_paddock
+    note: paved area and parking lines by the building
+    points:
+    - - 3300.0
+      - 1800.0
+    - - 3560.0
+      - 1800.0
+    - - 3580.0
+      - 2160.0
+    - - 3300.0
+      - 2160.0
+  - label: fixed_scene
+    note: building (bottom right)
+    points:
+    - - 3060.0
+      - 1660.0
+    - - 3460.0
+      - 1660.0
+    - - 3460.0
+      - 1950.0
+    - - 3060.0
+      - 1950.0
+  432:
+  - label: uncertain
+    note: 'base: lawns and lots outside the stands, the infield beyond the inner barriers (grass, roads, structures)'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees and industrial buildings
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 500.0
+    - - 2200.0
+      - 500.0
+    - - 1600.0
+      - 460.0
+    - - 1000.0
+      - 520.0
+    - - 0.0
+      - 560.0
+  - label: parking_paddock
+    note: large paved car park with trees (left, behind the stands)
+    points:
+    - - 0.0
+      - 600.0
+    - - 1550.0
+      - 560.0
+    - - 1600.0
+      - 700.0
+    - - 1560.0
+      - 910.0
+    - - 840.0
+      - 1060.0
+    - - 480.0
+      - 970.0
+    - - 0.0
+      - 1120.0
+  - label: fixed_scene
+    note: long low building in the car park
+    points:
+    - - 1000.0
+      - 510.0
+    - - 1560.0
+      - 510.0
+    - - 1560.0
+      - 600.0
+    - - 1000.0
+      - 600.0
+  - label: fixed_scene
+    note: building beside the car park
+    points:
+    - - 1640.0
+      - 660.0
+    - - 2060.0
+      - 660.0
+    - - 2060.0
+      - 750.0
+    - - 1640.0
+      - 750.0
+  - label: fixed_scene
+    note: big grandstand (left)
+    points:
+    - - 0.0
+      - 1120.0
+    - - 480.0
+      - 970.0
+    - - 940.0
+      - 1270.0
+    - - 800.0
+      - 1349.0
+    - - 200.0
+      - 1665.0
+    - - 0.0
+      - 1770.0
+  - label: fixed_scene
+    note: second grandstand
+    points:
+    - - 840.0
+      - 1060.0
+    - - 1560.0
+      - 910.0
+    - - 1720.0
+      - 1000.0
+    - - 1720.0
+      - 1010.0
+    - - 1400.0
+      - 1119.0
+    - - 1200.0
+      - 1180.0
+    - - 940.0
+      - 1280.0
+  - label: fixed_scene
+    note: third grandstand
+    points:
+    - - 1700.0
+      - 840.0
+    - - 2360.0
+      - 810.0
+    - - 2400.0
+      - 905.0
+    - - 2000.0
+      - 965.0
+    - - 1740.0
+      - 1005.0
+  - label: fixed_scene
+    note: large grandstand (centre right)
+    points:
+    - - 2220.0
+      - 620.0
+    - - 3060.0
+      - 600.0
+    - - 3280.0
+      - 780.0
+    - - 3280.0
+      - 830.0
+    - - 2480.0
+      - 890.0
+    - - 2240.0
+      - 700.0
+  - label: fixed_scene
+    note: grandstand (right edge)
+    points:
+    - - 3400.0
+      - 540.0
+    - - 3840.0
+      - 520.0
+    - - 3840.0
+      - 760.0
+    - - 3520.0
+      - 770.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1770.0
+    - - 200.0
+      - 1665.0
+    - - 800.0
+      - 1349.0
+    - - 1400.0
+      - 1119.0
+    - - 2000.0
+      - 965.0
+    - - 2600.0
+      - 885.0
+    - - 3200.0
+      - 824.0
+    - - 3840.0
+      - 802.0
+    - - 3840.0
+      - 822.0
+    - - 3200.0
+      - 840.0
+    - - 2600.0
+      - 902.0
+    - - 2000.0
+      - 983.0
+    - - 1400.0
+      - 1147.0
+    - - 800.0
+      - 1381.0
+    - - 200.0
+      - 1712.0
+    - - 0.0
+      - 1818.0
+  - label: track
+    note: oval, warm-up lane and road course (incl. the blue / white kerb)
+    points:
+    - - 0.0
+      - 1818.0
+    - - 200.0
+      - 1712.0
+    - - 800.0
+      - 1381.0
+    - - 1400.0
+      - 1147.0
+    - - 2000.0
+      - 983.0
+    - - 2600.0
+      - 902.0
+    - - 3200.0
+      - 840.0
+    - - 3840.0
+      - 822.0
+    - - 3840.0
+      - 885.0
+    - - 3800.0
+      - 888.0
+    - - 3200.0
+      - 970.0
+    - - 2600.0
+      - 1085.0
+    - - 2200.0
+      - 1150.0
+    - - 2128.0
+      - 1200.0
+    - - 1968.0
+      - 1300.0
+    - - 1706.0
+      - 1500.0
+    - - 1591.0
+      - 1700.0
+    - - 1550.0
+      - 1900.0
+    - - 1577.0
+      - 2100.0
+    - - 1585.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: runoff_grass
+    note: thin grass strip between the oval and the warm-up lane (bottom left)
+    points:
+    - - 815.0
+      - 1790.0
+    - - 717.0
+      - 1850.0
+    - - 706.0
+      - 1900.0
+    - - 601.0
+      - 2000.0
+    - - 502.0
+      - 2100.0
+    - - 440.0
+      - 2160.0
+    - - 315.0
+      - 2160.0
+    - - 380.0
+      - 2100.0
+    - - 491.0
+      - 2000.0
+    - - 594.0
+      - 1900.0
+    - - 643.0
+      - 1850.0
+  - label: runoff_grass
+    note: grass between the road course's kerb and the inner fence
+    points:
+    - - 2200.0
+      - 1150.0
+    - - 2128.0
+      - 1200.0
+    - - 1968.0
+      - 1300.0
+    - - 1706.0
+      - 1500.0
+    - - 1591.0
+      - 1700.0
+    - - 1550.0
+      - 1900.0
+    - - 1577.0
+      - 2100.0
+    - - 1585.0
+      - 2160.0
+    - - 1920.0
+      - 2160.0
+    - - 1903.0
+      - 2100.0
+    - - 1867.0
+      - 1900.0
+    - - 1844.0
+      - 1700.0
+    - - 1856.0
+      - 1500.0
+    - - 1860.0
+      - 1420.0
+    - - 2000.0
+      - 1324.0
+    - - 2300.0
+      - 1180.0
+  - label: fixed_scene
+    note: inner fence along the road course
+    points:
+    - - 2300.0
+      - 1180.0
+    - - 2000.0
+      - 1324.0
+    - - 1860.0
+      - 1420.0
+    - - 1856.0
+      - 1500.0
+    - - 1844.0
+      - 1700.0
+    - - 1867.0
+      - 1900.0
+    - - 1903.0
+      - 2100.0
+    - - 1920.0
+      - 2160.0
+    - - 1950.0
+      - 2160.0
+    - - 1934.0
+      - 2100.0
+    - - 1884.0
+      - 1900.0
+    - - 1857.0
+      - 1700.0
+    - - 1865.0
+      - 1500.0
+    - - 1878.0
+      - 1430.0
+    - - 2015.0
+      - 1338.0
+    - - 2310.0
+      - 1195.0
+  - label: fixed_scene
+    note: 'inner catch fence along the oval''s inner edge (the grass behind it is not reachable: left uncertain)'
+    points:
+    - - 3840.0
+      - 885.0
+    - - 3800.0
+      - 888.0
+    - - 3200.0
+      - 970.0
+    - - 2600.0
+      - 1085.0
+    - - 2200.0
+      - 1150.0
+    - - 2200.0
+      - 1166.0
+    - - 2600.0
+      - 1101.0
+    - - 3200.0
+      - 986.0
+    - - 3800.0
+      - 904.0
+    - - 3840.0
+      - 901.0
+  - label: fixed_scene
+    note: building (infield right)
+    points:
+    - - 3440.0
+      - 1130.0
+    - - 3760.0
+      - 1130.0
+    - - 3760.0
+      - 1260.0
+    - - 3440.0
+      - 1260.0
+  - label: fixed_scene
+    note: small hut (bottom right)
+    points:
+    - - 3660.0
+      - 1980.0
+    - - 3800.0
+      - 1980.0
+    - - 3800.0
+      - 2100.0
+    - - 3660.0
+      - 2100.0
+  504:
+  - label: uncertain
+    note: 'base: lots and lawns outside the stands, the gaps between the stands, the infield beyond the inner barriers (lawns, fences, small stands,
+      screen)'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far city, trees and industrial buildings
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 520.0
+    - - 2700.0
+      - 520.0
+    - - 1900.0
+      - 540.0
+    - - 1000.0
+      - 560.0
+    - - 0.0
+      - 600.0
+  - label: fixed_scene
+    note: buildings (left)
+    points:
+    - - 0.0
+      - 600.0
+    - - 700.0
+      - 600.0
+    - - 700.0
+      - 720.0
+    - - 0.0
+      - 720.0
+  - label: parking_paddock
+    note: car park and service road (left, behind the stands)
+    points:
+    - - 0.0
+      - 720.0
+    - - 900.0
+      - 720.0
+    - - 900.0
+      - 1120.0
+    - - 600.0
+      - 1200.0
+    - - 260.0
+      - 1280.0
+    - - 0.0
+      - 1310.0
+  - label: fixed_scene
+    note: wooded strip behind the stands
+    points:
+    - - 760.0
+      - 540.0
+    - - 1600.0
+      - 560.0
+    - - 1600.0
+      - 800.0
+    - - 760.0
+      - 800.0
+  - label: fixed_scene
+    note: large trees (left)
+    points:
+    - - 220.0
+      - 760.0
+    - - 620.0
+      - 760.0
+    - - 620.0
+      - 1240.0
+    - - 220.0
+      - 1240.0
+  - label: fixed_scene
+    note: trees (left centre)
+    points:
+    - - 700.0
+      - 760.0
+    - - 920.0
+      - 760.0
+    - - 920.0
+      - 1080.0
+    - - 700.0
+      - 1080.0
+  - label: fixed_scene
+    note: building beside the car park
+    points:
+    - - 900.0
+      - 750.0
+    - - 1300.0
+      - 750.0
+    - - 1300.0
+      - 870.0
+    - - 900.0
+      - 870.0
+  - label: fixed_scene
+    note: first grandstand (left edge)
+    points:
+    - - 0.0
+      - 1310.0
+    - - 260.0
+      - 1380.0
+    - - 400.0
+      - 1520.0
+    - - 400.0
+      - 1650.0
+    - - 200.0
+      - 1789.0
+    - - 0.0
+      - 1924.0
+  - label: fixed_scene
+    note: second grandstand
+    points:
+    - - 260.0
+      - 1280.0
+    - - 960.0
+      - 1100.0
+    - - 1160.0
+      - 1220.0
+    - - 1160.0
+      - 1230.0
+    - - 800.0
+      - 1384.0
+    - - 440.0
+      - 1560.0
+  - label: fixed_scene
+    note: third grandstand
+    points:
+    - - 1100.0
+      - 1000.0
+    - - 1800.0
+      - 900.0
+    - - 1840.0
+      - 1040.0
+    - - 1400.0
+      - 1128.0
+    - - 1200.0
+      - 1200.0
+  - label: fixed_scene
+    note: large grandstand (centre)
+    points:
+    - - 1600.0
+      - 740.0
+    - - 2360.0
+      - 640.0
+    - - 2620.0
+      - 820.0
+    - - 2620.0
+      - 860.0
+    - - 2000.0
+      - 980.0
+    - - 1700.0
+      - 1000.0
+  - label: fixed_scene
+    note: big grandstand (right)
+    points:
+    - - 2680.0
+      - 560.0
+    - - 3840.0
+      - 500.0
+    - - 3840.0
+      - 640.0
+    - - 3500.0
+      - 690.0
+    - - 3200.0
+      - 750.0
+    - - 2760.0
+      - 780.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1924.0
+    - - 200.0
+      - 1789.0
+    - - 800.0
+      - 1384.0
+    - - 1400.0
+      - 1128.0
+    - - 2000.0
+      - 985.0
+    - - 2600.0
+      - 861.0
+    - - 3200.0
+      - 750.0
+    - - 3500.0
+      - 690.0
+    - - 3840.0
+      - 640.0
+    - - 3840.0
+      - 656.0
+    - - 3500.0
+      - 700.0
+    - - 3200.0
+      - 766.0
+    - - 2600.0
+      - 893.0
+    - - 2000.0
+      - 1003.0
+    - - 1400.0
+      - 1152.0
+    - - 800.0
+      - 1420.0
+    - - 200.0
+      - 1838.0
+    - - 0.0
+      - 1978.0
+  - label: track
+    note: oval and road course (incl. the blue / white kerb)
+    points:
+    - - 0.0
+      - 1978.0
+    - - 200.0
+      - 1838.0
+    - - 800.0
+      - 1420.0
+    - - 1400.0
+      - 1152.0
+    - - 2000.0
+      - 1003.0
+    - - 2600.0
+      - 893.0
+    - - 3200.0
+      - 766.0
+    - - 3500.0
+      - 700.0
+    - - 3840.0
+      - 656.0
+    - - 3840.0
+      - 710.0
+    - - 3500.0
+      - 808.0
+    - - 3200.0
+      - 912.0
+    - - 2600.0
+      - 1056.0
+    - - 2000.0
+      - 1268.0
+    - - 1876.0
+      - 1300.0
+    - - 1725.0
+      - 1400.0
+    - - 1525.0
+      - 1600.0
+    - - 1440.0
+      - 1800.0
+    - - 1430.0
+      - 2000.0
+    - - 1470.0
+      - 2140.0
+    - - 1475.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: runoff_grass
+    note: grass between the road course's kerb and its concrete wall / fence (thin at the split)
+    points:
+    - - 2000.0
+      - 1268.0
+    - - 1876.0
+      - 1300.0
+    - - 1725.0
+      - 1400.0
+    - - 1525.0
+      - 1600.0
+    - - 1440.0
+      - 1800.0
+    - - 1430.0
+      - 2000.0
+    - - 1470.0
+      - 2140.0
+    - - 1475.0
+      - 2160.0
+    - - 1760.0
+      - 2160.0
+    - - 1752.0
+      - 2140.0
+    - - 1726.0
+      - 2000.0
+    - - 1633.0
+      - 1800.0
+    - - 1577.0
+      - 1600.0
+    - - 1728.0
+      - 1405.0
+    - - 1880.0
+      - 1330.0
+    - - 2000.0
+      - 1314.0
+  - label: fixed_scene
+    note: concrete wall / fence along the road course
+    points:
+    - - 2000.0
+      - 1314.0
+    - - 1880.0
+      - 1330.0
+    - - 1728.0
+      - 1405.0
+    - - 1577.0
+      - 1600.0
+    - - 1633.0
+      - 1800.0
+    - - 1726.0
+      - 2000.0
+    - - 1752.0
+      - 2140.0
+    - - 1760.0
+      - 2160.0
+    - - 1855.0
+      - 2160.0
+    - - 1850.0
+      - 2140.0
+    - - 1792.0
+      - 2000.0
+    - - 1667.0
+      - 1800.0
+    - - 1595.0
+      - 1600.0
+    - - 1764.0
+      - 1420.0
+    - - 1900.0
+      - 1360.0
+    - - 2000.0
+      - 1365.0
+  - label: fixed_scene
+    note: 'inner catch fence along the oval''s inner edge (the grass behind it is not reachable: left uncertain)'
+    points:
+    - - 3840.0
+      - 710.0
+    - - 3500.0
+      - 808.0
+    - - 3200.0
+      - 912.0
+    - - 2600.0
+      - 1056.0
+    - - 2000.0
+      - 1268.0
+    - - 2000.0
+      - 1284.0
+    - - 2600.0
+      - 1072.0
+    - - 3200.0
+      - 928.0
+    - - 3500.0
+      - 824.0
+    - - 3840.0
+      - 726.0
+  - label: parking_paddock
+    note: paved infield service road and parking (right; CHECK the edges)
+    points:
+    - - 2440.0
+      - 1400.0
+    - - 3400.0
+      - 1300.0
+    - - 3840.0
+      - 1230.0
+    - - 3840.0
+      - 1320.0
+    - - 3420.0
+      - 1480.0
+    - - 3380.0
+      - 1600.0
+    - - 3600.0
+      - 1880.0
+    - - 3840.0
+      - 2000.0
+    - - 3800.0
+      - 2030.0
+    - - 3200.0
+      - 1760.0
+    - - 2500.0
+      - 1450.0
+  - label: fixed_scene
+    note: video screen on its pole (infield right)
+    points:
+    - - 3620.0
+      - 860.0
+    - - 3740.0
+      - 860.0
+    - - 3740.0
+      - 1000.0
+    - - 3700.0
+      - 1000.0
+    - - 3700.0
+      - 1100.0
+    - - 3660.0
+      - 1100.0
+    - - 3660.0
+      - 1000.0
+    - - 3620.0
+      - 1000.0
+  - label: fixed_scene
+    note: building (infield right)
+    points:
+    - - 3080.0
+      - 1200.0
+    - - 3360.0
+      - 1200.0
+    - - 3360.0
+      - 1340.0
+    - - 3080.0
+      - 1340.0
+  528:
+  - label: uncertain
+    note: 'base: lots and lawns outside the stands, gaps between the stands, the infield behind the catch fence and the road course''s wall (lawns,
+      small stands, roads)'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far trees and city buildings
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 600.0
+    - - 2800.0
+      - 620.0
+    - - 2300.0
+      - 640.0
+    - - 1400.0
+      - 690.0
+    - - 700.0
+      - 700.0
+    - - 0.0
+      - 720.0
+  - label: fixed_scene
+    note: tree belt behind the stands (left)
+    points:
+    - - 100.0
+      - 700.0
+    - - 800.0
+      - 700.0
+    - - 1200.0
+      - 820.0
+    - - 1200.0
+      - 960.0
+    - - 900.0
+      - 960.0
+    - - 700.0
+      - 880.0
+    - - 100.0
+      - 800.0
+  - label: fixed_scene
+    note: large trees (left edge)
+    points:
+    - - 0.0
+      - 940.0
+    - - 500.0
+      - 940.0
+    - - 500.0
+      - 1400.0
+    - - 0.0
+      - 1400.0
+  - label: fixed_scene
+    note: building (left)
+    points:
+    - - 460.0
+      - 920.0
+    - - 860.0
+      - 920.0
+    - - 860.0
+      - 1040.0
+    - - 460.0
+      - 1040.0
+  - label: fixed_scene
+    note: first grandstand (left edge)
+    points:
+    - - 0.0
+      - 1440.0
+    - - 500.0
+      - 1280.0
+    - - 720.0
+      - 1340.0
+    - - 790.0
+      - 1400.0
+    - - 434.1
+      - 1593.1
+    - - 0.0
+      - 1941.4
+  - label: fixed_scene
+    note: second grandstand
+    points:
+    - - 680.0
+      - 1150.0
+    - - 1400.0
+      - 1040.0
+    - - 1450.0
+      - 1150.0
+    - - 1450.0
+      - 1230.0
+    - - 790.0
+      - 1420.0
+    - - 700.0
+      - 1300.0
+  - label: fixed_scene
+    note: large grandstand (centre)
+    points:
+    - - 1180.0
+      - 880.0
+    - - 1980.0
+      - 780.0
+    - - 2200.0
+      - 960.0
+    - - 2200.0
+      - 997.0
+    - - 1600.0
+      - 1139.0
+    - - 1400.0
+      - 1196.0
+    - - 1200.0
+      - 1100.0
+  - label: fixed_scene
+    note: big grandstand (right)
+    points:
+    - - 2240.0
+      - 720.0
+    - - 3540.0
+      - 620.0
+    - - 3580.0
+      - 700.0
+    - - 3352.0
+      - 750.0
+    - - 2756.0
+      - 872.0
+    - - 2400.0
+      - 940.0
+    - - 2260.0
+      - 900.0
+  - label: fixed_scene
+    note: grandstand (right edge)
+    points:
+    - - 3560.0
+      - 640.0
+    - - 3840.0
+      - 640.0
+    - - 3840.0
+      - 655.0
+    - - 3580.0
+      - 700.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1941.4
+    - - 434.1
+      - 1593.1
+    - - 1017.3
+      - 1303.8
+    - - 1607.0
+      - 1138.9
+    - - 2186.8
+      - 997.3
+    - - 2756.2
+      - 871.9
+    - - 3035.3
+      - 805.8
+    - - 3351.7
+      - 749.6
+    - - 3840.0
+      - 655.0
+    - - 3840.0
+      - 700.0
+    - - 3355.0
+      - 765.5
+    - - 3037.4
+      - 815.8
+    - - 2759.5
+      - 888.1
+    - - 2193.2
+      - 1030.0
+    - - 1610.5
+      - 1157.6
+    - - 1021.8
+      - 1329.0
+    - - 440.7
+      - 1631.5
+    - - 0.0
+      - 1998.0
+  - label: track
+    note: oval and road course (incl. the blue / white kerb)
+    points:
+    - - 0.0
+      - 1998.0
+    - - 440.7
+      - 1631.5
+    - - 1021.8
+      - 1329.0
+    - - 1610.5
+      - 1157.6
+    - - 2193.2
+      - 1030.0
+    - - 2759.5
+      - 888.1
+    - - 3037.4
+      - 815.8
+    - - 3355.0
+      - 765.5
+    - - 3840.0
+      - 700.0
+    - - 3840.0
+      - 793.0
+    - - 3366.3
+      - 819.4
+    - - 3059.7
+      - 924.2
+    - - 2789.3
+      - 1035.7
+    - - 2225.7
+      - 1197.0
+    - - 1662.0
+      - 1432.9
+    - - 1541.5
+      - 1470.1
+    - - 1405.6
+      - 1579.7
+    - - 1237.1
+      - 1797.7
+    - - 1186.9
+      - 2013.6
+    - - 1206.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: runoff_grass
+    note: grass between the road course's kerb and its concrete wall / fence
+    points:
+    - - 1662.0
+      - 1432.9
+    - - 1541.5
+      - 1470.1
+    - - 1405.6
+      - 1579.7
+    - - 1237.1
+      - 1797.7
+    - - 1186.9
+      - 2013.6
+    - - 1206.0
+      - 2160.0
+    - - 1487.7
+      - 2160.0
+    - - 1387.9
+      - 2005.9
+    - - 1291.1
+      - 1795.8
+    - - 1409.7
+      - 1584.8
+    - - 1551.4
+      - 1501.3
+    - - 1671.0
+      - 1480.9
+  - label: fixed_scene
+    note: concrete wall / fence along the road course
+    points:
+    - - 1671.0
+      - 1480.9
+    - - 1551.4
+      - 1501.3
+    - - 1409.7
+      - 1584.8
+    - - 1291.1
+      - 1795.8
+    - - 1387.9
+      - 2005.9
+    - - 1487.7
+      - 2160.0
+    - - 1549.3
+      - 2160.0
+    - - 1423.2
+      - 2004.6
+    - - 1309.8
+      - 1795.1
+    - - 1449.7
+      - 1599.4
+    - - 1577.7
+      - 1532.1
+    - - 1681.0
+      - 1534.2
+  - label: fixed_scene
+    note: 'inner catch fence along the oval''s inner edge (the grass behind it is not reachable: left uncertain)'
+    points:
+    - - 3840.0
+      - 793.0
+    - - 3366.3
+      - 819.4
+    - - 3059.7
+      - 924.2
+    - - 2789.3
+      - 1035.7
+    - - 2225.7
+      - 1197.0
+    - - 1662.0
+      - 1432.9
+    - - 1662.0
+      - 1448.9
+    - - 2225.7
+      - 1213.0
+    - - 2789.3
+      - 1051.7
+    - - 3059.7
+      - 940.2
+    - - 3366.3
+      - 835.4
+    - - 3840.0
+      - 809.0
+  - label: fixed_scene
+    note: video screen on its pole (infield)
+    points:
+    - - 3240.0
+      - 960.0
+    - - 3360.0
+      - 960.0
+    - - 3360.0
+      - 1120.0
+    - - 3320.0
+      - 1120.0
+    - - 3320.0
+      - 1200.0
+    - - 3280.0
+      - 1200.0
+    - - 3280.0
+      - 1120.0
+    - - 3240.0
+      - 1120.0
+  - label: fixed_scene
+    note: small stands in the infield
+    points:
+    - - 2800.0
+      - 1020.0
+    - - 3280.0
+      - 1020.0
+    - - 3280.0
+      - 1180.0
+    - - 2800.0
+      - 1180.0
+  - label: fixed_scene
+    note: building (infield)
+    points:
+    - - 2760.0
+      - 1330.0
+    - - 3040.0
+      - 1330.0
+    - - 3040.0
+      - 1470.0
+    - - 2760.0
+      - 1470.0
+  - label: parking_paddock
+    note: paved infield service road and parking (CHECK the edges)
+    points:
+    - - 2300.0
+      - 1580.0
+    - - 3300.0
+      - 1440.0
+    - - 3840.0
+      - 1330.0
+    - - 3840.0
+      - 1640.0
+    - - 3300.0
+      - 1620.0
+    - - 3200.0
+      - 1700.0
+    - - 3500.0
+      - 2160.0
+    - - 3380.0
+      - 2160.0
+    - - 2700.0
+      - 1800.0
+    - - 2200.0
+      - 1630.0
+  552:
+  - label: uncertain
+    note: 'base: lots and lawns outside the stands, gaps between the stands, the infield lawn between the oval and the infield road course, the
+      infield behind the catch fence and the road course''s wall'
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: fixed_scene
+    note: sky, far trees and city buildings
+    points:
+    - - 0.0
+      - 0.0
+    - - 3840.0
+      - 0.0
+    - - 3840.0
+      - 560.0
+    - - 3000.0
+      - 560.0
+    - - 2400.0
+      - 600.0
+    - - 1800.0
+      - 640.0
+    - - 900.0
+      - 680.0
+    - - 0.0
+      - 700.0
+  - label: parking_paddock
+    note: large paved car park behind the stands
+    points:
+    - - 260.0
+      - 700.0
+    - - 2000.0
+      - 700.0
+    - - 1860.0
+      - 840.0
+    - - 1200.0
+      - 860.0
+    - - 800.0
+      - 800.0
+    - - 400.0
+      - 760.0
+  - label: fixed_scene
+    note: trees (left)
+    points:
+    - - 0.0
+      - 720.0
+    - - 500.0
+      - 760.0
+    - - 840.0
+      - 860.0
+    - - 840.0
+      - 980.0
+    - - 500.0
+      - 960.0
+    - - 0.0
+      - 900.0
+  - label: fixed_scene
+    note: trees (left edge)
+    points:
+    - - 0.0
+      - 980.0
+    - - 120.0
+      - 980.0
+    - - 120.0
+      - 1340.0
+    - - 0.0
+      - 1340.0
+  - label: fixed_scene
+    note: building (left)
+    points:
+    - - 100.0
+      - 950.0
+    - - 440.0
+      - 950.0
+    - - 440.0
+      - 1060.0
+    - - 100.0
+      - 1060.0
+  - label: fixed_scene
+    note: first grandstand (left edge)
+    points:
+    - - 0.0
+      - 1340.0
+    - - 380.0
+      - 1380.0
+    - - 470.0
+      - 1470.0
+    - - 103.5
+      - 1677.2
+    - - 0.0
+      - 1775.2
+  - label: fixed_scene
+    note: second grandstand
+    points:
+    - - 320.0
+      - 1160.0
+    - - 1080.0
+      - 1110.0
+    - - 1120.0
+      - 1200.0
+    - - 1120.0
+      - 1213.0
+    - - 673.0
+      - 1354.0
+    - - 480.0
+      - 1400.0
+  - label: fixed_scene
+    note: large grandstand (centre left)
+    points:
+    - - 800.0
+      - 900.0
+    - - 1560.0
+      - 800.0
+    - - 1840.0
+      - 980.0
+    - - 1840.0
+      - 1009.0
+    - - 1255.0
+      - 1169.0
+    - - 1120.0
+      - 1180.0
+  - label: fixed_scene
+    note: big grandstand (centre right)
+    points:
+    - - 1840.0
+      - 700.0
+    - - 3040.0
+      - 620.0
+    - - 3120.0
+      - 700.0
+    - - 2923.0
+      - 742.0
+    - - 2626.0
+      - 803.0
+    - - 2364.0
+      - 874.0
+    - - 2000.0
+      - 980.0
+    - - 1860.0
+      - 900.0
+  - label: fixed_scene
+    note: far grandstand (right)
+    points:
+    - - 3080.0
+      - 620.0
+    - - 3840.0
+      - 610.0
+    - - 3840.0
+      - 686.0
+    - - 3200.0
+      - 705.0
+    - - 3120.0
+      - 705.0
+  - label: fixed_scene
+    note: outer wall (SAFER barrier and catch fence)
+    points:
+    - - 0.0
+      - 1775.2
+    - - 103.5
+      - 1677.2
+    - - 672.6
+      - 1354.4
+    - - 1255.5
+      - 1168.8
+    - - 1819.4
+      - 1011.4
+    - - 2363.9
+      - 874.0
+    - - 2625.7
+      - 802.9
+    - - 3200.0
+      - 705.0
+    - - 3840.0
+      - 686.0
+    - - 3840.0
+      - 713.0
+    - - 3200.0
+      - 725.0
+    - - 2629.7
+      - 812.9
+    - - 2370.3
+      - 890.2
+    - - 1832.0
+      - 1044.7
+    - - 1262.5
+      - 1188.0
+    - - 681.7
+      - 1380.8
+    - - 117.0
+      - 1718.2
+    - - 0.0
+      - 1833.8
+  - label: track
+    note: oval and road course (incl. the blue / white kerb and the apron lanes where the road course joins)
+    points:
+    - - 0.0
+      - 1833.8
+    - - 117.0
+      - 1718.2
+    - - 681.7
+      - 1380.8
+    - - 1262.5
+      - 1188.0
+    - - 1832.0
+      - 1044.7
+    - - 2370.3
+      - 890.2
+    - - 2629.7
+      - 812.9
+    - - 3200.0
+      - 725.0
+    - - 3840.0
+      - 713.0
+    - - 3840.0
+      - 764.0
+    - - 3200.0
+      - 775.0
+    - - 2800.0
+      - 850.0
+    - - 2600.0
+      - 1015.0
+    - - 1896.6
+      - 1215.0
+    - - 1366.0
+      - 1473.1
+    - - 1248.4
+      - 1515.2
+    - - 1127.4
+      - 1634.1
+    - - 990.8
+      - 1870.2
+    - - 977.1
+      - 2102.8
+    - - 994.2
+      - 2160.0
+    - - 0.0
+      - 2160.0
+  - label: track
+    note: infield road course (right; joins the oval at x ~2600)
+    points:
+    - - 2600.0
+      - 905.0
+    - - 3000.0
+      - 910.0
+    - - 3400.0
+      - 940.0
+    - - 3840.0
+      - 985.0
+    - - 3840.0
+      - 1014.0
+    - - 3400.0
+      - 985.0
+    - - 3000.0
+      - 958.0
+    - - 2700.0
+      - 1000.0
+    - - 2600.0
+      - 1015.0
+  - label: runoff_grass
+    note: grass between the road course's kerb and its concrete wall / fence
+    points:
+    - - 1366.0
+      - 1473.1
+    - - 1248.4
+      - 1515.2
+    - - 1127.4
+      - 1634.1
+    - - 990.8
+      - 1870.2
+    - - 977.1
+      - 2102.8
+    - - 994.2
+      - 2160.0
+    - - 1246.9
+      - 2160.0
+    - - 1186.9
+      - 2087.2
+    - - 1047.1
+      - 1866.4
+    - - 1132.6
+      - 1639.5
+    - - 1264.4
+      - 1547.7
+    - - 1384.2
+      - 1523.0
+  - label: fixed_scene
+    note: concrete wall / fence along the road course
+    points:
+    - - 1384.2
+      - 1523.0
+    - - 1264.4
+      - 1547.7
+    - - 1132.6
+      - 1639.5
+    - - 1047.1
+      - 1866.4
+    - - 1186.9
+      - 2087.2
+    - - 1246.9
+      - 2160.0
+    - - 1298.7
+      - 2160.0
+    - - 1223.6
+      - 2084.5
+    - - 1066.5
+      - 1865.1
+    - - 1176.8
+      - 1653.7
+    - - 1297.3
+      - 1579.2
+    - - 1404.3
+      - 1578.5
+  - label: fixed_scene
+    note: 'inner catch fence along the oval''s inner edge (the grass behind it is not reachable: left uncertain)'
+    points:
+    - - 2600.0
+      - 1015.0
+    - - 1896.6
+      - 1215.0
+    - - 1366.0
+      - 1473.1
+    - - 1366.0
+      - 1489.1
+    - - 1896.6
+      - 1231.0
+    - - 2600.0
+      - 1031.0
+  - label: fixed_scene
+    note: video screen on its pole (infield)
+    points:
+    - - 2910.0
+      - 980.0
+    - - 3000.0
+      - 980.0
+    - - 3000.0
+      - 1200.0
+    - - 2910.0
+      - 1200.0
+  - label: fixed_scene
+    note: small stands in the infield
+    points:
+    - - 2460.0
+      - 1000.0
+    - - 2900.0
+      - 1000.0
+    - - 2900.0
+      - 1180.0
+    - - 2460.0
+      - 1180.0
+  - label: fixed_scene
+    note: building (infield)
+    points:
+    - - 2480.0
+      - 1330.0
+    - - 2680.0
+      - 1330.0
+    - - 2680.0
+      - 1480.0
+    - - 2480.0
+      - 1480.0
+  - label: parking_paddock
+    note: paved infield service road (CHECK the edges)
+    points:
+    - - 2000.0
+      - 1560.0
+    - - 2900.0
+      - 1470.0
+    - - 3040.0
+      - 1500.0
+    - - 3000.0
+      - 1620.0
+    - - 2100.0
+      - 1640.0
+  - label: parking_paddock
+    note: paved infield parking lot (right; CHECK the edges)
+    points:
+    - - 3040.0
+      - 1500.0
+    - - 3840.0
+      - 1300.0
+    - - 3840.0
+      - 2100.0
+    - - 3560.0
+      - 2080.0
+    - - 3100.0
+      - 1700.0

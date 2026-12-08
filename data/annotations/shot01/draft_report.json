@@ -1,0 +1,491 @@
+[
+ {
+  "time": "2026-10-19T00:24:06-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 11,
+  "ground": "reviewed region mask /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/shot01/masks/000000.png",
+  "car_boxes": 3
+ },
+ {
+  "time": "2026-10-19T00:24:08-04:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 7,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 3,
+    "total": 10
+   },
+   {
+    "frame": 96,
+    "matched": 9,
+    "rejected": {
+     "ambiguous": 5
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 144,
+    "matched": 11,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 192,
+    "matched": 11,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 240,
+    "matched": 10,
+    "rejected": {
+     "ambiguous": 5
+    },
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 288,
+    "matched": 10,
+    "rejected": {
+     "ambiguous": 5
+    },
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 336,
+    "matched": 9,
+    "rejected": {
+     "ambiguous": 6
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 384,
+    "matched": 11,
+    "rejected": {
+     "ambiguous": 5
+    },
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 432,
+    "matched": 9,
+    "rejected": {
+     "ambiguous": 6,
+     "off the homography": 1
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 480,
+    "matched": 8,
+    "rejected": {
+     "weak match": 1,
+     "ambiguous": 7,
+     "off the homography": 1
+    },
+    "new": 2,
+    "total": 10
+   },
+   {
+    "frame": 528,
+    "matched": 5,
+    "rejected": {
+     "ambiguous": 4,
+     "weak match": 9,
+     "out of view": 1
+    },
+    "new": 5,
+    "total": 10
+   }
+  ],
+  "provenance": {
+   "ai_draft": 124,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-10-19T00:25:31-04:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 96,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 144,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 192,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 240,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 288,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 336,
+    "matched": 11,
+    "rejected": {},
+    "new": 0,
+    "total": 11
+   },
+   {
+    "frame": 384,
+    "matched": 10,
+    "rejected": {
+     "off the homography": 1
+    },
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 432,
+    "matched": 10,
+    "rejected": {
+     "off the homography": 1
+    },
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 480,
+    "matched": 8,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 2
+    },
+    "new": 2,
+    "total": 10
+   },
+   {
+    "frame": 528,
+    "matched": 11,
+    "rejected": {
+     "off the homography": 2
+    },
+    "new": 0,
+    "total": 11
+   }
+  ],
+  "provenance": {
+   "ai_draft": 129,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-10-19T00:28:22-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 5,
+  "ground": "track band of the reviewed region mask /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/shot01/masks/000000.png",
+  "car_boxes": 3
+ },
+ {
+  "time": "2026-10-19T00:28:25-04:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 5,
+    "rejected": {},
+    "new": 5,
+    "total": 10
+   },
+   {
+    "frame": 96,
+    "matched": 10,
+    "rejected": {},
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 144,
+    "matched": 9,
+    "rejected": {
+     "peak at the edge of the search window": 1
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 192,
+    "matched": 9,
+    "rejected": {
+     "peak at the edge of the search window": 1,
+     "off the homography": 1
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 240,
+    "matched": 9,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 2
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 288,
+    "matched": 9,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 3
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 336,
+    "matched": 9,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 4
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 384,
+    "matched": 10,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 4
+    },
+    "new": 0,
+    "total": 10
+   },
+   {
+    "frame": 432,
+    "matched": 8,
+    "rejected": {
+     "peak at the edge of the search window": 2,
+     "weak match": 2,
+     "off the homography": 3
+    },
+    "new": 2,
+    "total": 10
+   },
+   {
+    "frame": 480,
+    "matched": 9,
+    "rejected": {
+     "weak match": 1,
+     "peak at the edge of the search window": 2,
+     "off the homography": 5
+    },
+    "new": 1,
+    "total": 10
+   },
+   {
+    "frame": 528,
+    "matched": 9,
+    "rejected": {
+     "peak at the edge of the search window": 1,
+     "weak match": 3,
+     "off the homography": 5
+    },
+    "new": 1,
+    "total": 10
+   }
+  ],
+  "provenance": {
+   "ai_draft": 115,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-10-19T00:29:47-04:00",
+  "step": "clear",
+  "removed": 110
+ },
+ {
+  "time": "2026-10-22T12:52:49-04:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 31,
+    "rejected": {
+     "ambiguous": 82,
+     "out of view": 2
+    },
+    "new": 0,
+    "total": 31
+   },
+   {
+    "frame": 96,
+    "matched": 31,
+    "rejected": {
+     "ambiguous": 83,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 31
+   },
+   {
+    "frame": 144,
+    "matched": 31,
+    "rejected": {
+     "ambiguous": 82,
+     "weak match": 1,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 31
+   },
+   {
+    "frame": 192,
+    "matched": 30,
+    "rejected": {
+     "ambiguous": 83,
+     "out of view": 1,
+     "patch leaves the source frame or is flat": 1
+    },
+    "new": 0,
+    "total": 30
+   },
+   {
+    "frame": 240,
+    "matched": 29,
+    "rejected": {
+     "ambiguous": 82,
+     "weak match": 2,
+     "out of view": 1,
+     "patch leaves the source frame or is flat": 1
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 288,
+    "matched": 30,
+    "rejected": {
+     "ambiguous": 81,
+     "weak match": 1,
+     "out of view": 1,
+     "patch leaves the source frame or is flat": 2
+    },
+    "new": 0,
+    "total": 30
+   },
+   {
+    "frame": 336,
+    "matched": 27,
+    "rejected": {
+     "ambiguous": 82,
+     "out of view": 2,
+     "patch leaves the source frame or is flat": 2,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 384,
+    "matched": 29,
+    "rejected": {
+     "ambiguous": 79,
+     "out of view": 3,
+     "weak match": 1,
+     "patch leaves the source frame or is flat": 2,
+     "peak at the edge of the search window": 1
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 432,
+    "matched": 27,
+    "rejected": {
+     "ambiguous": 79,
+     "weak match": 3,
+     "out of view": 4,
+     "patch leaves the source frame or is flat": 2
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 480,
+    "matched": 28,
+    "rejected": {
+     "ambiguous": 77,
+     "weak match": 3,
+     "out of view": 5,
+     "patch leaves the source frame or is flat": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 528,
+    "matched": 34,
+    "rejected": {
+     "ambiguous": 70,
+     "out of view": 9,
+     "patch leaves the source frame or is flat": 2
+    },
+    "new": 0,
+    "total": 34
+   }
+  ],
+  "provenance": {
+   "ai_draft": 327,
+   "person": 115
+  }
+ }
+]

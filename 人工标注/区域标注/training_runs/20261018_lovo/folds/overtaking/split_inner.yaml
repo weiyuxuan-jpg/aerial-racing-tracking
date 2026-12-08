@@ -1,0 +1,12 @@
+status: generated (LOVO fold; not the confirmed split)
+notes: 'LOVO fold overtaking: held-out [''overtaking''] is never trained or validated
+  on. Inner validation single_lap picks the iteration only.'
+train:
+- truck
+- hua2
+- hua3
+- shot01
+val:
+- single_lap
+test:
+- overtaking

@@ -1,0 +1,15 @@
+# CONFIRMED by the user (Yuxuan Wei) on 2026-10-18, unchanged from the proposal: video-level
+# split for the first region model. (The file keeps its original name so existing commands work.)
+# A video key appears in one set only (scripts/train_region_seg.py refuses anything else).
+# shot01 and hua3 are probably the same venue (IMS): both are held out together as the test set.
+# Only frames whose masks a person has approved (status "reviewed") are ever used.
+status: confirmed
+confirmed_by: Yuxuan Wei
+confirmed_on: '2026-10-18'
+train: [single_lap, overtaking, truck]
+val: [hua2]
+test: [shot01, hua3]
+notes: >-
+  Six videos are few, so results on the test set describe these two videos only.
+  single_lap / overtaking are screen recordings (2940x1912); hua2 is top-down; truck is 1080p
+  with trucks.

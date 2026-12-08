@@ -1,0 +1,12 @@
+{
+  "shot": "single_lap",
+  "source_video": "素材/航拍单车跑圈素材.mov",
+  "width": 2940,
+  "height": 1912,
+  "fps": 57.73737980769231,
+  "frames_total": 6405,
+  "duration_s": 110.933,
+  "sample_count": 111,
+  "sampling_interval_s": 1.0,
+  "extra_dense_sampling": null
+}

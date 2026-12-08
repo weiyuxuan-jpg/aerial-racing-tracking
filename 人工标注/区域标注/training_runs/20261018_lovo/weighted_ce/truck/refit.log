@@ -1,0 +1,9 @@
+{'iter': 50, 'loss': 0.5629, 'minutes': 0.82}
+{'iter': 100, 'loss': 0.2649, 'minutes': 1.61}
+{'iter': 150, 'loss': 0.1786, 'minutes': 2.4}
+{'iter': 200, 'loss': 0.3463, 'minutes': 3.19}
+{'iter': 250, 'loss': 0.175, 'minutes': 3.92}
+{'iter': 300, 'loss': 0.1287, 'minutes': 4.64}
+{'iter': 350, 'loss': 0.0811, 'minutes': 5.3}
+{'iter': 400, 'loss': 0.0692, 'minutes': 6.03}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/truck/model/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/truck/model/model.json

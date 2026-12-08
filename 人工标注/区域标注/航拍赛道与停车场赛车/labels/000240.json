@@ -1,0 +1,958 @@
+{
+ "video": "素材/航拍赛道与停车场赛车.mp4",
+ "frame": 240,
+ "image": "人工标注/赛车标注/航拍赛道与停车场赛车/frames/000240.jpg",
+ "width": 1280,
+ "height": 720,
+ "status": "draft_pending_review",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     719.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1279.0,
+     0.0
+    ],
+    [
+     1279.0,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     0.0,
+     719.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1023.6,
+     0.0
+    ],
+    [
+     1020.9,
+     485.5
+    ],
+    [
+     1010.9,
+     613.9
+    ],
+    [
+     984.2,
+     692.3
+    ],
+    [
+     1012.7,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass and dirt outside the oval and around the bottom turn, inside the outer barriers"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     231.2,
+     0.0
+    ],
+    [
+     850.7,
+     0.0
+    ],
+    [
+     847.9,
+     134.1
+    ],
+    [
+     833.7,
+     482.4
+    ],
+    [
+     808.7,
+     636.1
+    ],
+    [
+     745.6,
+     714.7
+    ],
+    [
+     735.8,
+     719.0
+    ],
+    [
+     400.7,
+     719.0
+    ],
+    [
+     350.4,
+     677.4
+    ],
+    [
+     301.9,
+     597.0
+    ],
+    [
+     265.0,
+     538.2
+    ],
+    [
+     244.3,
+     443.1
+    ],
+    [
+     227.8,
+     324.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     0.0,
+     31.1
+    ],
+    [
+     114.2,
+     34.1
+    ],
+    [
+     113.4,
+     128.1
+    ],
+    [
+     0.0,
+     123.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "access road leaving the left straight to the left (service road)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     114.5,
+     0.0
+    ],
+    [
+     113.4,
+     123.1
+    ],
+    [
+     110.8,
+     140.7
+    ],
+    [
+     110.9,
+     164.6
+    ],
+    [
+     112.1,
+     188.1
+    ],
+    [
+     113.5,
+     210.6
+    ],
+    [
+     115.0,
+     232.2
+    ],
+    [
+     115.7,
+     252.4
+    ],
+    [
+     116.3,
+     271.9
+    ],
+    [
+     118.6,
+     291.4
+    ],
+    [
+     120.3,
+     309.9
+    ],
+    [
+     122.0,
+     327.8
+    ],
+    [
+     123.7,
+     345.2
+    ],
+    [
+     126.2,
+     362.3
+    ],
+    [
+     129.5,
+     379.1
+    ],
+    [
+     131.3,
+     395.2
+    ],
+    [
+     134.4,
+     411.1
+    ],
+    [
+     138.4,
+     426.7
+    ],
+    [
+     141.3,
+     441.8
+    ],
+    [
+     143.0,
+     456.6
+    ],
+    [
+     146.8,
+     471.2
+    ],
+    [
+     149.6,
+     485.5
+    ],
+    [
+     153.9,
+     499.6
+    ],
+    [
+     156.0,
+     513.6
+    ],
+    [
+     159.0,
+     527.6
+    ],
+    [
+     162.8,
+     541.3
+    ],
+    [
+     166.3,
+     554.8
+    ],
+    [
+     169.9,
+     568.4
+    ],
+    [
+     173.8,
+     581.8
+    ],
+    [
+     178.7,
+     594.9
+    ],
+    [
+     182.2,
+     608.4
+    ],
+    [
+     186.1,
+     621.8
+    ],
+    [
+     190.1,
+     635.3
+    ],
+    [
+     196.3,
+     647.8
+    ],
+    [
+     201.5,
+     661.0
+    ],
+    [
+     208.2,
+     673.4
+    ],
+    [
+     215.1,
+     685.6
+    ],
+    [
+     222.5,
+     697.6
+    ],
+    [
+     230.6,
+     709.1
+    ],
+    [
+     235.6,
+     719.0
+    ],
+    [
+     961.6,
+     719.0
+    ],
+    [
+     980.8,
+     712.9
+    ],
+    [
+     1008.0,
+     608.9
+    ],
+    [
+     1017.9,
+     485.4
+    ],
+    [
+     1010.2,
+     136.5
+    ],
+    [
+     1013.4,
+     0.0
+    ],
+    [
+     906.9,
+     0.0
+    ],
+    [
+     896.4,
+     483.4
+    ],
+    [
+     897.8,
+     557.7
+    ],
+    [
+     876.5,
+     667.8
+    ],
+    [
+     827.1,
+     719.0
+    ],
+    [
+     400.7,
+     719.0
+    ],
+    [
+     350.4,
+     677.4
+    ],
+    [
+     301.9,
+     597.0
+    ],
+    [
+     265.0,
+     538.2
+    ],
+    [
+     244.3,
+     443.1
+    ],
+    [
+     227.8,
+     324.0
+    ],
+    [
+     231.2,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line; outer edge from the left straight round the bottom turn re-measured 2026-10-20 (asphalt + edge line vs grass / dirt, along rays, median over the 6 frames)"
+  },
+  {
+   "label": "pit",
+   "points": [
+    [
+     850.7,
+     0.0
+    ],
+    [
+     906.9,
+     0.0
+    ],
+    [
+     896.4,
+     483.4
+    ],
+    [
+     897.8,
+     557.7
+    ],
+    [
+     876.5,
+     667.8
+    ],
+    [
+     827.1,
+     719.0
+    ],
+    [
+     735.8,
+     719.0
+    ],
+    [
+     745.6,
+     714.7
+    ],
+    [
+     808.7,
+     636.1
+    ],
+    [
+     833.7,
+     482.4
+    ],
+    [
+     847.9,
+     134.1
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     217.3,
+     0.0
+    ],
+    [
+     231.2,
+     0.0
+    ],
+    [
+     230.3,
+     82.9
+    ],
+    [
+     216.4,
+     82.7
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "inner wall along the left straight (upper part)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     212.9,
+     126.6
+    ],
+    [
+     227.9,
+     126.8
+    ],
+    [
+     230.7,
+     324.0
+    ],
+    [
+     248.3,
+     438.2
+    ],
+    [
+     271.0,
+     532.4
+    ],
+    [
+     261.0,
+     544.1
+    ],
+    [
+     236.4,
+     443.0
+    ],
+    [
+     216.8,
+     323.8
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "inner wall along the left straight (lower part)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1019.8,
+     0.0
+    ],
+    [
+     1029.3,
+     0.0
+    ],
+    [
+     1022.9,
+     485.5
+    ],
+    [
+     1011.9,
+     613.9
+    ],
+    [
+     1004.0,
+     611.8
+    ],
+    [
+     1014.0,
+     485.4
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "outer wall of the right straight"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1050.6,
+     0.0
+    ],
+    [
+     1123.0,
+     0.0
+    ],
+    [
+     1109.7,
+     526.6
+    ],
+    [
+     1037.9,
+     525.4
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "main grandstand"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1112.8,
+     282.1
+    ],
+    [
+     1184.9,
+     283.2
+    ],
+    [
+     1180.0,
+     469.2
+    ],
+    [
+     1108.2,
+     468.1
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "second stand"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1158.5,
+     63.4
+    ],
+    [
+     1218.8,
+     64.3
+    ],
+    [
+     1214.2,
+     236.7
+    ],
+    [
+     1154.1,
+     235.8
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "building behind the stands"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     1161.0,
+     8.1
+    ],
+    [
+     1213.3,
+     8.8
+    ],
+    [
+     1211.9,
+     59.2
+    ],
+    [
+     1159.7,
+     58.4
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "small car park behind the stands (two parked cars)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     677.2,
+     0.0
+    ],
+    [
+     731.3,
+     0.0
+    ],
+    [
+     729.0,
+     122.3
+    ],
+    [
+     675.0,
+     121.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "white building in the infield paddock"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1005.3,
+     719.0
+    ],
+    [
+     969.6,
+     682.2
+    ],
+    [
+     984.5,
+     680.5
+    ],
+    [
+     1025.2,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre barriers at the end of the right straight"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     270.5,
+     503.6
+    ],
+    [
+     271.6,
+     513.7
+    ],
+    [
+     274.6,
+     523.5
+    ],
+    [
+     277.4,
+     533.2
+    ],
+    [
+     280.0,
+     542.9
+    ],
+    [
+     283.7,
+     552.3
+    ],
+    [
+     286.2,
+     562.0
+    ],
+    [
+     289.9,
+     571.4
+    ],
+    [
+     293.0,
+     580.9
+    ],
+    [
+     296.6,
+     590.2
+    ],
+    [
+     300.4,
+     599.5
+    ],
+    [
+     305.3,
+     608.2
+    ],
+    [
+     308.7,
+     617.7
+    ],
+    [
+     312.9,
+     626.9
+    ],
+    [
+     317.8,
+     635.9
+    ],
+    [
+     322.3,
+     645.0
+    ],
+    [
+     327.2,
+     654.0
+    ],
+    [
+     332.5,
+     662.9
+    ],
+    [
+     338.0,
+     671.7
+    ],
+    [
+     344.2,
+     679.9
+    ],
+    [
+     350.1,
+     688.8
+    ],
+    [
+     356.9,
+     696.6
+    ],
+    [
+     363.4,
+     705.1
+    ],
+    [
+     370.9,
+     712.6
+    ],
+    [
+     378.4,
+     719.0
+    ],
+    [
+     368.5,
+     719.0
+    ],
+    [
+     366.9,
+     717.5
+    ],
+    [
+     359.1,
+     710.1
+    ],
+    [
+     352.6,
+     701.4
+    ],
+    [
+     346.2,
+     692.6
+    ],
+    [
+     339.7,
+     684.2
+    ],
+    [
+     333.8,
+     675.4
+    ],
+    [
+     327.9,
+     666.6
+    ],
+    [
+     322.3,
+     657.8
+    ],
+    [
+     316.9,
+     648.7
+    ],
+    [
+     312.0,
+     639.6
+    ],
+    [
+     307.3,
+     630.3
+    ],
+    [
+     304.0,
+     620.4
+    ],
+    [
+     296.9,
+     612.4
+    ],
+    [
+     292.8,
+     603.0
+    ],
+    [
+     289.4,
+     593.2
+    ],
+    [
+     286.5,
+     583.3
+    ],
+    [
+     283.8,
+     573.4
+    ],
+    [
+     281.1,
+     563.6
+    ],
+    [
+     275.5,
+     554.5
+    ],
+    [
+     272.1,
+     544.7
+    ],
+    [
+     272.0,
+     534.3
+    ],
+    [
+     268.7,
+     524.4
+    ],
+    [
+     266.2,
+     514.4
+    ],
+    [
+     265.0,
+     504.1
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "inner concrete wall round the bottom turn (continuation of the inner wall of the left straight; added 2026-10-20 AI re-check)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     973.4,
+     673.4
+    ],
+    [
+     981.4,
+     675.4
+    ],
+    [
+     981.7,
+     685.4
+    ],
+    [
+     980.0,
+     695.4
+    ],
+    [
+     986.2,
+     705.5
+    ],
+    [
+     996.2,
+     719.0
+    ],
+    [
+     959.4,
+     719.0
+    ],
+    [
+     958.2,
+     705.7
+    ],
+    [
+     958.8,
+     691.5
+    ],
+    [
+     965.7,
+     685.5
+    ],
+    [
+     970.6,
+     681.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre pile at the end of the right straight, where the outer edge line meets the tyre wall (added 2026-10-20 AI re-check)"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "",
+ "reviewed_at": "",
+ "mask_sha256": "",
+ "history": [
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "15 AI draft polygons (draft_pending_review); not reviewed"
+  },
+  {
+   "time": "2026-10-18T23:34:42-04:00",
+   "who": "Claude (recording user feedback)",
+   "what": "用户反馈（Yuxuan Wei，2026-10-18，对话中给出）：维修通道带的两条边线没有问题；多边形未改动，记录仍是 AI 初稿（draft_pending_review），未审核"
+  },
+  {
+   "time": "2026-10-20T10:11:03-04:00",
+   "who": "Claude (AI re-check 2026-10-20)",
+   "what": "AI 复查修正（2026-10-20）：左直道至底部弯道的赛道外边界重新测量，改到白色边线外侧；底部弯道内侧的混凝土内墙由 track 改为 fixed_scene；右直道尽头的轮胎堆由 track / runoff_grass 改为 fixed_scene；记录仍是 AI 初稿（draft_pending_review），未审核"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 1159)",
+ "annotation_status": "AI draft / 待用户审核",
+ "draft_source": "AI draft polygons drawn by Claude (hand polygons in frame 0 coordinates mapped by the SIFT homography chain); no segmentation model; needs human review"
+}

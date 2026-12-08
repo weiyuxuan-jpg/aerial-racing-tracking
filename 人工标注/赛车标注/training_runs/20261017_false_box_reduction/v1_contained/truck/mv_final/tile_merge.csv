@@ -1,0 +1,9 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,cut_orphans
+素材/航拍卡车比赛.mp4,model.onnx,nms,car,0.3,0.5,0.8,4.0,0.25,200,214,123,77,91,0.575,0.615,0.594,0.565,0.871,0.893,3.5,100,0.27,82,0.951,18,1.0,0.0,0.0,0.0,81.0,10.0,3
+素材/航拍卡车比赛.mp4,model.onnx,nms,car_iou03,0.3,0.3,0.8,4.0,0.25,200,214,123,77,91,0.575,0.615,0.594,0.565,0.871,0.893,3.5,100,0.27,82,0.951,18,1.0,,,,,,3
+素材/航拍卡车比赛.mp4,model.onnx,nms,car@0.1,0.1,0.5,0.8,4.0,0.25,200,314,135,65,179,0.43,0.675,0.525,0.565,0.86,0.882,6.885,100,0.37,82,0.976,18,1.0,,,,,,3
+素材/航拍卡车比赛.mp4,model.onnx,nms,car@0.5,0.5,0.5,0.8,4.0,0.25,200,167,111,89,56,0.665,0.555,0.605,0.565,0.879,0.901,2.154,100,0.19,82,0.915,18,0.944,,,,,,3
+素材/航拍卡车比赛.mp4,model.onnx,contained,car,0.3,0.5,0.8,4.0,0.25,200,203,123,77,80,0.606,0.615,0.61,0.574,0.871,0.893,3.077,100,0.27,82,0.951,18,1.0,0.0,0.0,0.0,79.0,1.0,3
+素材/航拍卡车比赛.mp4,model.onnx,contained,car_iou03,0.3,0.3,0.8,4.0,0.25,200,203,123,77,80,0.606,0.615,0.61,0.574,0.871,0.893,3.077,100,0.27,82,0.951,18,1.0,,,,,,3
+素材/航拍卡车比赛.mp4,model.onnx,contained,car@0.1,0.1,0.5,0.8,4.0,0.25,200,296,135,65,161,0.456,0.675,0.544,0.574,0.86,0.882,6.192,100,0.37,82,0.976,18,1.0,,,,,,3
+素材/航拍卡车比赛.mp4,model.onnx,contained,car@0.5,0.5,0.5,0.8,4.0,0.25,200,163,111,89,52,0.681,0.555,0.612,0.574,0.879,0.901,2.0,100,0.19,82,0.915,18,0.944,,,,,,3

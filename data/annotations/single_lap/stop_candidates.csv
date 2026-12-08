@@ -1,0 +1,2 @@
+cand_id,start_frame,end_frame,start_s,end_s,duration_s,x,y,w,h,start_evidence,end_evidence,speed_before_cs,speed_after_cs,region,box_source,time_base,decision,context,in_pit_or_grid,decided_by,decided_on,notes
+c01,3233,3291,55.995,56.999,1.0,1441.6,750.4,94.1,119.3,moved_in,moved_away,1.11,0.69,track,人工标注/赛车标注/single_lap/annotations/boxes_ai_draft.csv (用户已审核确认),素材/航拍单车跑圈素材.mov,not_stop,,,Yuxuan Wei,2026-10-19,

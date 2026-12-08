@@ -1,0 +1,190 @@
+{
+ "video": "素材/航拍卡车比赛.mp4",
+ "sha256": "48e8749a0e336334c06afd9e6efe684eb32fa746f91cea18b2dc8ec6ef18e5df",
+ "width": 1920,
+ "height": 1080,
+ "fps": 29.97002997002997,
+ "frames_total": 407,
+ "duration_s": 13.5802,
+ "decoder": "OpenCV FFmpeg 顺序解码，帧号从 0 开始；时间戳 = 帧号 / fps",
+ "base_interval_s": 1.0,
+ "dense_segments": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.0,
+   "interval_s": 0.5,
+   "reason": "卡车在发车直道成队行驶、发夹弯处车辆接近"
+  },
+  {
+   "start_s": 4.5,
+   "end_s": 8.5,
+   "interval_s": 0.5,
+   "reason": "蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "start_s": 10.5,
+   "end_s": 13.5,
+   "interval_s": 0.5,
+   "reason": "青色卡车与红色卡车前后接近，青色卡车驶出画面底部"
+  }
+ ],
+ "sample_count": 26,
+ "samples": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "decoder_pts_s": 0.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 15,
+   "time_s": 0.5005,
+   "decoder_pts_s": 0.5005,
+   "reason": "加密（约每 0.5 秒）：卡车在发车直道成队行驶、发夹弯处车辆接近"
+  },
+  {
+   "frame": 30,
+   "time_s": 1.001,
+   "decoder_pts_s": 1.001,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 45,
+   "time_s": 1.5015,
+   "decoder_pts_s": 1.5015,
+   "reason": "加密（约每 0.5 秒）：卡车在发车直道成队行驶、发夹弯处车辆接近"
+  },
+  {
+   "frame": 60,
+   "time_s": 2.002,
+   "decoder_pts_s": 2.002,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 75,
+   "time_s": 2.5025,
+   "decoder_pts_s": 2.5025,
+   "reason": "加密（约每 0.5 秒）：卡车在发车直道成队行驶、发夹弯处车辆接近"
+  },
+  {
+   "frame": 90,
+   "time_s": 3.003,
+   "decoder_pts_s": 3.003,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 120,
+   "time_s": 4.004,
+   "decoder_pts_s": 4.004,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 135,
+   "time_s": 4.5045,
+   "decoder_pts_s": 4.5045,
+   "reason": "加密（约每 0.5 秒）：蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "frame": 150,
+   "time_s": 5.005,
+   "decoder_pts_s": 5.005,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 165,
+   "time_s": 5.5055,
+   "decoder_pts_s": 5.5055,
+   "reason": "加密（约每 0.5 秒）：蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "frame": 180,
+   "time_s": 6.006,
+   "decoder_pts_s": 6.006,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 195,
+   "time_s": 6.5065,
+   "decoder_pts_s": 6.5065,
+   "reason": "加密（约每 0.5 秒）：蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "frame": 210,
+   "time_s": 7.007,
+   "decoder_pts_s": 7.007,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 225,
+   "time_s": 7.5075,
+   "decoder_pts_s": 7.5075,
+   "reason": "加密（约每 0.5 秒）：蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "frame": 240,
+   "time_s": 8.008,
+   "decoder_pts_s": 8.008,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 255,
+   "time_s": 8.5085,
+   "decoder_pts_s": 8.5085,
+   "reason": "加密（约每 0.5 秒）：蓝色与灰白色赛车卡车前后紧跟、过弯接近，黄色卡车随后驶出画面"
+  },
+  {
+   "frame": 270,
+   "time_s": 9.009,
+   "decoder_pts_s": 9.009,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 300,
+   "time_s": 10.01,
+   "decoder_pts_s": 10.01,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 315,
+   "time_s": 10.5105,
+   "decoder_pts_s": 10.5105,
+   "reason": "加密（约每 0.5 秒）：青色卡车与红色卡车前后接近，青色卡车驶出画面底部"
+  },
+  {
+   "frame": 330,
+   "time_s": 11.011,
+   "decoder_pts_s": 11.011,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 345,
+   "time_s": 11.5115,
+   "decoder_pts_s": 11.5115,
+   "reason": "加密（约每 0.5 秒）：青色卡车与红色卡车前后接近，青色卡车驶出画面底部"
+  },
+  {
+   "frame": 360,
+   "time_s": 12.012,
+   "decoder_pts_s": 12.012,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 375,
+   "time_s": 12.5125,
+   "decoder_pts_s": 12.5125,
+   "reason": "加密（约每 0.5 秒）：青色卡车与红色卡车前后接近，青色卡车驶出画面底部"
+  },
+  {
+   "frame": 390,
+   "time_s": 13.013,
+   "decoder_pts_s": 13.013,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 405,
+   "time_s": 13.5135,
+   "decoder_pts_s": 13.5135,
+   "reason": "加密（约每 0.5 秒）：青色卡车与红色卡车前后接近，青色卡车驶出画面底部"
+  }
+ ]
+}

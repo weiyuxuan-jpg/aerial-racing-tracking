@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍赛车画面3.mp4,model.onnx,car,car,0.4,0.5,True,32,336,349,267,69,82,0.765,0.795,0.78,0.823,0.855,0.88,2.562
+素材/航拍赛车画面3.mp4,model.onnx,car_strict,car,0.4,0.5,False,32,336,349,262,74,87,0.751,0.78,0.765,0.806,0.864,0.881,2.719
+素材/航拍赛车画面3.mp4,model.onnx,car_iou03,car,0.4,0.3,True,32,336,349,267,69,82,0.765,0.795,0.78,0.823,0.855,0.88,2.562
+素材/航拍赛车画面3.mp4,model.onnx,vehicle,"car,truck,bus,motorcycle",0.4,0.5,True,32,336,348,267,69,81,0.767,0.795,0.781,0.823,0.855,0.88,2.531
+素材/航拍赛车画面3.mp4,model.onnx,car@0.1,car,0.1,0.5,True,32,336,437,291,45,146,0.666,0.866,0.753,0.823,0.848,0.874,4.562
+素材/航拍赛车画面3.mp4,model.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,32,336,436,291,45,145,0.667,0.866,0.754,0.823,0.848,0.874,4.531
+素材/航拍赛车画面3.mp4,model.onnx,car@0.2,car,0.2,0.5,True,32,336,397,282,54,115,0.71,0.839,0.769,0.823,0.851,0.877,3.594
+素材/航拍赛车画面3.mp4,model.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,32,336,396,282,54,114,0.712,0.839,0.77,0.823,0.851,0.877,3.562
+素材/航拍赛车画面3.mp4,model.onnx,car@0.5,car,0.5,0.5,True,32,336,324,257,79,67,0.793,0.765,0.779,0.823,0.858,0.883,2.094
+素材/航拍赛车画面3.mp4,model.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,32,336,323,257,79,66,0.796,0.765,0.78,0.823,0.858,0.883,2.062

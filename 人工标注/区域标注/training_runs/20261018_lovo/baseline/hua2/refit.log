@@ -1,0 +1,11 @@
+{'iter': 50, 'loss': 0.6025, 'minutes': 0.83}
+{'iter': 100, 'loss': 0.2717, 'minutes': 1.63}
+{'iter': 150, 'loss': 0.2549, 'minutes': 2.43}
+{'iter': 200, 'loss': 0.2641, 'minutes': 3.23}
+{'iter': 250, 'loss': 0.1743, 'minutes': 4.04}
+{'iter': 300, 'loss': 0.1362, 'minutes': 4.87}
+{'iter': 350, 'loss': 0.0773, 'minutes': 5.71}
+{'iter': 400, 'loss': 0.0896, 'minutes': 6.52}
+{'iter': 450, 'loss': 0.0863, 'minutes': 7.32}
+{'iter': 500, 'loss': 0.0857, 'minutes': 8.12}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/baseline/hua2/model/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/baseline/hua2/model/model.json

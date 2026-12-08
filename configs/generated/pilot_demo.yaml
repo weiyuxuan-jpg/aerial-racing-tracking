@@ -1,0 +1,65 @@
+# GENERATED DRAFT by scripts/prepare_video.py, 2026-10-15 23:24. NOT reviewed by a person.
+# Each line says whether a value was measured from the video, is an estimate or a
+# suggestion, or needs a person. Read the report first:
+#   outputs/prepare/pilot_demo/report.md
+# No car detector was used: the targets are MOVING-OBJECT candidates (motion-compensated
+# frame differencing). Confirm or redraw each box before running, e.g.:
+#   python scripts/pick_box.py --config <this file> --shot pilot_demo_t1 --write
+#   python scripts/run_real_shot.py --config <this file> --shot pilot_demo_t1
+# Only the entries below differ from the base config.
+extends: ../default.yaml
+
+real_shots:
+  pilot_demo_t1:   # moving-object candidate t1 (motion 2.56, persistent); NOT confirmed as a car
+    video: data/raw/shot01_aerial.mp4   # measured: the input file
+    init_frame: 68   # suggestion: sampled frame with this candidate
+    init_box: [368, 142, 64, 12]   # suggestion from frame differencing, often loose; redraw
+    reinit_boxes: {}   # reviewer input: none yet
+    end_frame: null   # null = to the end of the video
+    overlay_boxes: []   # suggestion: overlays, confidence >= 0.9
+    hidden_spans: []   # reviewer input: frames where the target is hidden
+    car_length_px: 64   # estimate: longer side of the box; Kalman noise only
+    approx_px_per_m: null   # unknown: no measured scale, so no km/h (px/s only)
+    car_size_m: null   # unknown: local speeds stay in car sizes/s, not km/h
+    reference: frame0   # suggestion: median zoom 0.01 %/frame and roll 0.02 deg/frame are small
+  pilot_demo_t2:   # moving-object candidate t2 (motion 2.47, persistent); NOT confirmed as a car
+    video: data/raw/shot01_aerial.mp4   # measured: the input file
+    init_frame: 68   # suggestion: sampled frame with this candidate
+    init_box: [1020, 150, 51, 22]   # suggestion from frame differencing, often loose; redraw
+    reinit_boxes: {}   # reviewer input: none yet
+    end_frame: null   # null = to the end of the video
+    overlay_boxes: []   # suggestion: overlays, confidence >= 0.9
+    hidden_spans: []   # reviewer input: frames where the target is hidden
+    car_length_px: 51   # estimate: longer side of the box; Kalman noise only
+    approx_px_per_m: null   # unknown: no measured scale, so no km/h (px/s only)
+    car_size_m: null   # unknown: local speeds stay in car sizes/s, not km/h
+    reference: frame0   # suggestion: median zoom 0.01 %/frame and roll 0.02 deg/frame are small
+  pilot_demo_t3:   # moving-object candidate t3 (motion 2.45, persistent); NOT confirmed as a car
+    video: data/raw/shot01_aerial.mp4   # measured: the input file
+    init_frame: 68   # suggestion: sampled frame with this candidate
+    init_box: [469, 133, 49, 20]   # suggestion from frame differencing, often loose; redraw
+    reinit_boxes: {}   # reviewer input: none yet
+    end_frame: null   # null = to the end of the video
+    overlay_boxes: []   # suggestion: overlays, confidence >= 0.9
+    hidden_spans: []   # reviewer input: frames where the target is hidden
+    car_length_px: 49   # estimate: longer side of the box; Kalman noise only
+    approx_px_per_m: null   # unknown: no measured scale, so no km/h (px/s only)
+    car_size_m: null   # unknown: local speeds stay in car sizes/s, not km/h
+    reference: frame0   # suggestion: median zoom 0.01 %/frame and roll 0.02 deg/frame are small
+  pilot_demo_t4:   # moving-object candidate t4 (motion 2.26, persistent); NOT confirmed as a car
+    video: data/raw/shot01_aerial.mp4   # measured: the input file
+    init_frame: 68   # suggestion: sampled frame with this candidate
+    init_box: [1197, 189, 48, 26]   # suggestion from frame differencing, often loose; redraw
+    reinit_boxes: {}   # reviewer input: none yet
+    end_frame: null   # null = to the end of the video
+    overlay_boxes: []   # suggestion: overlays, confidence >= 0.9
+    hidden_spans: []   # reviewer input: frames where the target is hidden
+    car_length_px: 48   # estimate: longer side of the box; Kalman noise only
+    approx_px_per_m: null   # unknown: no measured scale, so no km/h (px/s only)
+    car_size_m: null   # unknown: local speeds stay in car sizes/s, not km/h
+    reference: frame0   # suggestion: median zoom 0.01 %/frame and roll 0.02 deg/frame are small
+
+# Registration: the base config's parameters are used as they are (not tuned for this
+# video). Sampled windows: valid 100%, inlier ratio median 0.9715, residual median 0.25 px. If many links
+# fail the quality checks, a per-shot override (as for solberg_crash) may help; it is
+# NOT set here, because only a test run can show that it does.

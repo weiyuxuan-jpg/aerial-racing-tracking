@@ -1,0 +1,44 @@
+{
+ "started_at": "2026-10-17T01:09:22-04:00",
+ "manifest": "人工标注/training_runs/20261017_yolox_finetune/data_manifest.json",
+ "fold": {
+  "fold": "fold1",
+  "train": [
+   "single_lap"
+  ],
+  "val": [
+   "overtaking"
+  ],
+  "train_frames": 104,
+  "train_boxes": 104,
+  "val_frames": 82,
+  "val_boxes": 163
+ },
+ "train_frames": 104,
+ "train_boxes": 104,
+ "model": "yolox_l",
+ "init_weights": "models/yolox_l/yolox_l.pth",
+ "init_sha256": "1e6b7fa6240375370b2a8a8eab9066b3cdd43fd1d0bfa8d2027fd3a51def2917",
+ "yolox_source": "YOLOX 0.3.0 (third_party/YOLOX-0.3.0, Apache-2.0), MPS-safe overrides",
+ "classes": "80-class COCO head kept; every box trained as COCO car (id 2)",
+ "frozen": "backbone (CSPDarknet); neck and head trained",
+ "views": "25% whole frame letterboxed to 640; 75% square crop 640-1600 px (80% around a car) resized to 640; flip 0.5; brightness/contrast 0.8 prob; letterbox top-left pad 114",
+ "optimizer": "SGD nesterov momentum 0.9, lr 0.002, wd 5e-4 (not norms/biases)",
+ "schedule": "30 warm-up iters, cosine to 5%, 500 iters, batch 8",
+ "device": "mps",
+ "seed": 0,
+ "software": {
+  "python": "3.12.15",
+  "torch": "2.14.1",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6-arm64-arm-64bit"
+ },
+ "load_state_dict": "<All keys matched successfully>",
+ "unexpected": [],
+ "finished_at": "2026-10-17T01:26:38-04:00",
+ "train_minutes": 17.3,
+ "model_final_sha256": "a34dbdbaa0d3e5e35dc4f41cc9d54ec702614a0fc3eca1e811e31c7a938ee94d",
+ "onnx": "人工标注/training_runs/20261017_yolox_finetune/yolox_l/fold1/model.onnx",
+ "onnx_sha256": "0392c0ccfb1f51fb1b5babac4222d975ed6ed475be556d2a6bb1606de7cee4ad"
+}

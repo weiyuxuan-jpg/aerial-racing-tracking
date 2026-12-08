@@ -1,0 +1,4 @@
+# Task A-5 baseline: the default before 2026-10-19's C1 change, i.e. the A-4 final setting (C1's
+# validity = registration.quality, inlier ratio >= 0.5; C2's = registration.direct_valid), A-1's
+# split on. Its results are those of the A-4 final run, outputs/a4_direct/final/.
+extends: a4_final.yaml

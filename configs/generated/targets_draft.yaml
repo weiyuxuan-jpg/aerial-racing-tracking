@@ -1,0 +1,46 @@
+# DRAFT target cars (scripts/draft_target_cars.py): the top candidate of each shot,
+# for trying run_real_shot.py before choosing. Not a decision: choose with
+# draft_target_cars.py --shot <shot> --choose N --write (into configs/default.yaml).
+extends: ../default.yaml
+real_shots:
+  hua2:                # DRAFT: top candidate, not chosen yet
+    video: data/raw/hua2.mp4
+    init_frame: 0
+    init_box: [3078, 1130, 107, 45]   # candidate 1 of draft_target_cars.py (seen driving 19.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 107     # the box's longer side at init_frame
+    approx_px_per_m: null
+  hua3:                # DRAFT: top candidate, not chosen yet
+    video: data/raw/hua3.mp4
+    init_frame: 0
+    init_box: [1643, 1188, 86, 34]   # candidate 1 of draft_target_cars.py (seen driving 11.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 86     # the box's longer side at init_frame
+    approx_px_per_m: null
+  track_parking:                # DRAFT: top candidate, not chosen yet
+    video: data/raw/track_parking.mp4
+    init_frame: 0
+    init_box: [840, 305, 18, 9]   # candidate 1 of draft_target_cars.py (seen driving 4.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 18     # the box's longer side at init_frame
+    approx_px_per_m: null
+  bend_race:                # DRAFT: top candidate, not chosen yet
+    video: data/raw/bend_race.mp4
+    init_frame: 0
+    init_box: [2383, 30, 78, 59]   # candidate 1 of draft_target_cars.py (seen driving 3.5 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 78     # the box's longer side at init_frame
+    approx_px_per_m: null
+  karting:                # DRAFT: top candidate, not chosen yet
+    video: data/raw/karting.mp4
+    init_frame: 0
+    init_box: [1328, 883, 45, 23]   # candidate 1 of draft_target_cars.py (seen driving 1.5 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 45     # the box's longer side at init_frame
+    approx_px_per_m: null
+    car_size_m: 1.6           # kart ~1.8 x 1.4 m (task C-1); km/h only

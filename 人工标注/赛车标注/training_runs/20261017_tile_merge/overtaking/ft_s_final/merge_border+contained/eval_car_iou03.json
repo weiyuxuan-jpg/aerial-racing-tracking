@@ -1,0 +1,43 @@
+{
+ "video": "素材/航拍超车素材.mov",
+ "truth": "人工标注/new_video_annotations_20261016/overtaking/boxes_ai_draft.csv",
+ "pred": "/Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_tile_merge/overtaking/ft_s_final/merge_border+contained/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "tile_merge": "border+contained",
+ "iou": 0.3,
+ "centre_rule_for_small_boxes": true,
+ "frames_scored": 82,
+ "score_threshold": 0.3,
+ "true_boxes": 163,
+ "predicted_boxes": 163,
+ "true_positives": 163,
+ "misses": 0,
+ "false_boxes": 0,
+ "recall": 1.0,
+ "precision": 1.0,
+ "f1": 1.0,
+ "false_boxes_per_frame": 0.0,
+ "matched_iou_mean": 0.909,
+ "matched_iou_median": 0.923,
+ "matched_iou_min": 0.567,
+ "matched_below_iou_0.5": 0,
+ "ap": 1.0,
+ "recall_by_size": {
+  "large": 1.0,
+  "medium": 1.0
+ },
+ "true_boxes_by_size": {
+  "large": 161,
+  "medium": 2
+ },
+ "recall_by_visibility": {
+  "full": 1.0
+ },
+ "boxes_or_frames_without_annotator": 0,
+ "rows_without_checked_by": 0,
+ "human_reference": true,
+ "miss_list": [],
+ "false_list": []
+}

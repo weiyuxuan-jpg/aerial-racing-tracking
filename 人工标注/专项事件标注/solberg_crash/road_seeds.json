@@ -1,0 +1,297 @@
+{
+ "video": "data/raw/solberg_crash.mp4",
+ "annotator": "claude-draft (needs human verification)",
+ "note": "Seed points (full-resolution px of that frame) on the drivable road surface, and boxes to exclude (the car where it covers the road). scripts/draft_road_annotation.py grows the road from these seeds on a grey/beige-surface mask; the result is a drawing aid that the annotator reviews, not ground truth by itself. Keyframes avoid moments where the car touches the road edge that matters. Frames before 60 (straight road, car on it, before any event) have no road map: the early footage is hazy and the tarmac has the same colour as the vines, so it is left unevaluated rather than guessed.",
+ "keyframes": {
+  "60": {
+   "seeds": [
+    [
+     1323,
+     1323
+    ],
+    [
+     1852,
+     1014
+    ],
+    [
+     2205,
+     772
+    ],
+    [
+     2100,
+     800
+    ],
+    [
+     2400,
+     640
+    ]
+   ],
+   "exclude": [
+    [
+     1880,
+     840,
+     120,
+     90
+    ]
+   ],
+   "mask": {
+    "sat_max": 90,
+    "val_min": 35,
+    "green_margin": 8
+   },
+   "use_for": [],
+   "note": "not used: road near the car not captured"
+  },
+  "90": {
+   "seeds": [
+    [
+     2550,
+     520
+    ],
+    [
+     2080,
+     1050
+    ],
+    [
+     2290,
+     1460
+    ],
+    [
+     2350,
+     700
+    ],
+    [
+     2200,
+     820
+    ]
+   ],
+   "exclude": [
+    [
+     1990,
+     850,
+     130,
+     110
+    ]
+   ],
+   "mask": {
+    "sat_max": 90,
+    "val_min": 35,
+    "green_margin": 8
+   },
+   "use_for": [],
+   "note": "not used: leaks into the crowd, misses the stretch under the car"
+  },
+  "130": {
+   "seeds": [
+    [
+     1450,
+     420
+    ],
+    [
+     1910,
+     760
+    ],
+    [
+     2480,
+     1110
+    ],
+    [
+     2480,
+     1420
+    ]
+   ],
+   "exclude": [],
+   "uncertain": [
+    {
+     "bbox": [
+      1300,
+      380,
+      300,
+      260
+     ],
+     "reason": "outer edge of the first bend hidden by the car's dust cloud"
+    }
+   ],
+   "use_for": [
+    75,
+    147
+   ]
+  },
+  "150": {
+   "seeds": [
+    [
+     870,
+     280
+    ],
+    [
+     1394,
+     538
+    ],
+    [
+     1880,
+     760
+    ],
+    [
+     2055,
+     850
+    ],
+    [
+     2099,
+     1244
+    ],
+    [
+     2055,
+     1464
+    ],
+    [
+     1100,
+     450
+    ],
+    [
+     1500,
+     600
+    ],
+    [
+     1700,
+     690
+    ]
+   ],
+   "exclude": [],
+   "mask": {
+    "sat_max": 75,
+    "val_min": 50,
+    "green_margin": 12
+   },
+   "uncertain": [
+    {
+     "bbox": [
+      700,
+      80,
+      600,
+      330
+     ],
+     "reason": "top-left bend merges with spectators / dust"
+    }
+   ],
+   "use_for": [
+    148,
+    165
+   ]
+  },
+  "180": {
+   "seeds": [
+    [
+     441,
+     238
+    ],
+    [
+     1103,
+     503
+    ],
+    [
+     1544,
+     723
+    ],
+    [
+     1764,
+     1076
+    ],
+    [
+     1720,
+     1517
+    ]
+   ],
+   "exclude": [],
+   "use_for": [
+    166,
+    190
+   ]
+  },
+  "200": {
+   "seeds": [
+    [
+     587,
+     282
+    ],
+    [
+     1028,
+     459
+    ],
+    [
+     1468,
+     635
+    ],
+    [
+     1733,
+     1076
+    ],
+    [
+     1689,
+     1517
+    ]
+   ],
+   "exclude": [],
+   "use_for": [
+    191,
+    220
+   ]
+  },
+  "240": {
+   "seeds": [
+    [
+     1000,
+     300
+    ],
+    [
+     1170,
+     720
+    ],
+    [
+     1085,
+     1160
+    ],
+    [
+     1000,
+     1500
+    ]
+   ],
+   "exclude": [
+    [
+     2150,
+     1000,
+     350,
+     350
+    ]
+   ],
+   "uncertain": [
+    {
+     "bbox": [
+      1150,
+      950,
+      750,
+      150
+     ],
+     "reason": "dark crack / shadow band across the road"
+    }
+   ],
+   "use_for": [
+    221,
+    329
+   ]
+  }
+ },
+ "exclude_all": [
+  [
+   100,
+   105,
+   470,
+   160
+  ],
+  [
+   535,
+   1440,
+   260,
+   100
+  ]
+ ]
+}

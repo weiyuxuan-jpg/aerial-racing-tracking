@@ -1,0 +1,334 @@
+{
+ "video": "素材/航拍赛道与停车场赛车.mp4",
+ "sha256": "cfa35a970671da5751a3a3c4d7184b2e0472442eb01796146bfb20a95db0c2c2",
+ "width": 1280,
+ "height": 720,
+ "fps": 29.97002997002997,
+ "frames_total": 1048,
+ "duration_s": 34.9683,
+ "decoder": "OpenCV FFmpeg 顺序解码，帧号从 0 开始；时间戳 = 帧号 / fps（已与解码器时间戳逐帧核对）",
+ "base_interval_s": 1.0,
+ "dense_segments": [
+  {
+   "start_s": 0.0,
+   "end_s": 3.0,
+   "interval_s": 0.5,
+   "reason": "维修通道内有车辆停放 / 进出，左直道多车行驶"
+  },
+  {
+   "start_s": 20.5,
+   "end_s": 26.5,
+   "interval_s": 0.5,
+   "reason": "约 5 辆赛车在弯道成团行驶、相互接近"
+  }
+ ],
+ "sample_count": 51,
+ "samples": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "decoder_pts_s": 0.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 15,
+   "time_s": 0.5005,
+   "decoder_pts_s": 0.5005,
+   "reason": "加密（约每 0.5 秒）：维修通道内有车辆停放 / 进出，左直道多车行驶"
+  },
+  {
+   "frame": 30,
+   "time_s": 1.001,
+   "decoder_pts_s": 1.001,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 45,
+   "time_s": 1.5015,
+   "decoder_pts_s": 1.5015,
+   "reason": "加密（约每 0.5 秒）：维修通道内有车辆停放 / 进出，左直道多车行驶"
+  },
+  {
+   "frame": 60,
+   "time_s": 2.002,
+   "decoder_pts_s": 2.002,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 75,
+   "time_s": 2.5025,
+   "decoder_pts_s": 2.5025,
+   "reason": "加密（约每 0.5 秒）：维修通道内有车辆停放 / 进出，左直道多车行驶"
+  },
+  {
+   "frame": 90,
+   "time_s": 3.003,
+   "decoder_pts_s": 3.003,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 120,
+   "time_s": 4.004,
+   "decoder_pts_s": 4.004,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 150,
+   "time_s": 5.005,
+   "decoder_pts_s": 5.005,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 180,
+   "time_s": 6.006,
+   "decoder_pts_s": 6.006,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 210,
+   "time_s": 7.007,
+   "decoder_pts_s": 7.007,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 240,
+   "time_s": 8.008,
+   "decoder_pts_s": 8.008,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 270,
+   "time_s": 9.009,
+   "decoder_pts_s": 9.009,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 300,
+   "time_s": 10.01,
+   "decoder_pts_s": 10.01,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 330,
+   "time_s": 11.011,
+   "decoder_pts_s": 11.011,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 360,
+   "time_s": 12.012,
+   "decoder_pts_s": 12.012,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 390,
+   "time_s": 13.013,
+   "decoder_pts_s": 13.013,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 420,
+   "time_s": 14.014,
+   "decoder_pts_s": 14.014,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 450,
+   "time_s": 15.015,
+   "decoder_pts_s": 15.015,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 480,
+   "time_s": 16.016,
+   "decoder_pts_s": 16.016,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 510,
+   "time_s": 17.017,
+   "decoder_pts_s": 17.017,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 540,
+   "time_s": 18.018,
+   "decoder_pts_s": 18.018,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 570,
+   "time_s": 19.019,
+   "decoder_pts_s": 19.019,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 600,
+   "time_s": 20.02,
+   "decoder_pts_s": 20.02,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 614,
+   "time_s": 20.4871,
+   "decoder_pts_s": 20.4871,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 629,
+   "time_s": 20.9876,
+   "decoder_pts_s": 20.9876,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 630,
+   "time_s": 21.021,
+   "decoder_pts_s": 21.021,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 644,
+   "time_s": 21.4881,
+   "decoder_pts_s": 21.4881,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 659,
+   "time_s": 21.9886,
+   "decoder_pts_s": 21.9886,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 660,
+   "time_s": 22.022,
+   "decoder_pts_s": 22.022,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 674,
+   "time_s": 22.4891,
+   "decoder_pts_s": 22.4891,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 689,
+   "time_s": 22.9896,
+   "decoder_pts_s": 22.9896,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 690,
+   "time_s": 23.023,
+   "decoder_pts_s": 23.023,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 704,
+   "time_s": 23.4901,
+   "decoder_pts_s": 23.4901,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 719,
+   "time_s": 23.9906,
+   "decoder_pts_s": 23.9906,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 720,
+   "time_s": 24.024,
+   "decoder_pts_s": 24.024,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 734,
+   "time_s": 24.4911,
+   "decoder_pts_s": 24.4911,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 749,
+   "time_s": 24.9916,
+   "decoder_pts_s": 24.9916,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 750,
+   "time_s": 25.025,
+   "decoder_pts_s": 25.025,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 764,
+   "time_s": 25.4921,
+   "decoder_pts_s": 25.4921,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 779,
+   "time_s": 25.9926,
+   "decoder_pts_s": 25.9926,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 780,
+   "time_s": 26.026,
+   "decoder_pts_s": 26.026,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 794,
+   "time_s": 26.4931,
+   "decoder_pts_s": 26.4931,
+   "reason": "加密（约每 0.5 秒）：约 5 辆赛车在弯道成团行驶、相互接近"
+  },
+  {
+   "frame": 810,
+   "time_s": 27.027,
+   "decoder_pts_s": 27.027,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 840,
+   "time_s": 28.028,
+   "decoder_pts_s": 28.028,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 870,
+   "time_s": 29.029,
+   "decoder_pts_s": 29.029,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 900,
+   "time_s": 30.03,
+   "decoder_pts_s": 30.03,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 930,
+   "time_s": 31.031,
+   "decoder_pts_s": 31.031,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 960,
+   "time_s": 32.032,
+   "decoder_pts_s": 32.032,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 990,
+   "time_s": 33.033,
+   "decoder_pts_s": 33.033,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1020,
+   "time_s": 34.034,
+   "decoder_pts_s": 34.034,
+   "reason": "常规（约每 1 秒）"
+  }
+ ]
+}

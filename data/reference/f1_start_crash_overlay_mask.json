@@ -1,0 +1,31 @@
+{
+ "mask": "data/reference/f1_start_crash_overlay_mask.png",
+ "video": "data/raw/f1_start_crash.mp4",
+ "size": [
+  2412,
+  1310
+ ],
+ "convention": "255 = usable background, 0 = overlay (excluded from registration); one static mask for every frame",
+ "regions": [
+  {
+   "name": "drafted_0",
+   "box": [
+    104,
+    0,
+    184,
+    137
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "overlay_share": 0.979,
+   "source": "scripts/draft_overlay_mask.py (aerialrace.overlay_draft)"
+  }
+ ],
+ "excluded_fraction": 0.008,
+ "mask_sha256": "0ef9a25ea132953dd0e95d11c0191bb0e7d3f85fa2dbd4cf15733866799382a2",
+ "created": "2026-10-20",
+ "created_by": "scripts/draft_overlay_mask.py (automatic draft)",
+ "review": "confirmed by the user (Yuxuan Wei) on 2026-10-20 after looking at outputs/overlay_masks/f1_start_crash/preview.jpg (task A-2)",
+ "preview": "outputs/overlay_masks/f1_start_crash/preview.jpg",
+ "status": "confirmed"
+}

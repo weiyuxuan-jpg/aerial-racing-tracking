@@ -1,0 +1,100 @@
+{
+ "shot": "f1_start_crash",
+ "video": "data/raw/f1_start_crash.mp4",
+ "segments": [
+  [
+   0,
+   416
+  ]
+ ],
+ "size": [
+  2412,
+  1310
+ ],
+ "regions": [
+  {
+   "box": [
+    104,
+    0,
+    184,
+    137
+   ],
+   "area_px": 7272,
+   "windows": [
+    [
+     0,
+     138
+    ],
+    [
+     139,
+     277
+    ],
+    [
+     278,
+     416
+    ]
+   ],
+   "windows_checked": 3,
+   "persistent": true,
+   "overlay_share": 0.979,
+   "accepted": true
+  },
+  {
+   "box": [
+    104,
+    0,
+    154,
+    167
+   ],
+   "area_px": 3636,
+   "windows": [
+    [
+     0,
+     138
+    ],
+    [
+     139,
+     277
+    ],
+    [
+     278,
+     416
+    ]
+   ],
+   "windows_checked": 3,
+   "persistent": true,
+   "overlay_share": 0.66,
+   "accepted": false
+  }
+ ],
+ "pairs": 212,
+ "pairs_voting": 208,
+ "checked_fraction": 0.9977,
+ "excluded_fraction": 0.008,
+ "params": {
+  "work_width": 960,
+  "anchors_per_s": 8.0,
+  "gaps_s": [
+   0.2,
+   1.0
+  ],
+  "min_shift_px": 12.0,
+  "window_s": 4.0,
+  "cell_px": 12,
+  "min_std": 6.0,
+  "min_ncc": 0.8,
+  "min_gap": 0.3,
+  "min_pairs": 3,
+  "min_share": 0.8,
+  "min_matches": 30,
+  "close_cells": 2,
+  "min_area": 0.0002,
+  "pad_px": 16,
+  "persistent_share": 0.5,
+  "accept_share": 0.9,
+  "min_cells": 3
+ },
+ "current_mask": null,
+ "vs_current": null,
+ "status": "draft: confirm by looking at preview.jpg"
+}

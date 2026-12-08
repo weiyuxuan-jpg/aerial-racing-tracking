@@ -1,0 +1,60 @@
+{
+ "decision": "用户决定（Yuxuan Wei，2026-10-18，对话中给出）：原 uncertain（红色）区域都是赛道缓冲区，改为 runoff_grass；直道下边界改到斜线平行四边形网格最下面的白线",
+ "status_after": "draft_pending_review / AI draft / 待用户审核; reviewer empty",
+ "frames": {
+  "0": {
+   "changed_percent": 51.66,
+   "transitions_percent": {
+    "track->runoff_grass": 0.01,
+    "uncertain->track": 2.98,
+    "uncertain->runoff_grass": 48.67
+   },
+   "uncertain_after": 0
+  },
+  "25": {
+   "changed_percent": 53.55,
+   "transitions_percent": {
+    "track->runoff_grass": 0.0,
+    "uncertain->track": 3.01,
+    "uncertain->runoff_grass": 50.53
+   },
+   "uncertain_after": 0
+  },
+  "100": {
+   "changed_percent": 54.75,
+   "transitions_percent": {
+    "track->runoff_grass": 0.0,
+    "uncertain->track": 2.97,
+    "uncertain->runoff_grass": 51.77
+   },
+   "uncertain_after": 0
+  },
+  "175": {
+   "changed_percent": 55.31,
+   "transitions_percent": {
+    "track->runoff_grass": 0.0,
+    "uncertain->track": 2.8,
+    "uncertain->runoff_grass": 52.51
+   },
+   "uncertain_after": 0
+  },
+  "275": {
+   "changed_percent": 54.28,
+   "transitions_percent": {
+    "track->runoff_grass": 0.0,
+    "uncertain->track": 2.53,
+    "uncertain->runoff_grass": 51.76
+   },
+   "uncertain_after": 0
+  },
+  "375": {
+   "changed_percent": 53.04,
+   "transitions_percent": {
+    "track->runoff_grass": 0.0,
+    "uncertain->track": 2.3,
+    "uncertain->runoff_grass": 50.73
+   },
+   "uncertain_after": 0
+  }
+ }
+}

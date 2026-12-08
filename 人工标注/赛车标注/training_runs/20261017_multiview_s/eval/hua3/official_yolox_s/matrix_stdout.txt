@@ -1,0 +1,12 @@
+       setting  precision  recall     f1     ap  misses  false_boxes
+0          car      0.313   0.929  0.468  0.562      24          686
+1   car_strict      0.313   0.929  0.468  0.562      24          686
+2    car_iou03      0.313   0.929  0.468  0.562      24          686
+3      vehicle      0.289   0.932  0.441  0.553      23          769
+4      car@0.1      0.207   0.952  0.340  0.562      16         1229
+5  vehicle@0.1      0.177   0.955  0.299  0.553      15         1489
+6      car@0.2      0.261   0.932  0.408  0.562      23          884
+7  vehicle@0.2      0.235   0.935  0.376  0.553      22         1022
+8      car@0.5      0.425   0.845  0.565  0.562      52          385
+9  vehicle@0.5      0.407   0.845  0.550  0.553      52          413
+metrics and reviews in 人工标注/training_runs/20261017_multiview_s/eval/hua3/official_yolox_s

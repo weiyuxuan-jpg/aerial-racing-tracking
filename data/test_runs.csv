@@ -1,0 +1,137 @@
+time,script,shot,stratum,purpose,config_sha256,code,command
+2026-10-19T00:49:09-04:00,feasibility_check,track_parking,full_size,screen,,,"back-filled 2026-10-19: task 0-2 screening (feasibility_check.py, also prepare_video.py), run before the split existed; time = outputs/feasibility/<shot>/summary.json"
+2026-10-19T00:49:27-04:00,feasibility_check,hua2,full_size,screen,,,"back-filled 2026-10-19: task 0-2 screening (feasibility_check.py, also prepare_video.py), run before the split existed; time = outputs/feasibility/<shot>/summary.json"
+2026-10-19T12:02:26-04:00,feasibility_check,karting,kart,screen,,,"back-filled 2026-10-19: task 0-2 screening (feasibility_check.py, also prepare_video.py), run before the split existed; time = outputs/feasibility/<shot>/summary.json"
+2026-12-07T15:02:41-05:00,run_real_shot,hua2,full_size,evaluate,fe28daf1b81fc193,58474ad-dirty,/Users/yuxuanwei/Desktop/racing detect project/scripts/run_real_shot.py --shot hua2 --reuse --no-video --no-clips --test-shot
+2026-12-07T15:03:58-05:00,run_real_shot,track_parking,full_size,evaluate,fe28daf1b81fc193,58474ad-dirty,/Users/yuxuanwei/Desktop/racing detect project/scripts/run_real_shot.py --shot track_parking --reuse --no-video --no-clips --test-shot
+2026-12-07T15:04:37-05:00,run_real_shot,karting,kart,evaluate,fe28daf1b81fc193,58474ad-dirty,/Users/yuxuanwei/Desktop/racing detect project/scripts/run_real_shot.py --shot karting --reuse --no-video --no-clips --test-shot
+2026-12-07T15:55:33-05:00,compare_registration,hua2,full_size,evaluate,fe28daf1b81fc193,58474ad-dirty,scripts/compare_registration.py --shot hua2 track_parking karting --test-shot --no-video
+2026-12-07T15:55:33-05:00,compare_registration,track_parking,full_size,evaluate,fe28daf1b81fc193,58474ad-dirty,scripts/compare_registration.py --shot hua2 track_parking karting --test-shot --no-video
+2026-12-07T15:55:33-05:00,compare_registration,karting,kart,evaluate,fe28daf1b81fc193,58474ad-dirty,scripts/compare_registration.py --shot hua2 track_parking karting --test-shot --no-video
+2026-12-07T15:58:40-05:00,run_real_shot,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/run_real_shot.py --shot hua2 --reuse --no-video --test-shot
+2026-12-07T18:27:39-05:00,compare_registration,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T18:27:39-05:00,compare_registration,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T18:27:39-05:00,compare_registration,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T18:32:54-05:00,run_real_shot,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/run_real_shot.py --shot hua2 --no-video --test-shot
+2026-12-07T18:33:55-05:00,run_real_shot,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/run_real_shot.py --shot track_parking --no-video --test-shot
+2026-12-07T18:34:17-05:00,run_real_shot,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/run_real_shot.py --shot karting --no-video --test-shot
+2026-12-07T18:35:27-05:00,rq1_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T18:35:27-05:00,rq1_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T18:35:27-05:00,rq1_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T18:35:30-05:00,rq2_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T18:35:30-05:00,rq2_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T18:35:30-05:00,rq2_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T18:35:31-05:00,rq3_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T18:35:31-05:00,rq3_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T18:35:31-05:00,rq3_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T18:35:32-05:00,rq4_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T18:35:32-05:00,rq4_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T18:35:32-05:00,rq4_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T18:35:32-05:00,failure_analysis,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T18:35:32-05:00,failure_analysis,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T18:35:32-05:00,failure_analysis,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T18:35:59-05:00,rq1_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split all --test-shot --include-unreviewed
+2026-12-07T18:36:00-05:00,rq1_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split all --test-shot --include-unreviewed
+2026-12-07T18:36:00-05:00,rq1_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq1_real.py --split all --test-shot --include-unreviewed
+2026-12-07T18:36:01-05:00,rq2_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:01-05:00,rq2_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:01-05:00,rq2_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq2_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,rq4_real,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,rq4_real,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,rq4_real,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/rq4_real.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,failure_analysis,hua2,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,failure_analysis,track_parking,full_size,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot --include-unreviewed
+2026-12-07T18:36:03-05:00,failure_analysis,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/failure_analysis.py --test-shot --include-unreviewed
+2026-12-07T19:31:16-05:00,kart_monitor_sensitivity,karting,kart,evaluate,13cbded99b868be7,58474ad-dirty,scripts/kart_monitor_sensitivity.py --test-shot --include-unreviewed
+2026-12-07T19:31:17-05:00,run_real_shot,karting,kart,evaluate,6b2eb4aacf4a861e,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/full_size/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:32:23-05:00,rq2_real,karting,kart,evaluate,6b2eb4aacf4a861e,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/full_size/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:32:24-05:00,run_real_shot,karting,kart,evaluate,597770fe9b1d89d3,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/decel_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:33:32-05:00,rq2_real,karting,kart,evaluate,597770fe9b1d89d3,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/decel_x0.5/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:33:33-05:00,run_real_shot,karting,kart,evaluate,5a07a4274e024420,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/decel_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:34:59-05:00,rq2_real,karting,kart,evaluate,5a07a4274e024420,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/decel_x2/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:35:00-05:00,run_real_shot,karting,kart,evaluate,dcda37ca2980ea18,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/moving_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:36:08-05:00,rq2_real,karting,kart,evaluate,dcda37ca2980ea18,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/moving_x0.5/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:36:09-05:00,run_real_shot,karting,kart,evaluate,c4efcb223a93c768,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/moving_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:37:15-05:00,rq2_real,karting,kart,evaluate,c4efcb223a93c768,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/moving_x2/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:37:16-05:00,run_real_shot,karting,kart,evaluate,291dfb85f9bd9721,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/jump_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:38:22-05:00,rq2_real,karting,kart,evaluate,291dfb85f9bd9721,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/jump_x0.5/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:38:23-05:00,run_real_shot,karting,kart,evaluate,cc503351b6e62a61,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/jump_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:39:29-05:00,rq2_real,karting,kart,evaluate,cc503351b6e62a61,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/jump_x2/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T19:39:30-05:00,run_real_shot,karting,kart,evaluate,9ec82a87dd3f9804,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/kart_physical/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T19:40:36-05:00,rq2_real,karting,kart,evaluate,9ec82a87dd3f9804,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor_draft/runs/kart_physical/config.yaml --entries karting --test-shot --include-unreviewed
+2026-12-07T22:24:14-05:00,compare_registration,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T22:24:14-05:00,compare_registration,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T22:24:14-05:00,compare_registration,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-07T22:29:19-05:00,run_real_shot,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot hua2 --no-video --test-shot
+2026-12-07T22:30:20-05:00,run_real_shot,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot track_parking --no-video --test-shot
+2026-12-07T22:30:41-05:00,run_real_shot,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot karting --no-video --test-shot
+2026-12-07T22:31:55-05:00,rq1_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T22:31:56-05:00,rq1_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T22:31:56-05:00,rq1_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split test --test-shot
+2026-12-07T22:33:15-05:00,rq2_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T22:33:15-05:00,rq2_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T22:33:15-05:00,rq2_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-07T22:33:15-05:00,rq3_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T22:33:15-05:00,rq3_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T22:33:15-05:00,rq3_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-07T22:33:16-05:00,rq4_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T22:33:16-05:00,rq4_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T22:33:16-05:00,rq4_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-07T22:33:17-05:00,failure_analysis,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T22:33:17-05:00,failure_analysis,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T22:33:17-05:00,failure_analysis,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-07T22:33:18-05:00,kart_monitor_sensitivity,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/kart_monitor_sensitivity.py --shot karting --test-shot
+2026-12-07T22:33:18-05:00,run_real_shot,karting,kart,evaluate,d891ec1ff3fa54a6,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/full_size/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:34:31-05:00,rq2_real,karting,kart,evaluate,d891ec1ff3fa54a6,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/full_size/config.yaml --entries karting --test-shot
+2026-12-07T22:34:32-05:00,run_real_shot,karting,kart,evaluate,b010df158bed7d35,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:35:50-05:00,rq2_real,karting,kart,evaluate,b010df158bed7d35,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x0.5/config.yaml --entries karting --test-shot
+2026-12-07T22:35:51-05:00,run_real_shot,karting,kart,evaluate,0933c46f038e9949,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:37:06-05:00,rq2_real,karting,kart,evaluate,0933c46f038e9949,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x2/config.yaml --entries karting --test-shot
+2026-12-07T22:37:07-05:00,run_real_shot,karting,kart,evaluate,9f6e35f0f007447c,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:38:23-05:00,rq2_real,karting,kart,evaluate,9f6e35f0f007447c,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x0.5/config.yaml --entries karting --test-shot
+2026-12-07T22:38:24-05:00,run_real_shot,karting,kart,evaluate,01ba7359c3bcfb02,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:39:41-05:00,rq2_real,karting,kart,evaluate,01ba7359c3bcfb02,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x2/config.yaml --entries karting --test-shot
+2026-12-07T22:39:42-05:00,run_real_shot,karting,kart,evaluate,1c16a49db0170996,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:41:00-05:00,rq2_real,karting,kart,evaluate,1c16a49db0170996,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x0.5/config.yaml --entries karting --test-shot
+2026-12-07T22:41:00-05:00,run_real_shot,karting,kart,evaluate,90b36ef18914c357,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:42:18-05:00,rq2_real,karting,kart,evaluate,90b36ef18914c357,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x2/config.yaml --entries karting --test-shot
+2026-12-07T22:42:19-05:00,run_real_shot,karting,kart,evaluate,ae8a204c142c7830,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/kart_physical/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-07T22:43:38-05:00,rq2_real,karting,kart,evaluate,ae8a204c142c7830,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/kart_physical/config.yaml --entries karting --test-shot
+2026-12-08T00:21:44-05:00,compare_registration,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-08T00:21:44-05:00,compare_registration,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-08T00:21:44-05:00,compare_registration,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/compare_registration.py --split test --no-video --test-shot
+2026-12-08T00:26:48-05:00,run_real_shot,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot hua2 --no-video --test-shot
+2026-12-08T00:27:48-05:00,run_real_shot,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot track_parking --no-video --test-shot
+2026-12-08T00:28:10-05:00,run_real_shot,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/run_real_shot.py --shot karting --no-video --test-shot
+2026-12-08T00:29:19-05:00,rq1_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split all --test-shot
+2026-12-08T00:29:19-05:00,rq1_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split all --test-shot
+2026-12-08T00:29:20-05:00,rq1_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq1_real.py --split all --test-shot
+2026-12-08T00:30:35-05:00,rq2_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-08T00:30:35-05:00,rq2_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-08T00:30:35-05:00,rq2_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq2_real.py --test-shot
+2026-12-08T00:30:35-05:00,rq3_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-08T00:30:36-05:00,rq3_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-08T00:30:36-05:00,rq3_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq3_real.py --test-shot
+2026-12-08T00:30:37-05:00,rq4_real,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-08T00:30:37-05:00,rq4_real,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-08T00:30:37-05:00,rq4_real,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/rq4_real.py --test-shot
+2026-12-08T00:30:37-05:00,failure_analysis,hua2,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-08T00:30:37-05:00,failure_analysis,track_parking,full_size,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-08T00:30:37-05:00,failure_analysis,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/failure_analysis.py --test-shot
+2026-12-08T00:30:38-05:00,kart_monitor_sensitivity,karting,kart,evaluate,dba46d2cd2e48ed5,58474ad-dirty,scripts/kart_monitor_sensitivity.py --shot karting --test-shot
+2026-12-08T00:30:39-05:00,run_real_shot,karting,kart,evaluate,d891ec1ff3fa54a6,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/full_size/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:31:45-05:00,rq2_real,karting,kart,evaluate,d891ec1ff3fa54a6,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/full_size/config.yaml --entries karting --test-shot
+2026-12-08T00:31:46-05:00,run_real_shot,karting,kart,evaluate,b010df158bed7d35,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:32:53-05:00,rq2_real,karting,kart,evaluate,b010df158bed7d35,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x0.5/config.yaml --entries karting --test-shot
+2026-12-08T00:32:53-05:00,run_real_shot,karting,kart,evaluate,0933c46f038e9949,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:34:00-05:00,rq2_real,karting,kart,evaluate,0933c46f038e9949,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/decel_x2/config.yaml --entries karting --test-shot
+2026-12-08T00:34:01-05:00,run_real_shot,karting,kart,evaluate,9f6e35f0f007447c,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:35:09-05:00,rq2_real,karting,kart,evaluate,9f6e35f0f007447c,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x0.5/config.yaml --entries karting --test-shot
+2026-12-08T00:35:10-05:00,run_real_shot,karting,kart,evaluate,01ba7359c3bcfb02,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:36:19-05:00,rq2_real,karting,kart,evaluate,01ba7359c3bcfb02,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/moving_x2/config.yaml --entries karting --test-shot
+2026-12-08T00:36:20-05:00,run_real_shot,karting,kart,evaluate,1c16a49db0170996,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x0.5/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:37:29-05:00,rq2_real,karting,kart,evaluate,1c16a49db0170996,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x0.5/config.yaml --entries karting --test-shot
+2026-12-08T00:37:30-05:00,run_real_shot,karting,kart,evaluate,90b36ef18914c357,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x2/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:38:38-05:00,rq2_real,karting,kart,evaluate,90b36ef18914c357,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/jump_x2/config.yaml --entries karting --test-shot
+2026-12-08T00:38:39-05:00,run_real_shot,karting,kart,evaluate,ae8a204c142c7830,58474ad-dirty,scripts/run_real_shot.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/kart_physical/config.yaml --shot karting --no-video --no-clips --test-shot
+2026-12-08T00:39:47-05:00,rq2_real,karting,kart,evaluate,ae8a204c142c7830,58474ad-dirty,scripts/rq2_real.py --config /Users/yuxuanwei/Desktop/racing detect project/outputs/c6_kart_monitor/runs/kart_physical/config.yaml --entries karting --test-shot

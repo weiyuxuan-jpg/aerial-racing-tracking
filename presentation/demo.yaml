@@ -1,0 +1,5 @@
+# Live demo (presentation/live_demo.sh): the project default config, with every output written
+# under outputs/demo/ so a demo run never touches the result tables' files in outputs/.
+extends: ../configs/default.yaml
+paths:
+  outputs: outputs/demo

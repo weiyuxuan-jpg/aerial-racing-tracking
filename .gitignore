@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Footage is never redistributed (proposal 6.2 / 11): keep media and generated outputs out of git
+素材/
+data/raw/*
+data/synthetic/*
+!data/**/.gitkeep
+*.mp4
+*.mov
+*.avi
+*.mkv
+outputs/
+
+# Copyrighted textbook
+*Szeliski*.pdf
+
+# Frames of footage must never be committed (licences): review images next to annotations
+data/annotations/**/*.jpg
+data/annotations/**/*.png
+
+# Model weights: downloaded by a person, never committed (size, licences); provenance goes in
+# data/SOURCES.md (docs/detection_and_multi_tracking.md, section 5)
+models/
+*.onnx
+*.pt
+*.pth
+
+# Annotation folder images are frames of footage (licences): keep the CSVs, never the images
+人工标注/**/*.jpg
+人工标注/**/*.png
+
+# Training environment and third-party training code (downloaded, never committed)
+.venv-train/
+third_party/

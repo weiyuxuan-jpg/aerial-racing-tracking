@@ -1,0 +1,27 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/shot01/model/model.onnx",
+ "model_sha256": "10e4734220f3689a8be522d0c680c41c396c0d0e9c7224372fea9ffe7bc808b8",
+ "frames_segmented": [
+  0,
+  192,
+  312,
+  372,
+  432,
+  552
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {
+  "truth": {
+   "input": "人工标注/最初两个示例/shot01/car_boxes_draft.csv",
+   "rows": 464,
+   "written": 464,
+   "by_region": {
+    "not_segmented": 406,
+    "track": 58
+   }
+  }
+ }
+}

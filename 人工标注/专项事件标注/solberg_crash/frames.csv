@@ -1,0 +1,80 @@
+analysis_frame,source_time_s,recording_time_s,state,car_visible,box_x,box_y,box_w,box_h,ground_x,ground_y,ground_method,box_uncertain,notes
+75,3.0,8.8184,on_road,yes,,,,,,,,False,
+80,3.2,9.1407,on_road,yes,2007.0,893.0,60.0,83.0,2037.0,934.5,box centre (top-down view),False,
+85,3.4,9.4922,on_road,yes,,,,,,,,False,
+90,3.6,9.8145,on_road,yes,,,,,,,,False,
+95,3.8,10.1661,on_road,yes,,,,,,,,False,
+100,4.0,10.4883,on_road,yes,2043.0,805.0,60.0,80.0,2073.0,845.0,box centre (top-down view),False,
+104,4.16,10.752,on_road,yes,,,,,,,,False,
+105,4.2,10.8399,near_edge,yes,,,,,,,,False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+106,4.24,10.8985,near_edge,yes,1990.0,777.0,90.0,90.0,2035.0,822.0,box centre (top-down view),False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+110,4.4,11.1622,near_edge,yes,1933.0,763.0,100.0,100.0,1983.0,813.0,box centre (top-down view),False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+112,4.48,11.3087,near_edge,yes,,,,,,,,False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+113,4.52,11.3673,near_edge,yes,,,,,,,,False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+114,4.56,11.4259,near_edge,yes,1847.0,757.0,120.0,100.0,1907.0,807.0,box centre (top-down view),False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+115,4.6,11.5137,near_edge,yes,,,,,,,,False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+118,4.72,11.7188,near_edge,yes,1770.0,768.0,120.0,94.0,1830.0,815.0,box centre (top-down view),False,car straddles the left edge of the left-hand bend; ground point crosses the edge ~113
+120,4.8,11.836,off_road,yes,,,,,,,,False,on the grass outside the first bend
+122,4.88,11.9825,off_road,yes,1693.0,763.0,114.0,80.0,1750.0,803.0,box centre (top-down view),False,on the grass outside the first bend
+125,5.0,12.1876,off_road,yes,,,,,,,,False,on the grass outside the first bend
+126,5.04,12.2462,off_road,yes,1633.0,747.0,100.0,83.0,1683.0,788.5,box centre (top-down view),False,on the grass outside the first bend
+130,5.2,12.5098,off_road,yes,1543.0,728.0,114.0,67.0,1600.0,761.5,box centre (top-down view),False,on the grass outside the first bend
+134,5.36,12.7735,off_road,yes,1453.0,712.0,87.0,60.0,1496.5,742.0,box centre (top-down view),False,on the grass outside the first bend
+135,5.4,12.8614,off_road,yes,,,,,,,,False,on the grass outside the first bend
+139,5.56,13.1251,unclear,partial,,,,,,,,False,fast camera swing: car motion-blurred / barely visible
+140,5.6,13.1837,unclear,partial,,,,,,,,False,fast camera swing: car motion-blurred / barely visible
+145,5.8,13.5352,unclear,partial,,,,,,,,False,fast camera swing: car motion-blurred / barely visible
+147,5.88,13.5938,unclear,partial,,,,,,,,False,fast camera swing: car motion-blurred / barely visible
+148,5.92,13.6231,off_road,yes,1266.0,726.0,58.0,33.0,1295.0,742.5,box centre (top-down view),False,on the grass outside the first bend
+150,6.0,13.6817,off_road,yes,,,,,,,,False,on the grass outside the first bend
+155,6.2,13.8282,off_road,yes,,,,,,,,False,on the grass outside the first bend
+160,6.4,13.9747,off_road,yes,1100.0,752.0,115.0,55.0,1157.5,779.5,box centre (top-down view),False,on the grass outside the first bend
+165,6.6,14.1212,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+170,6.8,14.2677,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+175,7.0,14.4141,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+180,7.2,14.5606,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+185,7.4,14.7071,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+190,7.6,14.8536,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+195,7.8,15.0001,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+200,8.0,15.1466,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+205,8.2,15.2931,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+207,8.28,15.3517,unclear,no,,,,,,,,False,car hidden behind vegetation (off the road by context)
+210,8.4,15.4395,near_edge,yes,1230.0,943.0,493.0,240.0,1476.5,1087.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,"car comes out of the bushes at the inside of the lower bend, front on the road"
+213,8.52,15.5274,near_edge,yes,1307.0,967.0,493.0,266.0,1553.5,1126.6,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,"car comes out of the bushes at the inside of the lower bend, front on the road"
+214,8.56,15.5567,on_road,yes,,,,,,,,False,crossing the road
+215,8.6,15.586,on_road,yes,,,,,,,,False,crossing the road
+216,8.64,15.6153,on_road,yes,1383.0,997.0,520.0,300.0,1643.0,1177.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,crossing the road
+219,8.76,15.7032,on_road,yes,1470.0,1043.0,567.0,280.0,1753.5,1211.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,crossing the road
+220,8.8,15.7325,on_road,yes,,,,,,,,False,crossing the road
+221,8.84,15.7618,on_road,yes,,,,,,,,False,crossing the road
+222,8.88,15.7911,near_edge,yes,1603.0,1090.0,487.0,253.0,1846.5,1241.8,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,crossing the right edge
+224,8.96,15.8497,near_edge,yes,,,,,,,,False,crossing the right edge
+225,9.0,15.879,off_road,yes,1713.0,1097.0,347.0,253.0,1886.5,1248.8,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,in the vine rows / under trees; impact not directly visible
+228,9.12,15.9669,off_road,yes,1833.0,1087.0,254.0,233.0,1960.0,1226.8,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,in the vine rows / under trees; impact not directly visible
+230,9.2,16.0255,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+231,9.24,16.0548,off_road,partial,2103.0,1093.0,187.0,240.0,2196.5,1237.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,in the vine rows / under trees; impact not directly visible
+235,9.4,16.172,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+240,9.6,16.3478,off_road,partial,2230.0,1050.0,200.0,260.0,2330.0,1206.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,in the vine rows / under trees; impact not directly visible
+245,9.8,16.4942,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+250,10.0,16.6407,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+255,10.2,16.7872,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+256,10.24,16.8165,off_road,yes,1825.0,905.0,220.0,260.0,1935.0,1061.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",False,in the vine rows / under trees; impact not directly visible
+258,10.32,16.8751,off_road,partial,1680.0,880.0,130.0,270.0,1745.0,1042.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,in the vine rows / under trees; impact not directly visible
+259,10.36,16.9044,unclear,no,,,,,,,,False,car under tree foliage
+260,10.4,16.9337,unclear,no,,,,,,,,False,car under tree foliage
+265,10.6,17.0802,unclear,no,,,,,,,,False,car under tree foliage
+268,10.72,17.1681,unclear,no,,,,,,,,False,car under tree foliage
+270,10.8,17.2267,off_road,partial,1860.0,990.0,280.0,300.0,2000.0,1170.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,in the vine rows / under trees; impact not directly visible
+272,10.88,17.2853,off_road,partial,1740.0,1000.0,370.0,300.0,1925.0,1180.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,in the vine rows / under trees; impact not directly visible
+275,11.0,17.3732,off_road,yes,,,,,,,,False,in the vine rows / under trees; impact not directly visible
+276,11.04,17.4024,stopped_after_collision,yes,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+280,11.2,17.5196,stopped_after_collision,yes,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+285,11.4,17.6661,stopped_after_collision,yes,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+290,11.6,17.8126,stopped_after_collision,partial,1050.0,880.0,350.0,320.0,1225.0,1072.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+295,11.8,18.0763,stopped_after_collision,yes,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+300,12.0,18.4278,stopped_after_collision,partial,960.0,930.0,390.0,240.0,1155.0,1074.0,"box centre + 0.1 h (oblique side view, wheels at the bottom)",True,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+305,12.2,18.7501,stopped_after_collision,partial,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+310,12.4,19.1017,stopped_after_collision,partial,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+315,12.6,19.4239,stopped_after_collision,partial,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+320,12.8,19.7755,stopped_after_collision,partial,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"
+325,13.0,20.0978,stopped_after_collision,partial,,,,,,,,False,"stationary beside a tree trunk, in shade (partly under canopy after ~305)"

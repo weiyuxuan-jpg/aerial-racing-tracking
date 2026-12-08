@@ -1,0 +1,19 @@
+# Task A-4 baseline: the registration.direct bounds before the dev-shot calibration, with A-1's
+# split on (as in the default), outputs under outputs/a4_direct/baseline/. RQ3 needs no rerun
+# (outputs/rq3*/ were made with these settings); RQ4's cached front ends are reused:
+#   outputs/a4_direct/baseline/rq4/shots -> outputs/rq4/shots, then rq4_sweep.py --analyse-only
+extends: ../default.yaml
+paths:
+  outputs: outputs/a4_direct/baseline
+registration:
+  quality_valid: null   # C1 validity = registration.quality, as before A-5 (2026-10-19)
+  direct_valid: null   # validity = the direct bounds (as before direct_valid existed)
+  direct:
+    min_overlap: 0.3
+    min_inliers: 100
+    min_inlier_ratio: 0.5
+    max_rms_px: 2.0
+    max_correction_px: 50.0
+tracking:
+  kalman:
+    split_on_invalid: true

@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car,car,0.3,0.5,True,26,200,304,137,63,167,0.451,0.685,0.544,0.513,0.865,0.884,6.423
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car_strict,car,0.3,0.5,False,26,200,304,137,63,167,0.451,0.685,0.544,0.511,0.865,0.884,6.423
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car_iou03,car,0.3,0.3,True,26,200,304,137,63,167,0.451,0.685,0.544,0.515,0.865,0.884,6.423
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,vehicle,"car,truck,bus,motorcycle",0.3,0.5,True,26,200,304,137,63,167,0.451,0.685,0.544,0.513,0.865,0.884,6.423
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car@0.1,car,0.1,0.5,True,26,200,471,156,44,315,0.331,0.78,0.465,0.513,0.852,0.875,12.115
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,26,200,471,156,44,315,0.331,0.78,0.465,0.513,0.852,0.875,12.115
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car@0.2,car,0.2,0.5,True,26,200,376,147,53,229,0.391,0.735,0.51,0.513,0.861,0.879,8.808
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,26,200,376,147,53,229,0.391,0.735,0.51,0.513,0.861,0.879,8.808
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,car@0.5,car,0.5,0.5,True,26,200,215,116,84,99,0.54,0.58,0.559,0.513,0.876,0.892,3.808
+素材/航拍卡车比赛.mp4,yolox_s_racecar_final.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,26,200,215,116,84,99,0.54,0.58,0.559,0.513,0.876,0.892,3.808

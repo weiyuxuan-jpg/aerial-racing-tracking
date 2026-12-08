@@ -1,0 +1,319 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Check environment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/check_env.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Feasibility check (pilot clip)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/feasibility_check.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Feasibility check (first 60 frames, no video)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/feasibility_check.py",
+      "args": ["--max-frames", "60", "--no-video"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "RQ1: compare C1/C2/C3 drift (pilot clip)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/compare_registration.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Make synthetic sequences (+ car ground truth)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/make_synthetic.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "RQ1 synthetic: drift vs ground truth",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/synthetic_drift.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Stage C: tracking + Kalman on synthetic (RQ2)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/stage_c_tracking.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Stage C: re-score only (reuse tracker/registration)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/stage_c_tracking.py",
+      "args": ["--reuse"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Stage D: stop candidates vs ground truth (RQ3)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/stage_d_stops.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Make harder synthetic shots (bridge, rival car, rough camera)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/make_synthetic.py",
+      "args": ["--scenario", "follow_car_occluded", "follow_car_rival", "follow_car_rough"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "RQ4: difficulty sweep (synthetic, ~40 min, reuses cached shots)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/rq4_sweep.py",
+      "args": ["--reuse"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "RQ4: re-analyse only (cached front ends)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/rq4_sweep.py",
+      "args": ["--analyse-only"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "RQ4: quick test (2 factors, 10 s shots)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/rq4_sweep.py",
+      "args": ["--factors", "occlusion_s", "noise_sigma", "--max-frames", "240", "--no-dev"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real footage: whole pipeline on shot01 (Stage A-D, review video)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--shot", "shot01"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real footage: shot01, back end only (reuse cached front end)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--shot", "shot01", "--reuse", "--no-video"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real footage: stop at the first tracker event (review mode)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--shot", "${input:realShot}", "--on-event", "stop", "--no-video"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real footage: whole pipeline on any real_shots entry (pack, green pair)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--shot", "${input:realShot}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real footage: draw an init / re-init box (selectROI, writes the config)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/pick_box.py",
+      "args": ["--shot", "${input:realShot}", "--frame", "${input:boxFrame}", "${input:boxKind}", "--write"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Real: solberg_crash whole pipeline",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--shot", "solberg_crash"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Off-track candidates vs annotation (solberg_crash)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/eval_offtrack.py",
+      "args": ["--shot", "solberg_crash", "--ann", "人工标注/专项事件标注/solberg_crash"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Re-init cost: simulated reviewer, old / guided / re-acquiring front ends (real shots)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/eval_reinit.py",
+      "args": ["--ablations"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Re-init cost: + RQ4 occlusion / zoom shots (~2 h)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/eval_reinit.py",
+      "args": ["--synthetic", "--ablations"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Draft road polygons from seeds (solberg_crash)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/draft_road_annotation.py",
+      "args": ["人工标注/专项事件标注/solberg_crash"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "New video: prepare a config draft (candidates, overlays, report)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/prepare_video.py",
+      "args": ["${input:newVideo}", "--shot", "${input:newShot}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "New video: draw / correct a target box in the draft (selectROI)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/pick_box.py",
+      "args": ["--config", "configs/generated/${input:newShot}.yaml", "--shot", "${input:newShot}_t1", "--write"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "New video: whole pipeline on the draft's first target",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_real_shot.py",
+      "args": ["--config", "configs/generated/${input:newShot}.yaml", "--shot", "${input:newShot}_t1"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Multi-car: track every moving object / car in the draft (multi_shots, no detector = motion)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/track_cars.py",
+      "args": ["--config", "configs/generated/${input:newShot}.yaml", "--shot", "${input:newShot}", "--video-out"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Multi-car: local clips (shot01 / solberg_crash, motion source, not car detections)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/track_cars.py",
+      "args": ["--config", "configs/generated/multi_local.yaml", "--shot", "${input:multiShot}", "--video-out"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Box template: frames + empty table to box every car (ground truth, one video)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/make_box_template.py",
+      "args": ["${input:newVideo}", "--shot", "${input:newShot}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug tests (pytest)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-x", "-q"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ],
+  "inputs": [
+    {
+      "id": "realShot",
+      "type": "pickString",
+      "description": "Entry of real_shots in configs/default.yaml",
+      "options": ["shot01", "shot01_pack", "shot01_green_pair"],
+      "default": "shot01"
+    },
+    {
+      "id": "boxFrame",
+      "type": "promptString",
+      "description": "Frame to draw the box on (init_frame for an init box)",
+      "default": "0"
+    },
+    {
+      "id": "boxKind",
+      "type": "pickString",
+      "description": "Init box (replaces init_frame / init_box) or a reviewer re-init at that frame",
+      "options": ["--init", "--reinit"],
+      "default": "--reinit"
+    },
+    {
+      "id": "newVideo",
+      "type": "promptString",
+      "description": "Path of the new video (local file)",
+      "default": "data/raw/"
+    },
+    {
+      "id": "newShot",
+      "type": "promptString",
+      "description": "Shot name for the draft (letters, digits, _)",
+      "default": "newclip"
+    },
+    {
+      "id": "multiShot",
+      "type": "pickString",
+      "description": "Entry of multi_shots in configs/generated/multi_local.yaml",
+      "options": ["shot01", "solberg_crash"],
+      "default": "shot01"
+    }
+  ]
+}

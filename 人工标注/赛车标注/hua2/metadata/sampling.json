@@ -1,0 +1,376 @@
+{
+ "video": "素材/航拍赛车画面2.mp4",
+ "sha256": "8146425a281f49f8c06b327b235b4f9e262b411aa0f69738ba02421989ca104a",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24.0,
+ "frames_total": 1113,
+ "duration_s": 46.375,
+ "decoder": "OpenCV FFmpeg 顺序解码，帧号从 0 开始；时间戳 = 帧号 / fps",
+ "base_interval_s": 1.0,
+ "dense_segments": [
+  {
+   "start_s": 3.0,
+   "end_s": 15.0,
+   "interval_s": 0.5,
+   "reason": "发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  }
+ ],
+ "sample_count": 59,
+ "samples": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "decoder_pts_s": 0.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 24,
+   "time_s": 1.0,
+   "decoder_pts_s": 1.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 48,
+   "time_s": 2.0,
+   "decoder_pts_s": 2.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 72,
+   "time_s": 3.0,
+   "decoder_pts_s": 3.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 84,
+   "time_s": 3.5,
+   "decoder_pts_s": 3.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 96,
+   "time_s": 4.0,
+   "decoder_pts_s": 4.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 108,
+   "time_s": 4.5,
+   "decoder_pts_s": 4.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 120,
+   "time_s": 5.0,
+   "decoder_pts_s": 5.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 132,
+   "time_s": 5.5,
+   "decoder_pts_s": 5.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 144,
+   "time_s": 6.0,
+   "decoder_pts_s": 6.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 156,
+   "time_s": 6.5,
+   "decoder_pts_s": 6.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 168,
+   "time_s": 7.0,
+   "decoder_pts_s": 7.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 180,
+   "time_s": 7.5,
+   "decoder_pts_s": 7.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 192,
+   "time_s": 8.0,
+   "decoder_pts_s": 8.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 204,
+   "time_s": 8.5,
+   "decoder_pts_s": 8.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 216,
+   "time_s": 9.0,
+   "decoder_pts_s": 9.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 228,
+   "time_s": 9.5,
+   "decoder_pts_s": 9.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 240,
+   "time_s": 10.0,
+   "decoder_pts_s": 10.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 252,
+   "time_s": 10.5,
+   "decoder_pts_s": 10.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 264,
+   "time_s": 11.0,
+   "decoder_pts_s": 11.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 276,
+   "time_s": 11.5,
+   "decoder_pts_s": 11.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 288,
+   "time_s": 12.0,
+   "decoder_pts_s": 12.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 300,
+   "time_s": 12.5,
+   "decoder_pts_s": 12.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 312,
+   "time_s": 13.0,
+   "decoder_pts_s": 13.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 324,
+   "time_s": 13.5,
+   "decoder_pts_s": 13.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 336,
+   "time_s": 14.0,
+   "decoder_pts_s": 14.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 348,
+   "time_s": 14.5,
+   "decoder_pts_s": 14.5,
+   "reason": "加密（约每 0.5 秒）：发车格车队开始起步，双列并排、车距变化大，车辆陆续驶入/驶出画面"
+  },
+  {
+   "frame": 360,
+   "time_s": 15.0,
+   "decoder_pts_s": 15.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 384,
+   "time_s": 16.0,
+   "decoder_pts_s": 16.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 408,
+   "time_s": 17.0,
+   "decoder_pts_s": 17.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 432,
+   "time_s": 18.0,
+   "decoder_pts_s": 18.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 456,
+   "time_s": 19.0,
+   "decoder_pts_s": 19.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 480,
+   "time_s": 20.0,
+   "decoder_pts_s": 20.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 504,
+   "time_s": 21.0,
+   "decoder_pts_s": 21.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 528,
+   "time_s": 22.0,
+   "decoder_pts_s": 22.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 552,
+   "time_s": 23.0,
+   "decoder_pts_s": 23.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 576,
+   "time_s": 24.0,
+   "decoder_pts_s": 24.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 600,
+   "time_s": 25.0,
+   "decoder_pts_s": 25.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 624,
+   "time_s": 26.0,
+   "decoder_pts_s": 26.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 648,
+   "time_s": 27.0,
+   "decoder_pts_s": 27.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 672,
+   "time_s": 28.0,
+   "decoder_pts_s": 28.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 696,
+   "time_s": 29.0,
+   "decoder_pts_s": 29.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 720,
+   "time_s": 30.0,
+   "decoder_pts_s": 30.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 744,
+   "time_s": 31.0,
+   "decoder_pts_s": 31.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 768,
+   "time_s": 32.0,
+   "decoder_pts_s": 32.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 792,
+   "time_s": 33.0,
+   "decoder_pts_s": 33.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 816,
+   "time_s": 34.0,
+   "decoder_pts_s": 34.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 840,
+   "time_s": 35.0,
+   "decoder_pts_s": 35.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 864,
+   "time_s": 36.0,
+   "decoder_pts_s": 36.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 888,
+   "time_s": 37.0,
+   "decoder_pts_s": 37.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 912,
+   "time_s": 38.0,
+   "decoder_pts_s": 38.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 936,
+   "time_s": 39.0,
+   "decoder_pts_s": 39.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 960,
+   "time_s": 40.0,
+   "decoder_pts_s": 40.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 984,
+   "time_s": 41.0,
+   "decoder_pts_s": 41.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1008,
+   "time_s": 42.0,
+   "decoder_pts_s": 42.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1032,
+   "time_s": 43.0,
+   "decoder_pts_s": 43.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1056,
+   "time_s": 44.0,
+   "decoder_pts_s": 44.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1080,
+   "time_s": 45.0,
+   "decoder_pts_s": 45.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 1104,
+   "time_s": 46.0,
+   "decoder_pts_s": 46.0,
+   "reason": "常规（约每 1 秒）"
+  }
+ ]
+}

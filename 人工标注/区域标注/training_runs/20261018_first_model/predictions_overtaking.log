@@ -1,0 +1,17 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_first_model/model/model.onnx",
+ "model_sha256": "09349ae9a3f74d3b99abbb4c9fd81b1211d7e879a1bf66769e2c06a6a93242e0",
+ "frames_segmented": [
+  0,
+  288,
+  777,
+  979,
+  2275,
+  2332
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {}
+}

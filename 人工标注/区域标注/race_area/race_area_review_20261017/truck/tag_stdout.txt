@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/yuxuanwei/Desktop/racing detect project/scripts/filter_race_area.py", line 329, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/yuxuanwei/Desktop/racing detect project/scripts/filter_race_area.py", line 178, in main
+    zone += list(zip(g.index, area.zone_of(int(f), centres(g)), strict=True))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuxuanwei/Desktop/racing detect project/src/aerialrace/race_area.py", line 139, in zone_of
+    inc, exc = self.polygons(frame)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuxuanwei/Desktop/racing detect project/src/aerialrace/race_area.py", line 133, in polygons
+    exc = [(z, self._to_image(frame, z.polygon)) for z in active(self.exclude)]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuxuanwei/Desktop/racing detect project/src/aerialrace/race_area.py", line 121, in _to_image
+    raise RaceAreaError(f"zone polygon crosses the horizon on frame {frame}")
+aerialrace.race_area.RaceAreaError: zone polygon crosses the horizon on frame 0

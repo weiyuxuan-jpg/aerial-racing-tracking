@@ -1,0 +1,37 @@
+=== hua2 / mv_lovo_hua2 15:03
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+3206 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/hua2/mv_lovo_hua2
+0          car      0.566   0.976  0.717  0.964      20          628
+=== single_lap / mv_lovo_single_lap 15:27
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+1060 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/single_lap/mv_lovo_single_lap
+0          car      0.123   0.577  0.203  0.315      44          427
+=== overtaking / mv_lovo_overtaking 15:41
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+444 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/overtaking/mv_lovo_overtaking
+0          car      0.498   0.994  0.664  0.881       1          163
+=== shot01 / mv_lovo_shot01 15:54
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1620 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/shot01/mv_lovo_shot01
+0          car      0.335   0.832  0.478  0.551      78          765
+=== hua3 / mv_lovo_hua3 16:08
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+543 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/hua3/mv_lovo_hua3
+0          car      0.777   0.842  0.809  0.860      53           81
+=== shot01 / mv_venue_ims_out 16:20
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1136 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/shot01/mv_venue_ims_out
+0          car      0.434   0.756  0.552  0.653     113          457
+=== hua3 / mv_venue_ims_out 16:25
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+517 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/hua3/mv_venue_ims_out
+0          car      0.704   0.812  0.754  0.820      63          115
+=== truck / mv_final 16:34
+model.onnx: 26 frames of 素材/航拍卡车比赛.mp4 (26 labelled) ...
+374 boxes on 26 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/truck/mv_final
+0          car      0.575   0.615  0.594  0.565      77           91
+=== hua2 / mv_lovo_hua2_norot 16:43
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+2033 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/eval/hua2/mv_lovo_hua2_norot
+0          car      0.686   0.823  0.748  0.847     149          316
+FOLD EVALS DONE 16:46

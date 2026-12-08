@@ -1,0 +1,29 @@
+video,frame,sample_time_s,box_count,status,review_note,checked_by,review_date
+solberg_crash,0,0.0,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,12,0.48,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,24,0.96,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,36,1.44,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,48,1.92,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,60,2.4,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,72,2.88,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,84,3.36,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,96,3.84,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,108,4.32,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,120,4.8,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,132,5.28,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,144,5.76,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,156,6.24,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,168,6.72,0,no_box_occluded_or_uncertain_user_reviewed,植被或枝叶遮挡、或位置不确定，本帧不标框；已由用户人工复核（Yuxuan Wei，2026-10-16），保持无框。,Yuxuan Wei,2026-10-16
+solberg_crash,180,7.2,0,no_box_occluded_or_uncertain_user_reviewed,植被或枝叶遮挡、或位置不确定，本帧不标框；已由用户人工复核（Yuxuan Wei，2026-10-16），保持无框。,Yuxuan Wei,2026-10-16
+solberg_crash,192,7.68,0,no_box_occluded_or_uncertain_user_reviewed,植被或枝叶遮挡、或位置不确定，本帧不标框；已由用户人工复核（Yuxuan Wei，2026-10-16），保持无框。,Yuxuan Wei,2026-10-16
+solberg_crash,204,8.16,0,no_box_occluded_or_uncertain_user_reviewed,植被或枝叶遮挡、或位置不确定，本帧不标框；已由用户人工复核（Yuxuan Wei，2026-10-16），保持无框。,Yuxuan Wei,2026-10-16
+solberg_crash,216,8.64,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,228,9.12,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,240,9.6,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,252,10.08,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,264,10.56,0,no_box_occluded_or_uncertain_user_reviewed,植被或枝叶遮挡、或位置不确定，本帧不标框；已由用户人工复核（Yuxuan Wei，2026-10-16），保持无框。,Yuxuan Wei,2026-10-16
+solberg_crash,276,11.04,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,288,11.52,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,300,12.0,1,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+solberg_crash,312,12.48,0,no_box_user_reviewed_not_scored,本帧没有标注框，也不在框表中；已由用户人工复核（Yuxuan Wei，2026-10-16）。评估时不计这一帧，也不把它当作无车帧。,Yuxuan Wei,2026-10-16
+solberg_crash,324,12.96,0,no_box_user_reviewed_not_scored,本帧没有标注框，也不在框表中；已由用户人工复核（Yuxuan Wei，2026-10-16）。评估时不计这一帧，也不把它当作无车帧。,Yuxuan Wei,2026-10-16

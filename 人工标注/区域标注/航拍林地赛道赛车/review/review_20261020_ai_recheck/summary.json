@@ -1,0 +1,64 @@
+{
+ "what": "AI 复查修正（2026-10-20）：第 88 帧维修墙多边形原先偏到维修通道上，改为按真实墙体描出，并补上墙端护栏，空出的维修通道带改回 pit；第 0、25、50、375 帧两块广告牌按本帧重画（原多边形由第 150 帧映射，有偏移）；第 0、25、50 帧维修楼楼梯和花坛改为 fixed_scene",
+ "status_after": "draft_pending_review / AI draft / 待用户审核; reviewer empty",
+ "notes": [
+  "第 150 帧广告牌与维修墙位置正确，未改",
+  "远处道路旁的砂石带仍未处理（见 difficult_boundaries.csv）"
+ ],
+ "frames": {
+  "0": {
+   "changed_px": 24074,
+   "changed_percent": 1.161,
+   "transitions_px": {
+    "track->fixed_scene": 5986,
+    "runoff_grass->fixed_scene": 13597,
+    "parking_paddock->fixed_scene": 272,
+    "fixed_scene->track": 104,
+    "fixed_scene->runoff_grass": 4115
+   }
+  },
+  "25": {
+   "changed_px": 23066,
+   "changed_percent": 1.112,
+   "transitions_px": {
+    "track->fixed_scene": 4909,
+    "runoff_grass->fixed_scene": 14095,
+    "parking_paddock->fixed_scene": 276,
+    "fixed_scene->track": 111,
+    "fixed_scene->runoff_grass": 3675
+   }
+  },
+  "50": {
+   "changed_px": 21896,
+   "changed_percent": 1.056,
+   "transitions_px": {
+    "track->fixed_scene": 9029,
+    "runoff_grass->fixed_scene": 9253,
+    "parking_paddock->fixed_scene": 301,
+    "fixed_scene->track": 133,
+    "fixed_scene->runoff_grass": 3180
+   }
+  },
+  "88": {
+   "changed_px": 25394,
+   "changed_percent": 1.225,
+   "transitions_px": {
+    "track->pit": 2683,
+    "track->fixed_scene": 14460,
+    "pit->fixed_scene": 225,
+    "fixed_scene->track": 229,
+    "fixed_scene->pit": 7797
+   }
+  },
+  "375": {
+   "changed_px": 9600,
+   "changed_percent": 0.463,
+   "transitions_px": {
+    "track->fixed_scene": 1427,
+    "runoff_grass->fixed_scene": 1891,
+    "fixed_scene->track": 37,
+    "fixed_scene->runoff_grass": 6245
+   }
+  }
+ }
+}

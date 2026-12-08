@@ -1,0 +1,75 @@
+{
+ "recall_by_annotation_source": {
+  "existing AI draft measurement": {
+   "n": 4,
+   "recall": 0.25
+  },
+  "interpolated from existing AI draft measurements": {
+   "n": 10,
+   "recall": 0.0
+  },
+  "motion-track proposal": {
+   "n": 6,
+   "recall": 0.0
+  },
+  "visual estimate": {
+   "n": 1,
+   "recall": 0.0
+  }
+ },
+ "miss_causes": {
+  "not_detected": 8,
+  "below_threshold": 7,
+  "loose_box": 2,
+  "other_class": 2,
+  "occluded": 1
+ },
+ "false_causes": {
+  "loose_box": 3,
+  "duplicate": 1,
+  "background": 1
+ },
+ "recall_by_short_side_px": {
+  "<16": {
+   "n": 0,
+   "recall": null
+  },
+  "16-24": {
+   "n": 0,
+   "recall": null
+  },
+  "24-32": {
+   "n": 0,
+   "recall": null
+  },
+  "32-48": {
+   "n": 2,
+   "recall": 0.0
+  },
+  "48-64": {
+   "n": 5,
+   "recall": 0.0
+  },
+  ">=64": {
+   "n": 14,
+   "recall": 0.071
+  }
+ },
+ "frames_most_misses": {
+  "0": 1,
+  "12": 1,
+  "24": 1,
+  "36": 1,
+  "48": 1,
+  "60": 1,
+  "72": 1,
+  "84": 1
+ },
+ "frames_most_false": {
+  "252": 2,
+  "24": 1,
+  "216": 1,
+  "240": 1
+ },
+ "people_blurred": 22
+}

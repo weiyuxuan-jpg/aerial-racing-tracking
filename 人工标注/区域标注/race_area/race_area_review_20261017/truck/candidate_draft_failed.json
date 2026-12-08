@@ -1,0 +1,310 @@
+{
+ "false_boxes": 1124,
+ "stationary": 989,
+ "clusters": 108,
+ "zones_written": [],
+ "draw_by_hand": [
+  {
+   "name": "auto_static_00",
+   "points": 184,
+   "frames": 20,
+   "centre_ref": [
+    1285,
+    44
+   ],
+   "why": "122 truth box centre(s) inside or within margin"
+  },
+  {
+   "name": "auto_static_01",
+   "points": 66,
+   "frames": 26,
+   "centre_ref": [
+    1788,
+    195
+   ],
+   "why": "8 truth box centre(s) inside or within margin"
+  },
+  {
+   "name": "auto_static_02",
+   "points": 461,
+   "frames": 26,
+   "centre_ref": [
+    96,
+    287
+   ],
+   "why": "137 truth box centre(s) inside or within margin"
+  },
+  {
+   "name": "auto_static_05",
+   "points": 5,
+   "frames": 4,
+   "centre_ref": [
+    -1111,
+    1050
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_07",
+   "points": 16,
+   "frames": 11,
+   "centre_ref": [
+    -1449,
+    1113
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_08",
+   "points": 8,
+   "frames": 8,
+   "centre_ref": [
+    -1809,
+    1345
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_09",
+   "points": 7,
+   "frames": 6,
+   "centre_ref": [
+    -1973,
+    1596
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_27",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    -4792,
+    2499
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_30",
+   "points": 8,
+   "frames": 8,
+   "centre_ref": [
+    -3787,
+    2545
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_32",
+   "points": 6,
+   "frames": 6,
+   "centre_ref": [
+    7942,
+    -4829
+   ],
+   "why": "polygon crosses the horizon on frames [210, 225, 240, 255, 270]"
+  },
+  {
+   "name": "auto_static_33",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    -3261,
+    1422
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_40",
+   "points": 7,
+   "frames": 7,
+   "centre_ref": [
+    -4697,
+    2953
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_50",
+   "points": 6,
+   "frames": 6,
+   "centre_ref": [
+    8126,
+    -3116
+   ],
+   "why": "polygon crosses the horizon on frames [225, 240, 255, 270, 300]"
+  },
+  {
+   "name": "auto_static_51",
+   "points": 6,
+   "frames": 6,
+   "centre_ref": [
+    9241,
+    -3566
+   ],
+   "why": "polygon crosses the horizon on frames [210, 225, 240, 255, 270]"
+  },
+  {
+   "name": "auto_static_52",
+   "points": 8,
+   "frames": 6,
+   "centre_ref": [
+    6828,
+    -2550
+   ],
+   "why": "polygon crosses the horizon on frames [225, 240, 255, 270, 300]"
+  },
+  {
+   "name": "auto_static_56",
+   "points": 8,
+   "frames": 6,
+   "centre_ref": [
+    7124,
+    -3067
+   ],
+   "why": "polygon crosses the horizon on frames [210, 225, 240, 255, 270]"
+  },
+  {
+   "name": "auto_static_58",
+   "points": 16,
+   "frames": 6,
+   "centre_ref": [
+    3684,
+    -1463
+   ],
+   "why": "polygon crosses the horizon on frames [255, 270, 300, 315, 330]"
+  },
+  {
+   "name": "auto_static_65",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    11485,
+    -5650
+   ],
+   "why": "polygon crosses the horizon on frames [195, 210, 225, 240, 255]"
+  },
+  {
+   "name": "auto_static_66",
+   "points": 5,
+   "frames": 5,
+   "centre_ref": [
+    -8367,
+    5138
+   ],
+   "why": "polygon crosses the horizon on frames [0, 15, 30, 45, 60]"
+  },
+  {
+   "name": "auto_static_67",
+   "points": 5,
+   "frames": 5,
+   "centre_ref": [
+    3155,
+    -1270
+   ],
+   "why": "polygon crosses the horizon on frames [270, 300, 315, 330, 345]"
+  },
+  {
+   "name": "auto_static_68",
+   "points": 8,
+   "frames": 5,
+   "centre_ref": [
+    5288,
+    -1944
+   ],
+   "why": "polygon crosses the horizon on frames [240, 255, 270, 300, 315]"
+  },
+  {
+   "name": "auto_static_70",
+   "points": 5,
+   "frames": 5,
+   "centre_ref": [
+    6228,
+    -3310
+   ],
+   "why": "polygon crosses the horizon on frames [210, 225, 240, 255, 270]"
+  },
+  {
+   "name": "auto_static_78",
+   "points": 6,
+   "frames": 5,
+   "centre_ref": [
+    4349,
+    -1877
+   ],
+   "why": "polygon crosses the horizon on frames [240, 255, 270, 300, 315]"
+  },
+  {
+   "name": "auto_static_79",
+   "points": 5,
+   "frames": 4,
+   "centre_ref": [
+    4500,
+    -1638
+   ],
+   "why": "polygon crosses the horizon on frames [240, 255, 270, 300, 315]"
+  },
+  {
+   "name": "auto_static_80",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    10900,
+    -4268
+   ],
+   "why": "polygon crosses the horizon on frames [210, 225, 240, 255, 270]"
+  },
+  {
+   "name": "auto_static_81",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    4828,
+    -1757
+   ],
+   "why": "polygon crosses the horizon on frames [240, 255, 270, 300, 315]"
+  },
+  {
+   "name": "auto_static_82",
+   "points": 8,
+   "frames": 4,
+   "centre_ref": [
+    2789,
+    -1126
+   ],
+   "why": "polygon crosses the horizon on frames [300, 315, 330, 345, 360]"
+  },
+  {
+   "name": "auto_static_84",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    6207,
+    -2277
+   ],
+   "why": "polygon crosses the horizon on frames [225, 240, 255, 270, 300]"
+  },
+  {
+   "name": "auto_static_90",
+   "points": 4,
+   "frames": 4,
+   "centre_ref": [
+    4721,
+    -1690
+   ],
+   "why": "polygon crosses the horizon on frames [240, 255, 270, 300, 315]"
+  }
+ ],
+ "params": {
+  "preds": "人工标注/model_comparison_20261017/current_yolox_l/航拍卡车比赛/eval_vehicle_preds.csv",
+  "truth": "人工标注/航拍卡车比赛/boxes_ai_draft.csv",
+  "homographies": "人工标注/race_area_review_20261017/truck/sampled_H.npz",
+  "video": "素材/航拍卡车比赛.mp4",
+  "out_yaml": "configs/race_areas/candidates/truck_candidate.yaml",
+  "score": 0.3,
+  "min_frames": 3,
+  "eps": 150.0,
+  "margin": 60.0,
+  "min_points": 4
+ }
+}

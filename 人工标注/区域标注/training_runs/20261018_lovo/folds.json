@@ -1,0 +1,202 @@
+{
+ "videos": [
+  "overtaking",
+  "single_lap",
+  "truck",
+  "hua2",
+  "hua3",
+  "shot01"
+ ],
+ "same_venue": [
+  [
+   "hua3",
+   "shot01"
+  ]
+ ],
+ "classes_present": {
+  "overtaking": [
+   "fixed_scene",
+   "runoff_grass",
+   "track"
+  ],
+  "single_lap": [
+   "fixed_scene",
+   "parking_paddock",
+   "pit",
+   "runoff_grass",
+   "track"
+  ],
+  "truck": [
+   "fixed_scene",
+   "parking_paddock",
+   "pit",
+   "runoff_grass",
+   "track"
+  ],
+  "hua2": [
+   "fixed_scene",
+   "parking_paddock",
+   "pit",
+   "runoff_grass",
+   "track"
+  ],
+  "hua3": [
+   "fixed_scene",
+   "parking_paddock",
+   "runoff_grass",
+   "track"
+  ],
+  "shot01": [
+   "fixed_scene",
+   "parking_paddock",
+   "runoff_grass",
+   "track"
+  ]
+ },
+ "complete_videos": [
+  "hua2",
+  "single_lap",
+  "truck"
+ ],
+ "folds": [
+  {
+   "name": "overtaking",
+   "test": [
+    "overtaking"
+   ],
+   "inner_val": "single_lap",
+   "inner_train": [
+    "truck",
+    "hua2",
+    "hua3",
+    "shot01"
+   ],
+   "refit_train": [
+    "single_lap",
+    "truck",
+    "hua2",
+    "hua3",
+    "shot01"
+   ]
+  },
+  {
+   "name": "single_lap",
+   "test": [
+    "single_lap"
+   ],
+   "inner_val": "truck",
+   "inner_train": [
+    "overtaking",
+    "hua2",
+    "hua3",
+    "shot01"
+   ],
+   "refit_train": [
+    "overtaking",
+    "truck",
+    "hua2",
+    "hua3",
+    "shot01"
+   ]
+  },
+  {
+   "name": "truck",
+   "test": [
+    "truck"
+   ],
+   "inner_val": "hua2",
+   "inner_train": [
+    "overtaking",
+    "single_lap",
+    "hua3",
+    "shot01"
+   ],
+   "refit_train": [
+    "overtaking",
+    "single_lap",
+    "hua2",
+    "hua3",
+    "shot01"
+   ]
+  },
+  {
+   "name": "hua2",
+   "test": [
+    "hua2"
+   ],
+   "inner_val": "single_lap",
+   "inner_train": [
+    "overtaking",
+    "truck",
+    "hua3",
+    "shot01"
+   ],
+   "refit_train": [
+    "overtaking",
+    "single_lap",
+    "truck",
+    "hua3",
+    "shot01"
+   ]
+  },
+  {
+   "name": "hua3",
+   "test": [
+    "hua3"
+   ],
+   "inner_val": "single_lap",
+   "inner_train": [
+    "overtaking",
+    "truck",
+    "hua2",
+    "shot01"
+   ],
+   "refit_train": [
+    "overtaking",
+    "single_lap",
+    "truck",
+    "hua2",
+    "shot01"
+   ]
+  },
+  {
+   "name": "shot01",
+   "test": [
+    "shot01"
+   ],
+   "inner_val": "single_lap",
+   "inner_train": [
+    "overtaking",
+    "truck",
+    "hua2",
+    "hua3"
+   ],
+   "refit_train": [
+    "overtaking",
+    "single_lap",
+    "truck",
+    "hua2",
+    "hua3"
+   ]
+  },
+  {
+   "name": "hua3+shot01",
+   "test": [
+    "hua3",
+    "shot01"
+   ],
+   "inner_val": "single_lap",
+   "inner_train": [
+    "overtaking",
+    "truck",
+    "hua2"
+   ],
+   "refit_train": [
+    "overtaking",
+    "single_lap",
+    "truck",
+    "hua2"
+   ]
+  }
+ ]
+}

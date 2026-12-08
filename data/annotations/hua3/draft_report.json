@@ -1,0 +1,1578 @@
+[
+ {
+  "time": "2026-10-23T09:22:40-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 1,
+  "ground": "track band of the reviewed region mask of frame 0",
+  "car_boxes": 12
+ },
+ {
+  "time": "2026-12-07T14:26:53-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 5,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 3,
+     "off the homography": 1
+    },
+    "new": 3,
+    "total": 8
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 10
+    },
+    "new": 5,
+    "total": 5
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 15
+    },
+    "new": 4,
+    "total": 4
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 30,
+     "weak match": 15
+    },
+    "new": 4,
+    "total": 4
+   },
+   {
+    "frame": 240,
+    "matched": 1,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 16
+    },
+    "new": 4,
+    "total": 5
+   },
+   {
+    "frame": 288,
+    "matched": 0,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 15
+    },
+    "new": 5,
+    "total": 5
+   },
+   {
+    "frame": 336,
+    "matched": 2,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 18
+    },
+    "new": 3,
+    "total": 5
+   },
+   {
+    "frame": 384,
+    "matched": 2,
+    "rejected": {
+     "out of view": 41,
+     "weak match": 18
+    },
+    "new": 4,
+    "total": 6
+   },
+   {
+    "frame": 432,
+    "matched": 3,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 17
+    },
+    "new": 4,
+    "total": 7
+   },
+   {
+    "frame": 480,
+    "matched": 2,
+    "rejected": {
+     "out of view": 51,
+     "weak match": 16
+    },
+    "new": 3,
+    "total": 5
+   },
+   {
+    "frame": 528,
+    "matched": 1,
+    "rejected": {
+     "out of view": 56,
+     "weak match": 13,
+     "ambiguous": 2
+    },
+    "new": 3,
+    "total": 4
+   },
+   {
+    "frame": 576,
+    "matched": 1,
+    "rejected": {
+     "out of view": 58,
+     "weak match": 15,
+     "ambiguous": 1
+    },
+    "new": 4,
+    "total": 5
+   }
+  ],
+  "provenance": {
+   "ai_draft": 96,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:28:31-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 5,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 3,
+     "off the homography": 1
+    },
+    "new": 4,
+    "total": 9
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 11
+    },
+    "new": 5,
+    "total": 5
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 16
+    },
+    "new": 4,
+    "total": 4
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 31,
+     "weak match": 15
+    },
+    "new": 4,
+    "total": 4
+   },
+   {
+    "frame": 240,
+    "matched": 1,
+    "rejected": {
+     "out of view": 33,
+     "weak match": 16
+    },
+    "new": 4,
+    "total": 5
+   },
+   {
+    "frame": 288,
+    "matched": 0,
+    "rejected": {
+     "out of view": 39,
+     "weak match": 15
+    },
+    "new": 5,
+    "total": 5
+   },
+   {
+    "frame": 336,
+    "matched": 2,
+    "rejected": {
+     "out of view": 39,
+     "weak match": 18
+    },
+    "new": 3,
+    "total": 5
+   },
+   {
+    "frame": 384,
+    "matched": 2,
+    "rejected": {
+     "out of view": 42,
+     "weak match": 18
+    },
+    "new": 4,
+    "total": 6
+   },
+   {
+    "frame": 432,
+    "matched": 3,
+    "rejected": {
+     "out of view": 46,
+     "weak match": 17
+    },
+    "new": 4,
+    "total": 7
+   },
+   {
+    "frame": 480,
+    "matched": 2,
+    "rejected": {
+     "out of view": 52,
+     "weak match": 16
+    },
+    "new": 3,
+    "total": 5
+   },
+   {
+    "frame": 528,
+    "matched": 1,
+    "rejected": {
+     "out of view": 57,
+     "weak match": 13,
+     "ambiguous": 2
+    },
+    "new": 3,
+    "total": 4
+   },
+   {
+    "frame": 576,
+    "matched": 1,
+    "rejected": {
+     "out of view": 59,
+     "weak match": 15,
+     "ambiguous": 1
+    },
+    "new": 4,
+    "total": 5
+   }
+  ],
+  "provenance": {
+   "ai_draft": 97,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:29:13-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 5,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 3,
+     "off the homography": 1
+    },
+    "new": 6,
+    "total": 11
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 13
+    },
+    "new": 8,
+    "total": 8
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "peak at the edge of the search window": 1,
+     "weak match": 20
+    },
+    "new": 7,
+    "total": 7
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 22
+    },
+    "new": 8,
+    "total": 8
+   },
+   {
+    "frame": 240,
+    "matched": 2,
+    "rejected": {
+     "out of view": 35,
+     "weak match": 25
+    },
+    "new": 7,
+    "total": 9
+   },
+   {
+    "frame": 288,
+    "matched": 3,
+    "rejected": {
+     "out of view": 44,
+     "weak match": 22
+    },
+    "new": 8,
+    "from_latest": 1,
+    "total": 11
+   },
+   {
+    "frame": 336,
+    "matched": 3,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 27
+    },
+    "new": 6,
+    "total": 9
+   },
+   {
+    "frame": 384,
+    "matched": 4,
+    "rejected": {
+     "out of view": 52,
+     "weak match": 27
+    },
+    "new": 7,
+    "total": 11
+   },
+   {
+    "frame": 432,
+    "matched": 5,
+    "rejected": {
+     "out of view": 55,
+     "weak match": 30
+    },
+    "new": 6,
+    "total": 11
+   },
+   {
+    "frame": 480,
+    "matched": 4,
+    "rejected": {
+     "out of view": 63,
+     "weak match": 29
+    },
+    "new": 4,
+    "total": 8
+   },
+   {
+    "frame": 528,
+    "matched": 1,
+    "rejected": {
+     "out of view": 72,
+     "weak match": 25,
+     "ambiguous": 2
+    },
+    "new": 6,
+    "total": 7
+   },
+   {
+    "frame": 576,
+    "matched": 2,
+    "rejected": {
+     "out of view": 75,
+     "weak match": 27,
+     "ambiguous": 2
+    },
+    "new": 7,
+    "from_latest": 1,
+    "total": 9
+   }
+  ],
+  "provenance": {
+   "ai_draft": 142,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:30:44-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 9,
+    "rejected": {
+     "out of view": 22,
+     "weak match": 1,
+     "off the homography": 1
+    },
+    "new": 6,
+    "total": 15
+   },
+   {
+    "frame": 96,
+    "matched": 5,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 7,
+     "off the homography": 1
+    },
+    "new": 8,
+    "from_latest": 1,
+    "total": 13
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 27,
+     "weak match": 19,
+     "peak at the edge of the search window": 1
+    },
+    "new": 7,
+    "total": 7
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 22
+    },
+    "new": 8,
+    "total": 8
+   },
+   {
+    "frame": 240,
+    "matched": 2,
+    "rejected": {
+     "out of view": 35,
+     "weak match": 25
+    },
+    "new": 7,
+    "total": 9
+   },
+   {
+    "frame": 288,
+    "matched": 3,
+    "rejected": {
+     "out of view": 44,
+     "weak match": 22
+    },
+    "new": 8,
+    "from_latest": 1,
+    "total": 11
+   },
+   {
+    "frame": 336,
+    "matched": 3,
+    "rejected": {
+     "out of view": 46,
+     "weak match": 28
+    },
+    "new": 6,
+    "from_latest": 2,
+    "total": 9
+   },
+   {
+    "frame": 384,
+    "matched": 4,
+    "rejected": {
+     "out of view": 52,
+     "weak match": 27
+    },
+    "new": 7,
+    "from_latest": 2,
+    "total": 11
+   },
+   {
+    "frame": 432,
+    "matched": 5,
+    "rejected": {
+     "out of view": 54,
+     "weak match": 31
+    },
+    "new": 6,
+    "from_latest": 1,
+    "total": 11
+   },
+   {
+    "frame": 480,
+    "matched": 4,
+    "rejected": {
+     "out of view": 63,
+     "weak match": 29
+    },
+    "new": 4,
+    "total": 8
+   },
+   {
+    "frame": 528,
+    "matched": 1,
+    "rejected": {
+     "out of view": 70,
+     "weak match": 27,
+     "ambiguous": 2
+    },
+    "new": 6,
+    "total": 7
+   },
+   {
+    "frame": 576,
+    "matched": 2,
+    "rejected": {
+     "out of view": 75,
+     "weak match": 27,
+     "ambiguous": 2
+    },
+    "new": 7,
+    "from_latest": 1,
+    "total": 9
+   }
+  ],
+  "provenance": {
+   "ai_draft": 151,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:32:13-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 9,
+    "rejected": {
+     "out of view": 22,
+     "weak match": 1,
+     "off the homography": 1
+    },
+    "new": 0,
+    "moving": 8,
+    "total": 9
+   },
+   {
+    "frame": 96,
+    "matched": 5,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 1,
+     "off the homography": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "moving": 9,
+    "total": 5
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 6,
+     "peak at the edge of the search window": 1
+    },
+    "new": 0,
+    "moving": 10,
+    "total": 0
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 29,
+     "weak match": 4
+    },
+    "new": 1,
+    "moving": 10,
+    "total": 1
+   },
+   {
+    "frame": 240,
+    "matched": 1,
+    "rejected": {
+     "out of view": 30,
+     "weak match": 3
+    },
+    "new": 1,
+    "moving": 10,
+    "total": 2
+   },
+   {
+    "frame": 288,
+    "matched": 2,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 1
+    },
+    "new": 3,
+    "from_latest": 1,
+    "moving": 8,
+    "total": 5
+   },
+   {
+    "frame": 336,
+    "matched": 2,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 2
+    },
+    "new": 6,
+    "from_latest": 1,
+    "moving": 3,
+    "total": 8
+   },
+   {
+    "frame": 384,
+    "matched": 4,
+    "rejected": {
+     "out of view": 36,
+     "weak match": 4
+    },
+    "new": 5,
+    "from_latest": 2,
+    "moving": 5,
+    "total": 9
+   },
+   {
+    "frame": 432,
+    "matched": 6,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 4,
+     "ambiguous": 1
+    },
+    "new": 4,
+    "from_latest": 1,
+    "moving": 4,
+    "total": 10
+   },
+   {
+    "frame": 480,
+    "matched": 5,
+    "rejected": {
+     "out of view": 41,
+     "weak match": 5,
+     "peak at the edge of the search window": 1,
+     "off the homography": 1
+    },
+    "new": 4,
+    "moving": 1,
+    "total": 9
+   },
+   {
+    "frame": 528,
+    "matched": 4,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 8
+    },
+    "new": 7,
+    "moving": 0,
+    "total": 11
+   },
+   {
+    "frame": 576,
+    "matched": 4,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 13,
+     "ambiguous": 1,
+     "off the homography": 1
+    },
+    "new": 8,
+    "from_latest": 1,
+    "moving": 2,
+    "total": 12
+   }
+  ],
+  "provenance": {
+   "ai_draft": 114,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:32:48-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 9,
+    "rejected": {
+     "out of view": 22,
+     "weak match": 1,
+     "off the homography": 1
+    },
+    "new": 7,
+    "moving": 9,
+    "total": 16
+   },
+   {
+    "frame": 96,
+    "matched": 7,
+    "rejected": {
+     "out of view": 27,
+     "weak match": 5,
+     "off the homography": 1
+    },
+    "new": 4,
+    "from_latest": 1,
+    "moving": 14,
+    "total": 11
+   },
+   {
+    "frame": 144,
+    "matched": 1,
+    "rejected": {
+     "out of view": 28,
+     "weak match": 13,
+     "peak at the edge of the search window": 2
+    },
+    "new": 7,
+    "moving": 13,
+    "total": 8
+   },
+   {
+    "frame": 192,
+    "matched": 1,
+    "rejected": {
+     "out of view": 37,
+     "weak match": 12,
+     "ambiguous": 1
+    },
+    "new": 7,
+    "moving": 13,
+    "total": 8
+   },
+   {
+    "frame": 240,
+    "matched": 3,
+    "rejected": {
+     "out of view": 44,
+     "weak match": 10,
+     "ambiguous": 1
+    },
+    "new": 3,
+    "moving": 20,
+    "total": 6
+   },
+   {
+    "frame": 288,
+    "matched": 2,
+    "rejected": {
+     "out of view": 46,
+     "weak match": 13
+    },
+    "new": 5,
+    "from_latest": 1,
+    "moving": 19,
+    "total": 7
+   },
+   {
+    "frame": 336,
+    "matched": 2,
+    "rejected": {
+     "out of view": 49,
+     "weak match": 15
+    },
+    "new": 8,
+    "from_latest": 1,
+    "moving": 20,
+    "total": 10
+   },
+   {
+    "frame": 384,
+    "matched": 4,
+    "rejected": {
+     "out of view": 56,
+     "weak match": 14
+    },
+    "new": 5,
+    "from_latest": 2,
+    "moving": 17,
+    "total": 9
+   },
+   {
+    "frame": 432,
+    "matched": 4,
+    "rejected": {
+     "out of view": 64,
+     "weak match": 10,
+     "ambiguous": 1
+    },
+    "new": 5,
+    "from_latest": 1,
+    "moving": 14,
+    "total": 9
+   },
+   {
+    "frame": 480,
+    "matched": 4,
+    "rejected": {
+     "out of view": 73,
+     "weak match": 6,
+     "peak at the edge of the search window": 1
+    },
+    "new": 5,
+    "moving": 12,
+    "total": 9
+   },
+   {
+    "frame": 528,
+    "matched": 4,
+    "rejected": {
+     "out of view": 75,
+     "weak match": 9,
+     "ambiguous": 1
+    },
+    "new": 11,
+    "moving": 12,
+    "total": 15
+   },
+   {
+    "frame": 576,
+    "matched": 7,
+    "rejected": {
+     "out of view": 79,
+     "weak match": 9,
+     "ambiguous": 2,
+     "off the homography": 3
+    },
+    "new": 9,
+    "moving": 13,
+    "total": 16
+   }
+  ],
+  "provenance": {
+   "ai_draft": 157,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:33:29-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 8,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 1
+    },
+    "new": 8,
+    "moving": 9,
+    "total": 16
+   },
+   {
+    "frame": 96,
+    "matched": 7,
+    "rejected": {
+     "out of view": 27,
+     "weak match": 6,
+     "off the homography": 1
+    },
+    "new": 5,
+    "from_latest": 1,
+    "moving": 13,
+    "total": 12
+   },
+   {
+    "frame": 144,
+    "matched": 5,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 8,
+     "ambiguous": 1
+    },
+    "new": 7,
+    "from_latest": 2,
+    "moving": 13,
+    "total": 12
+   },
+   {
+    "frame": 192,
+    "matched": 4,
+    "rejected": {
+     "out of view": 40,
+     "weak match": 8,
+     "ambiguous": 1
+    },
+    "new": 8,
+    "from_latest": 1,
+    "moving": 12,
+    "total": 12
+   },
+   {
+    "frame": 240,
+    "matched": 6,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 9,
+     "ambiguous": 1
+    },
+    "new": 4,
+    "moving": 19,
+    "total": 10
+   },
+   {
+    "frame": 288,
+    "matched": 4,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 13,
+     "ambiguous": 1
+    },
+    "new": 8,
+    "from_latest": 3,
+    "moving": 16,
+    "total": 12
+   },
+   {
+    "frame": 336,
+    "matched": 4,
+    "rejected": {
+     "out of view": 51,
+     "weak match": 16,
+     "peak at the edge of the search window": 2
+    },
+    "new": 9,
+    "moving": 17,
+    "total": 13
+   },
+   {
+    "frame": 384,
+    "matched": 4,
+    "rejected": {
+     "out of view": 61,
+     "weak match": 16,
+     "off the homography": 1
+    },
+    "new": 6,
+    "from_latest": 2,
+    "moving": 16,
+    "total": 10
+   },
+   {
+    "frame": 432,
+    "matched": 4,
+    "rejected": {
+     "out of view": 69,
+     "weak match": 13,
+     "ambiguous": 1,
+     "off the homography": 1
+    },
+    "new": 6,
+    "from_latest": 2,
+    "moving": 14,
+    "total": 10
+   },
+   {
+    "frame": 480,
+    "matched": 4,
+    "rejected": {
+     "out of view": 79,
+     "weak match": 10,
+     "ambiguous": 1
+    },
+    "new": 9,
+    "moving": 10,
+    "total": 13
+   },
+   {
+    "frame": 528,
+    "matched": 4,
+    "rejected": {
+     "out of view": 85,
+     "weak match": 10,
+     "ambiguous": 3,
+     "off the homography": 1
+    },
+    "new": 12,
+    "moving": 12,
+    "total": 16
+   },
+   {
+    "frame": 576,
+    "matched": 6,
+    "rejected": {
+     "out of view": 90,
+     "weak match": 13,
+     "ambiguous": 3,
+     "off the homography": 3
+    },
+    "new": 10,
+    "from_latest": 1,
+    "moving": 12,
+    "total": 16
+   }
+  ],
+  "provenance": {
+   "ai_draft": 185,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:40:26-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 0,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 1
+    },
+    "new": 0,
+    "moving": 2,
+    "total": 8
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 1
+    },
+    "new": 0,
+    "moving": 1,
+    "total": 7
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 28,
+     "weak match": 2
+    },
+    "new": 0,
+    "moving": 2,
+    "total": 5
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 31,
+     "weak match": 1
+    },
+    "new": 1,
+    "moving": 0,
+    "total": 4
+   },
+   {
+    "frame": 240,
+    "matched": 1,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 1
+    },
+    "new": 0,
+    "moving": 6,
+    "total": 4
+   },
+   {
+    "frame": 288,
+    "matched": 1,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 1
+    },
+    "new": 0,
+    "moving": 5,
+    "total": 2
+   },
+   {
+    "frame": 336,
+    "matched": 1,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "moving": 4,
+    "total": 3
+   },
+   {
+    "frame": 384,
+    "matched": 1,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "moving": 3,
+    "total": 3
+   },
+   {
+    "frame": 432,
+    "matched": 2,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "moving": 5,
+    "total": 4
+   },
+   {
+    "frame": 480,
+    "matched": 0,
+    "rejected": {
+     "out of view": 39
+    },
+    "new": 2,
+    "moving": 5,
+    "total": 2
+   },
+   {
+    "frame": 528,
+    "matched": 0,
+    "rejected": {
+     "out of view": 40,
+     "weak match": 1
+    },
+    "new": 0,
+    "moving": 5,
+    "total": 0
+   },
+   {
+    "frame": 576,
+    "matched": 0,
+    "rejected": {
+     "out of view": 40,
+     "weak match": 1
+    },
+    "new": 6,
+    "moving": 4,
+    "total": 6
+   }
+  ],
+  "provenance": {
+   "ai_draft": 81,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:43:21-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 0,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 8
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 12
+   },
+   {
+    "frame": 144,
+    "matched": 2,
+    "rejected": {
+     "out of view": 30,
+     "weak match": 3
+    },
+    "new": 0,
+    "total": 7
+   },
+   {
+    "frame": 192,
+    "matched": 1,
+    "rejected": {
+     "out of view": 34,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 5
+   },
+   {
+    "frame": 240,
+    "matched": 0,
+    "rejected": {
+     "out of view": 36,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 4
+   },
+   {
+    "frame": 288,
+    "matched": 0,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 336,
+    "matched": 0,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 3
+   },
+   {
+    "frame": 384,
+    "matched": 0,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 3
+   },
+   {
+    "frame": 432,
+    "matched": 0,
+    "rejected": {
+     "out of view": 38,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 4
+   },
+   {
+    "frame": 480,
+    "matched": 0,
+    "rejected": {
+     "out of view": 44
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 528,
+    "matched": 0,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 576,
+    "matched": 0,
+    "rejected": {
+     "out of view": 45,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 6
+   }
+  ],
+  "provenance": {
+   "ai_draft": 89,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:45:03-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 0,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 8
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 12
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 30,
+     "weak match": 3
+    },
+    "new": 0,
+    "total": 12
+   },
+   {
+    "frame": 192,
+    "matched": 3,
+    "rejected": {
+     "out of view": 36,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 8
+   },
+   {
+    "frame": 240,
+    "matched": 1,
+    "rejected": {
+     "out of view": 40,
+     "weak match": 2
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 5
+   },
+   {
+    "frame": 288,
+    "matched": 0,
+    "rejected": {
+     "out of view": 43,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 336,
+    "matched": 0,
+    "rejected": {
+     "out of view": 43,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 3
+   },
+   {
+    "frame": 384,
+    "matched": 0,
+    "rejected": {
+     "out of view": 43,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 3
+   },
+   {
+    "frame": 432,
+    "matched": 0,
+    "rejected": {
+     "out of view": 43,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 4
+   },
+   {
+    "frame": 480,
+    "matched": 0,
+    "rejected": {
+     "out of view": 49
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 528,
+    "matched": 0,
+    "rejected": {
+     "out of view": 50,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 576,
+    "matched": 0,
+    "rejected": {
+     "out of view": 50,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 6
+   }
+  ],
+  "provenance": {
+   "ai_draft": 98,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T14:47:22-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 0,
+    "rejected": {
+     "out of view": 24,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 8
+   },
+   {
+    "frame": 96,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 12
+   },
+   {
+    "frame": 144,
+    "matched": 0,
+    "rejected": {
+     "out of view": 30,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 14
+   },
+   {
+    "frame": 192,
+    "matched": 0,
+    "rejected": {
+     "out of view": 36,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 14
+   },
+   {
+    "frame": 240,
+    "matched": 0,
+    "rejected": {
+     "out of view": 44,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 7
+   },
+   {
+    "frame": 288,
+    "matched": 1,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 1,
+     "ambiguous": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 3
+   },
+   {
+    "frame": 336,
+    "matched": 2,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 5
+   },
+   {
+    "frame": 384,
+    "matched": 2,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 5
+   },
+   {
+    "frame": 432,
+    "matched": 2,
+    "rejected": {
+     "out of view": 47,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 2,
+    "total": 6
+   },
+   {
+    "frame": 480,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 528,
+    "matched": 0,
+    "rejected": {
+     "out of view": 55,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 576,
+    "matched": 0,
+    "rejected": {
+     "out of view": 55,
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 6
+   }
+  ],
+  "provenance": {
+   "ai_draft": 115,
+   "person": 0
+  }
+ }
+]

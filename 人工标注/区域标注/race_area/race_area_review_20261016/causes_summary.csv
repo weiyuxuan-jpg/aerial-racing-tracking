@@ -1,0 +1,9 @@
+run,video,model,setting,miss_not_detected,miss_below_threshold,miss_loose_box,miss_other_class,miss_tiny,miss_occluded,false_static,false_background,false_loose_box,false_duplicate
+shot01/yolox_l/full_frame,data/raw/shot01_aerial.mp4,yolox_l.onnx,car,124,121,25,19,15,6,855.0,55,26,3
+shot01/yolox_l/full_frame,data/raw/shot01_aerial.mp4,yolox_l.onnx,vehicle,121,124,25,19,15,6,901.0,68,26,3
+shot01/yolox_l/race_area,data/raw/shot01_aerial.mp4,yolox_l.onnx,car,124,121,25,19,15,6,0.0,8,26,3
+shot01/yolox_l/race_area,data/raw/shot01_aerial.mp4,yolox_l.onnx,vehicle,121,124,25,19,15,6,3.0,7,26,3
+shot01/yolox_s/full_frame,data/raw/shot01_aerial.mp4,yolox_s.onnx,car,194,144,11,6,15,3,316.0,48,11,1
+shot01/yolox_s/full_frame,data/raw/shot01_aerial.mp4,yolox_s.onnx,vehicle,184,148,14,6,15,3,380.0,53,14,1
+shot01/yolox_s/race_area,data/raw/shot01_aerial.mp4,yolox_s.onnx,car,194,144,11,6,15,3,0.0,8,11,1
+shot01/yolox_s/race_area,data/raw/shot01_aerial.mp4,yolox_s.onnx,vehicle,184,148,14,6,15,3,0.0,8,14,1

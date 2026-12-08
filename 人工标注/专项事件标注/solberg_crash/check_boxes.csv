@@ -1,0 +1,6 @@
+analysis_frame,box_x,box_y,box_w,box_h,source
+30,1825,836,89,67,"CSRT box of the reviewed run (outputs/real/solberg_crash, re-init at 20); position checked on a 3x crop (Claude, 2026-10-15)"
+50,1934,855,58,44,"CSRT box of the reviewed run (re-init at 40); position checked on a 3x crop (Claude, 2026-10-15)"
+60,1915,863,59,45,"CSRT box of the reviewed run (re-init at 40); position checked on a 3x crop (Claude, 2026-10-15)"
+70,1938,884,59,45,"CSRT box of the reviewed run (re-init at 40); position checked on a 3x crop (Claude, 2026-10-15)"
+90,2035,862,60,78,"drawn on a 3x crop (Claude, 2026-10-15): the car heads towards the camera; the reviewed run's box covered only the roof"

@@ -1,0 +1,62 @@
+{
+ "video": "overtaking",
+ "status": "reviewed masks",
+ "frames_scored": [
+  0,
+  288,
+  777,
+  979,
+  2275,
+  2332
+ ],
+ "frames_not_reviewed": 0,
+ "per_class": {
+  "track": {
+   "gt_pixels": 7651617,
+   "pred_pixels": 7406933,
+   "iou": 0.7599,
+   "dice": 0.8636,
+   "abstained_as_uncertain": 0
+  },
+  "runoff_grass": {
+   "gt_pixels": 4081952,
+   "pred_pixels": 8754420,
+   "iou": 0.362,
+   "dice": 0.5316,
+   "abstained_as_uncertain": 0
+  },
+  "pit": {
+   "gt_pixels": 0,
+   "pred_pixels": 258220,
+   "iou": 0.0,
+   "dice": 0.0,
+   "abstained_as_uncertain": 0
+  },
+  "parking_paddock": {
+   "gt_pixels": 0,
+   "pred_pixels": 40337,
+   "iou": 0.0,
+   "dice": 0.0,
+   "abstained_as_uncertain": 0
+  },
+  "fixed_scene": {
+   "gt_pixels": 4854338,
+   "pred_pixels": 127997,
+   "iou": 0.0153,
+   "dice": 0.0301,
+   "abstained_as_uncertain": 0
+  }
+ },
+ "runoff_predicted_as_parking_or_fixed_scene": {
+  "pixels": 42839,
+  "of_runoff_pixels": 4081952,
+  "share": 0.0105
+ },
+ "box_check": {
+  "truth_boxes": 11,
+  "race_car_predicted_parking": 0,
+  "gt_region_counts": {
+   "track": 11
+  }
+ }
+}

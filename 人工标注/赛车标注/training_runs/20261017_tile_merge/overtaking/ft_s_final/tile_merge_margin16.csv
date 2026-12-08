@@ -1,0 +1,13 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_duplicate,cut_orphans
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,nms,car,0.3,0.5,0.8,16.0,0.25,163,329,163,0,166,0.495,1.0,0.663,0.953,0.901,0.923,2.024,0,,2,1.0,161,1.0,0.0,0.0,0.0,166.0,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,nms,car_iou03,0.3,0.3,0.8,16.0,0.25,163,329,163,0,166,0.495,1.0,0.663,0.962,0.888,0.922,2.024,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,nms,car@0.1,0.1,0.5,0.8,16.0,0.25,163,362,163,0,199,0.45,1.0,0.621,0.953,0.901,0.923,2.427,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,nms,car@0.5,0.5,0.5,0.8,16.0,0.25,163,311,163,0,148,0.524,1.0,0.688,0.953,0.901,0.923,1.805,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border,car,0.3,0.5,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,0.0,0.0,0.0,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border,car_iou03,0.3,0.3,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border,car@0.1,0.1,0.5,0.8,16.0,0.25,163,169,163,0,6,0.964,1.0,0.982,1.0,0.909,0.923,0.073,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border,car@0.5,0.5,0.5,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border+contained,car,0.3,0.5,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,0.0,0.0,0.0,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border+contained,car_iou03,0.3,0.3,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border+contained,car@0.1,0.1,0.5,0.8,16.0,0.25,163,169,163,0,6,0.964,1.0,0.982,1.0,0.909,0.923,0.073,0,,2,1.0,161,1.0,,,,,0
+素材/航拍超车素材.mov,yolox_s_racecar_final.onnx,border+contained,car@0.5,0.5,0.5,0.8,16.0,0.25,163,163,163,0,0,1.0,1.0,1.0,1.0,0.909,0.923,0.0,0,,2,1.0,161,1.0,,,,,0

@@ -1,0 +1,58 @@
+{
+ "mask": "data/reference/single_lap_overlay_mask.png",
+ "video": "data/raw/single_lap.mp4",
+ "size": [
+  2940,
+  1568
+ ],
+ "convention": "255 = usable background, 0 = overlay (excluded from registration); one static mask for every frame",
+ "regions": [
+  {
+   "name": "drafted_0",
+   "box": [
+    2336,
+    0,
+    604,
+    163
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "overlay_share": 0.989,
+   "source": "scripts/draft_overlay_mask.py (aerialrace.overlay_draft)"
+  },
+  {
+   "name": "drafted_1",
+   "box": [
+    0,
+    0,
+    274,
+    200
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "overlay_share": 0.996,
+   "source": "scripts/draft_overlay_mask.py (aerialrace.overlay_draft)"
+  },
+  {
+   "name": "drafted_2",
+   "box": [
+    0,
+    1490,
+    494,
+    78
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "overlay_share": 0.969,
+   "source": "scripts/draft_overlay_mask.py (aerialrace.overlay_draft)"
+  }
+ ],
+ "excluded_fraction": 0.0416,
+ "mask_sha256": "7c1bf7cd7ff83dda9e197ac51544df7128259815b5f34189851d8c72367f0861",
+ "created": "2026-10-20",
+ "created_by": "scripts/draft_overlay_mask.py (automatic draft)",
+ "review": "confirmed by the user (Yuxuan Wei) on 2026-10-20 after looking at outputs/overlay_masks/single_lap/preview.jpg (task A-2)",
+ "preview": "outputs/overlay_masks/single_lap/preview.jpg",
+ "status": "confirmed",
+ "registry_note": "configs/splits.yaml adds two boxes to this PNG (by eye, Claude, 2026-10-20): [0, 1520, 920, 48] for the rest of the semi-transparent bottom band and [2800, 1536, 140, 32] for the corner icon at the bottom right"
+}

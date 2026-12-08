@@ -1,0 +1,32 @@
+{
+ "false_boxes": 698,
+ "stationary": 513,
+ "clusters": 22,
+ "zones_written": [
+  "auto_static_00",
+  "auto_static_01",
+  "auto_static_02",
+  "auto_static_07",
+  "auto_static_08",
+  "auto_static_10",
+  "auto_static_12",
+  "auto_static_13",
+  "auto_static_14",
+  "auto_static_16",
+  "auto_static_17",
+  "auto_static_18"
+ ],
+ "draw_by_hand": [],
+ "params": {
+  "preds": "人工标注/赛车标注/evaluations/model_comparison_20261017/current_yolox_l/航拍赛车画面3/eval_vehicle_preds.csv",
+  "truth": "人工标注/赛车标注/hua3/annotations/boxes_ai_draft.csv",
+  "homographies": "人工标注/区域标注/race_area/race_area_review_20261017/hua3/sampled_H.npz",
+  "video": "素材/航拍赛车画面3.mp4",
+  "out_yaml": "configs/race_areas/candidates/hua3_candidate.yaml",
+  "score": 0.3,
+  "min_frames": 3,
+  "eps": 150.0,
+  "margin": 60.0,
+  "min_points": 4
+ }
+}

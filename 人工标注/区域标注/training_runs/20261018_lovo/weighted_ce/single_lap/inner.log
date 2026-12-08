@@ -1,0 +1,41 @@
+{'iter': 50, 'loss': 0.5414, 'minutes': 0.8}
+{'iter': 100, 'loss': 0.1672, 'minutes': 1.59, 'val_mean_iou_per_video': '{"truck": 0.3037}'}
+{'iter': 150, 'loss': 0.1941, 'minutes': 2.37}
+{'iter': 200, 'loss': 0.1258, 'minutes': 3.09, 'val_mean_iou_per_video': '{"truck": 0.3224}'}
+{'iter': 250, 'loss': 0.1049, 'minutes': 3.88}
+{'iter': 300, 'loss': 0.0447, 'minutes': 4.65, 'val_mean_iou_per_video': '{"truck": 0.2907}'}
+{'iter': 350, 'loss': 0.0761, 'minutes': 5.41}
+{'iter': 400, 'loss': 0.0606, 'minutes': 6.16, 'val_mean_iou_per_video': '{"truck": 0.3164}'}
+{'iter': 450, 'loss': 0.0355, 'minutes': 6.91}
+{'iter': 500, 'loss': 0.0748, 'minutes': 7.65, 'val_mean_iou_per_video': '{"truck": 0.3119}'}
+{'iter': 550, 'loss': 0.0396, 'minutes': 8.4}
+{'iter': 600, 'loss': 0.0672, 'minutes': 9.14, 'val_mean_iou_per_video': '{"truck": 0.2491}'}
+{'iter': 650, 'loss': 0.0596, 'minutes': 9.88}
+{'iter': 700, 'loss': 0.0336, 'minutes': 10.62, 'val_mean_iou_per_video': '{"truck": 0.3207}'}
+{'iter': 750, 'loss': 0.0758, 'minutes': 11.37}
+{'iter': 800, 'loss': 0.0501, 'minutes': 12.11, 'val_mean_iou_per_video': '{"truck": 0.3315}'}
+{'iter': 850, 'loss': 0.0327, 'minutes': 12.85}
+{'iter': 900, 'loss': 0.0309, 'minutes': 13.57, 'val_mean_iou_per_video': '{"truck": 0.3048}'}
+{'iter': 950, 'loss': 0.0347, 'minutes': 14.31}
+{'iter': 1000, 'loss': 0.0237, 'minutes': 14.98, 'val_mean_iou_per_video': '{"truck": 0.3334}'}
+{'iter': 1050, 'loss': 0.0327, 'minutes': 15.72}
+{'iter': 1100, 'loss': 0.0269, 'minutes': 16.44, 'val_mean_iou_per_video': '{"truck": 0.3379}'}
+{'iter': 1150, 'loss': 0.0233, 'minutes': 17.18}
+{'iter': 1200, 'loss': 0.0216, 'minutes': 17.85, 'val_mean_iou_per_video': '{"truck": 0.3336}'}
+{'iter': 1250, 'loss': 0.0308, 'minutes': 18.61}
+{'iter': 1300, 'loss': 0.0277, 'minutes': 19.33, 'val_mean_iou_per_video': '{"truck": 0.3236}'}
+{'iter': 1350, 'loss': 0.0393, 'minutes': 20.07}
+{'iter': 1400, 'loss': 0.0327, 'minutes': 20.79, 'val_mean_iou_per_video': '{"truck": 0.3425}'}
+{'iter': 1450, 'loss': 0.0293, 'minutes': 21.52}
+{'iter': 1500, 'loss': 0.0224, 'minutes': 22.24, 'val_mean_iou_per_video': '{"truck": 0.353}'}
+{'iter': 1550, 'loss': 0.0221, 'minutes': 22.96}
+{'iter': 1600, 'loss': 0.0164, 'minutes': 23.68, 'val_mean_iou_per_video': '{"truck": 0.3143}'}
+{'iter': 1650, 'loss': 0.0264, 'minutes': 24.42}
+{'iter': 1700, 'loss': 0.0248, 'minutes': 25.13, 'val_mean_iou_per_video': '{"truck": 0.3314}'}
+{'iter': 1750, 'loss': 0.0243, 'minutes': 25.87}
+{'iter': 1800, 'loss': 0.0261, 'minutes': 26.59, 'val_mean_iou_per_video': '{"truck": 0.3259}'}
+{'iter': 1850, 'loss': 0.0205, 'minutes': 27.33}
+{'iter': 1900, 'loss': 0.0242, 'minutes': 28.05, 'val_mean_iou_per_video': '{"truck": 0.3259}'}
+{'iter': 1950, 'loss': 0.0209, 'minutes': 28.77}
+{'iter': 2000, 'loss': 0.0261, 'minutes': 29.49, 'val_mean_iou_per_video': '{"truck": 0.3434}'}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/single_lap/inner/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/single_lap/inner/model.json

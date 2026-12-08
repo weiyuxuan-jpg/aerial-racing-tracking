@@ -1,0 +1,8 @@
+# Task C-5: Stage C (RQ2) on the five test realisations of follow_car listed in stage_c.test of
+# the default config, everything else as the default. Outputs under outputs/c5_test_seeds/ so
+# outputs/stage_c/ (whose tuning.json real shots reuse) stays as it is:
+#   python scripts/make_synthetic.py --scenario follow_car --seeds 1 2 3 4
+#   python scripts/stage_c_tracking.py --config configs/experiments/c5_test_seeds.yaml
+extends: ../default.yaml
+paths:
+  outputs: outputs/c5_test_seeds

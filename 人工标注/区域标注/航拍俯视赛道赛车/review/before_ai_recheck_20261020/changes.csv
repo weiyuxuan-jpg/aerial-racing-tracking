@@ -1,0 +1,13 @@
+time,frame,who,what
+2026-10-18T21:55:54-04:00,0,Claude (AI draft),created AI draft: 8 polygons (draft_pending_review)
+2026-10-18T21:55:54-04:00,25,Claude (AI draft),created AI draft: 8 polygons (draft_pending_review)
+2026-10-18T21:55:54-04:00,100,Claude (AI draft),created AI draft: 8 polygons (draft_pending_review)
+2026-10-18T21:55:54-04:00,175,Claude (AI draft),created AI draft: 9 polygons (draft_pending_review)
+2026-10-18T21:55:54-04:00,275,Claude (AI draft),created AI draft: 10 polygons (draft_pending_review)
+2026-10-18T21:55:54-04:00,375,Claude (AI draft),created AI draft: 10 polygons (draft_pending_review)
+2026-10-18T23:33:20-04:00,0,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft
+2026-10-18T23:33:20-04:00,25,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft
+2026-10-18T23:33:21-04:00,100,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft
+2026-10-18T23:33:21-04:00,175,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft
+2026-10-18T23:33:22-04:00,275,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft
+2026-10-18T23:33:22-04:00,375,Claude (applying user decision),user decision 2026-10-18: uncertain -> runoff_grass; straight's lower boundary moved to the lower line of the hatched band; still draft

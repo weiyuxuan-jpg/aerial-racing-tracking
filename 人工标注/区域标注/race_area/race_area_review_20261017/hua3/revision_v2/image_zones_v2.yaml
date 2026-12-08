@@ -1,0 +1,80 @@
+# Revision v2 (2026-10-17) of the hua3 candidate race area, after the user's review: parked road
+# cars in car parks were still tagged in-area on frames 528, 552 and 576. Drawn by Claude on
+# 4K drawing sheets (100 px grid); applied with tools/frame_image_zones.py. All CANDIDATE.
+#
+# Why image pixels, one frame each: these places lie outside the reference frame 288 (they map
+# to reference x 3000-6900, beyond its 3840 px width), so a polygon drawn in reference px would be
+# extrapolated, and there is no homography after frame 576. Between 528, 552 and 576 the chain is
+# locally good (the measured wall line carried between them agrees within 1.5-3.6 px), but a
+# frame's own pixels need no mapping at all. Frames between the sampled ones have no homography,
+# so the whole hua3 config, these zones included, applies to the sampled frames only.
+#
+# Plaza zones: the top edge is the plaza-side foot of the white wall under the catch fence,
+# measured column by column (bottom of the white run, min channel >= 212) plus 2 px, so the wall
+# and everything on the track side stay in the race area. A vehicle parked against the wall
+# whose box centre falls on the wall face therefore stays IN the area (the red-white cart on all
+# three frames).
+header: |
+  Revision v2 (2026-10-17): six per-frame image-pixel zones added for frames 528, 552 and 576
+  (parked road cars still tagged in-area; user review). Each is active on its own frame only;
+  image_polygon = the drawn outline in that frame's px, polygon = the same outline in reference
+  px through H[f] (exact on that frame). Earlier zones unchanged. Still a CANDIDATE.
+  Follow-up (user request): a seventh zone for frame 504 (open car park and industrial yards
+  behind the main grandstand), same rules.
+zones:
+  - name: outside_car_parks_beyond_main_stand_f504
+    frame: 504
+    reason: >-
+      Open car park and industrial yards behind the main grandstand, outside the oval (parked
+      road cars, a truck at a yard, vehicles by a building at the left edge). Bottom edge runs
+      along the treeline, then the grandstand's back edge ((1600, 716) to (2610, 632)); stops at
+      the far grandstand's left end (x 2680), so the stands, the gap between them, the oval and
+      its walls stay in the area.
+    image_polygon: [[0, 260], [2680, 260], [2680, 600], [2610, 632], [1600, 716], [1300, 600],
+                    [780, 560], [0, 560]]
+  - name: infield_plaza_car_park_f528
+    frame: 528
+    reason: >-
+      Infield plaza right of the video screen, behind the road-course wall and catch fence:
+      parked road cars and service vehicles, plus the plaza's service road down to y 1330.
+      Top edge = plaza-side foot of the wall + 2 px (wall foot (3400, 1016) to (3800, 1061)).
+    image_polygon: [[3345, 1012], [3840, 1068], [3840, 1330], [3300, 1330], [3300, 1012]]
+  - name: outside_car_parks_beyond_main_stand_f528
+    frame: 528
+    reason: >-
+      Open car park and industrial yards behind the main grandstand, outside the oval (parked
+      road cars, a truck at a yard). Bottom edge follows the grandstand's back edge; the zone
+      stops at the far grandstand's left end, so the gap between the stands, the stands' front,
+      the oval and its walls stay in the area.
+    image_polygon: [[0, 400], [2240, 400], [2240, 724], [1950, 756], [1180, 856], [660, 856],
+                    [0, 800]]
+  - name: infield_plaza_car_park_f552
+    frame: 552
+    reason: >-
+      Infield plaza right of the video screen behind the road-course wall, and the lined car
+      park to its right (parked road cars, service vehicles, a booth). Top edge = plaza-side
+      foot of the wall + 2 px (wall foot (3050, 1012) to (3800, 1079)).
+    image_polygon: [[2995, 1009], [3840, 1085], [3840, 1560], [3480, 1560], [3480, 1330],
+                    [2995, 1330]]
+  - name: outside_car_parks_beyond_main_stand_f552
+    frame: 552
+    reason: >-
+      Open car park and industrial yards behind the main grandstand, outside the oval. Bottom
+      edge follows the grandstand's back edge; stops at the far grandstand's left end.
+    image_polygon: [[0, 380], [1850, 380], [1850, 700], [1560, 800], [804, 936], [600, 840],
+                    [0, 800]]
+  - name: infield_plaza_car_park_f576
+    frame: 576
+    reason: >-
+      Infield plaza right of the video screen behind the road-course wall, the lined car park
+      to its right and the plaza entrance road. Top edge = plaza-side foot of the wall + 2 px,
+      measured every 50-200 px from (2800, 1050) to (3800, 1118).
+    image_polygon: [[2785, 1051], [3000, 1069], [3200, 1081], [3400, 1096], [3600, 1110],
+                    [3840, 1123], [3840, 1600], [3440, 1600], [3440, 1320], [2785, 1320]]
+  - name: outside_car_parks_beyond_main_stand_f576
+    frame: 576
+    reason: >-
+      Open car park and industrial yards behind the main grandstand, outside the oval. Bottom
+      edge follows the grandstand's back edge; stops at the far grandstand's left end.
+    image_polygon: [[0, 380], [1580, 380], [1580, 770], [1290, 820], [536, 994], [400, 920],
+                    [0, 900]]

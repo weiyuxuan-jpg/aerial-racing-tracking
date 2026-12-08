@@ -1,0 +1,370 @@
+{
+ "shot": "track_parking",
+ "video": "data/raw/track_parking.mp4",
+ "width": 1280,
+ "height": 720,
+ "fps": 29.97002997002997,
+ "frame_count": 1048,
+ "reference_frame": 0,
+ "keyframe_interval_s": 2.0,
+ "pair_offset_s": null,
+ "keyframes": [
+  0,
+  60,
+  120,
+  180,
+  240,
+  300,
+  360,
+  420,
+  480,
+  539,
+  599,
+  659,
+  719,
+  779,
+  839,
+  899,
+  959,
+  1019
+ ],
+ "pairs": {},
+ "t_s": {
+  "0": 0.0,
+  "60": 2.002,
+  "120": 4.004,
+  "180": 6.006,
+  "240": 8.008,
+  "300": 10.01,
+  "360": 12.012,
+  "420": 14.014,
+  "480": 16.016,
+  "539": 17.9846,
+  "599": 19.9866,
+  "659": 21.9886,
+  "719": 23.9906,
+  "779": 25.9926,
+  "839": 27.9946,
+  "899": 29.9966,
+  "959": 31.9986,
+  "1019": 34.0006
+ },
+ "split_seed": 0,
+ "protocol": "docs/annotation_protocol.md",
+ "frames": {
+  "0": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:17:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "1ce5d7769a018d80c905d6acde9c65ec8efbf9526382501818af5308593f37ae"
+  },
+  "60": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:16:25-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "3c974a97ffb0d70c2ca2ead0456b03f063aa99745ac5ebe7578ed27b8ba714a3"
+  },
+  "120": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:16:25-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "0468abe1f6935d60957757f2d7593c5c9353348be78ace76ab39f2e1e6767c1b"
+  },
+  "180": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:16:25-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "3ba06ebb793c11b6bbe9dada7c8278dd7d3212cfc8ca0ee96b8f9d8ed6b9fc56"
+  },
+  "240": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:16:25-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "c388047370c28e74af54b24ba989d38d137b04f6b2bd5e1019816556a1af9e9e"
+  },
+  "300": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:20:41-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "3e9184db854e3949338a892752e7a8a7f1987ee8b204280b0e9bf2abcd0a66e4"
+  },
+  "360": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:16:25-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "c69acffc4b3ac0e7186051c4f78fca447bd3f3302805473e97d2082830766824"
+  },
+  "420": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "b8b6708efe8e8ddb4f5295bff1d7bf0d526614f81ad36fd20c1c8688578ed513"
+  },
+  "480": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "57e8dd221ada8652aa35be2c5266e331e60c8dd4e1d140b6c968cd50906c2b2e"
+  },
+  "539": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "2bf572d04290fc124fa865bc5c6011d00337c7f8b017ba7a0e90b6c4586fb10f"
+  },
+  "599": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "0fe67577e2ad1119c310193065c87d2caf31d09b5d48c1999daf37ebb36e0a4e"
+  },
+  "659": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "60d6d6e918701c52165b44380429258c80a9713f750302b9f7bdb8866e45c379"
+  },
+  "719": {
+   "status": "reviewed",
+   "annotator": "AI-draft",
+   "updated_at": "2026-12-07T15:19:19-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "92e3d5df52761cc24a87317629073785d944342f9d5da3fd2b5bf14aa5e3de1d"
+  },
+  "779": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:34-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "bc7e754e94bc8e8584996c8c84b2c946d8d705d43483037fc411ebd6dab87e75"
+  },
+  "839": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:34-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "66889889ae4bf1c1ed10dc0743742c1bc1e2fde9adf641bf00fd2bb8805e83a1"
+  },
+  "899": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:20:34-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:20:49-05:00",
+   "sha256": "8f2c60248d97ddd122f51734788cbf368ed6fd93ac41c8d2d9206fc1201718e7"
+  },
+  "959": {
+   "status": "human_in_progress",
+   "annotator": "AI-draft",
+   "updated_at": "2026-12-07T15:19:21-05:00"
+  },
+  "1019": {
+   "status": "not_started"
+  }
+ },
+ "history": [
+  {
+   "time": "2026-10-23T09:22:21-04:00",
+   "who": "",
+   "what": "created: 18 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:21-04:00",
+   "who": "Claude (setup for Yuxuan Wei)",
+   "what": "created from data/raw/track_parking.mp4: 18 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:41-04:00",
+   "who": "AI-draft",
+   "what": "draft: 12 candidate landmarks on R (no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/航拍赛道与停车场赛车: ground not checked)"
+  },
+  {
+   "time": "2026-10-23T09:23:41-04:00",
+   "who": "Claude (AI drafter)",
+   "what": "removed AI candidates on R that are not on the ground or have no corner: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] (all 12 on parked vehicles, trailers or the stands); kept none; ids not reused"
+  },
+  {
+   "time": "2026-12-07T15:15:05-05:00",
+   "who": "Claude",
+   "what": "Claude picked 39 landmarks on R (lane-dash ends on the front straight, pit-road line ends, transverse-line ends (half-brightness end on the line's centre)): ids [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]; removed R candidates [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]"
+  },
+  {
+   "time": "2026-12-07T15:15:29-05:00",
+   "who": "Claude",
+   "what": "Claude picked 0 landmarks on R (R cleanup: 43/45/46 on a car, 23 on the transverse line not a dash end, 39 duplicates 38): ids []; removed R candidates [23, 39, 43, 45, 46]"
+  },
+  {
+   "time": "2026-12-07T15:15:40-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 116 points"
+  },
+  {
+   "time": "2026-12-07T15:16:25-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [37]: mid-dash, not a dash end (R and every keyframe)"
+  },
+  {
+   "time": "2026-12-07T15:16:26-05:00",
+   "who": "Claude",
+   "what": "Claude picked 0 landmarks on R (R cleanup: 37 is mid-dash): ids []; removed R candidates [37]"
+  },
+  {
+   "time": "2026-12-07T15:17:14-05:00",
+   "who": "Claude",
+   "what": "Claude picked 21 landmarks on R (backstretch lane-dash ends (half-brightness end), concrete path junction corners right of the grandstand): ids [52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72]"
+  },
+  {
+   "time": "2026-12-07T15:17:41-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 167 points"
+  },
+  {
+   "time": "2026-12-07T15:18:53-05:00",
+   "who": "Claude",
+   "what": "Claude picked 13 landmarks on keyframe 420 (turn lane-dash ends and a concrete path junction): ids [73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85]"
+  },
+  {
+   "time": "2026-12-07T15:19:08-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [84] on [420]: dark spot beside a dash, not a dash end"
+  },
+  {
+   "time": "2026-12-07T15:19:22-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 72 points"
+  },
+  {
+   "time": "2026-12-07T15:20:33-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [83]: path Y junction is a blurred blob: slides between keyframes (LOO 2.9-3.6 px)"
+  },
+  {
+   "time": "2026-12-07T15:20:34-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [85] on [779, 839, 899]: slides past the dash end on the late keyframes (LOO 7.7-7.8 px)"
+  },
+  {
+   "time": "2026-12-07T15:20:34-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [82] on [839]: about 3 px off the dash end (LOO 4.4 px)"
+  },
+  {
+   "time": "2026-12-07T15:48:45-05:00",
+   "who": "Claude",
+   "what": "tyre points drafted by Claude on keyframes 0, 60, 120, 180 (target fully visible; 240 is more than half cut by the frame edge): top-down 720p view, car ~17 px long, tyres not visible, so estimated = 1 by the section-14 proportions around the centre of the car's bright-body outline (convex hull), axis from its second moments, nose from the driving direction and the windscreen; annotator AI-draft, for Yuxuan Wei to review"
+  },
+  {
+   "time": "2026-12-07T20:20:41-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "blind check follow-up by Claude (delegated by Yuxuan Wei, 2026-12-07): keyframe 300 landmark 26 moved (draft 3.5 px below the dash end; 180/240/360 sit 0.5-1.0 px above the half-max end, same offset applied; leave-one-out residual 4.1 px)"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 0 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 60 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 120 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 180 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 240 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 300 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 360 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 420 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 480 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 539 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 599 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 659 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 719 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 779 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 839 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  },
+  {
+   "time": "2026-12-07T20:20:49-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 899 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:20:49-05:00; delegated review: R points checked (dash ends on paved ground; 71/72 used only on R); blind check by a separate-context Claude subagent (27 points, median 0.32 px, none over 2 px); leave-one-out check between keyframes; 300/26 moved 4.2 px. 959 (1 landmark, cannot be linked) and 1019 (none) left unreviewed"
+  }
+ ],
+ "max_id": 85
+}

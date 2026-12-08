@@ -1,0 +1,656 @@
+{
+ "race_area": "configs/race_areas/candidates/hua3_candidate.yaml",
+ "mode": "tag",
+ "deleted": 0,
+ "status": "candidate",
+ "coords": "reference",
+ "rule": "centre",
+ "zones": [
+  {
+   "name": "auto_static_00",
+   "status": "candidate",
+   "reason": "auto draft: 313 stationary false detections on 16 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     -390.3,
+     1290.4
+    ],
+    [
+     -403.3,
+     1296.7
+    ],
+    [
+     -547.1,
+     1363.9
+    ],
+    [
+     -647.2,
+     1386.5
+    ],
+    [
+     -1266.6,
+     1523.6
+    ],
+    [
+     -1379.5,
+     1521.9
+    ],
+    [
+     -1469.8,
+     1508.3
+    ],
+    [
+     -1477.5,
+     1506.2
+    ],
+    [
+     -1487.4,
+     1499.6
+    ],
+    [
+     -1602.0,
+     1420.9
+    ],
+    [
+     -1659.2,
+     1365.5
+    ],
+    [
+     -1659.6,
+     1363.3
+    ],
+    [
+     -1439.4,
+     1240.0
+    ],
+    [
+     -614.7,
+     908.4
+    ],
+    [
+     -576.0,
+     907.0
+    ],
+    [
+     -558.8,
+     907.1
+    ],
+    [
+     -557.9,
+     907.4
+    ],
+    [
+     -526.2,
+     940.5
+    ],
+    [
+     -390.4,
+     1289.2
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_01",
+   "status": "candidate",
+   "reason": "auto draft: 41 stationary false detections on 14 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     -703.0,
+     895.5
+    ],
+    [
+     -704.6,
+     967.3
+    ],
+    [
+     -846.4,
+     990.2
+    ],
+    [
+     -879.7,
+     991.7
+    ],
+    [
+     -897.5,
+     990.6
+    ],
+    [
+     -929.6,
+     987.6
+    ],
+    [
+     -963.2,
+     983.5
+    ],
+    [
+     -1061.6,
+     949.1
+    ],
+    [
+     -1123.1,
+     912.4
+    ],
+    [
+     -1129.1,
+     878.9
+    ],
+    [
+     -1074.3,
+     870.1
+    ],
+    [
+     -909.1,
+     860.2
+    ],
+    [
+     -783.2,
+     855.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_02",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     838.9,
+     678.9
+    ],
+    [
+     692.8,
+     697.0
+    ],
+    [
+     350.7,
+     548.2
+    ],
+    [
+     456.8,
+     532.7
+    ],
+    [
+     634.2,
+     551.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_07",
+   "status": "candidate",
+   "reason": "auto draft: 44 stationary false detections on 17 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     1906.2,
+     415.1
+    ],
+    [
+     1719.7,
+     483.8
+    ],
+    [
+     1205.5,
+     492.5
+    ],
+    [
+     1133.0,
+     444.1
+    ],
+    [
+     1504.6,
+     382.2
+    ],
+    [
+     1550.7,
+     379.9
+    ],
+    [
+     1805.5,
+     385.7
+    ],
+    [
+     1865.7,
+     387.9
+    ],
+    [
+     1891.5,
+     392.7
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_08",
+   "status": "candidate",
+   "reason": "auto draft: 21 stationary false detections on 12 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     2121.0,
+     775.9
+    ],
+    [
+     2040.0,
+     783.4
+    ],
+    [
+     1789.1,
+     788.8
+    ],
+    [
+     1564.5,
+     790.9
+    ],
+    [
+     1530.7,
+     754.9
+    ],
+    [
+     1526.0,
+     748.8
+    ],
+    [
+     1604.2,
+     743.1
+    ],
+    [
+     1766.7,
+     733.0
+    ],
+    [
+     2061.8,
+     733.3
+    ],
+    [
+     2070.4,
+     737.2
+    ],
+    [
+     2073.4,
+     739.4
+    ],
+    [
+     2111.1,
+     767.9
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_10",
+   "status": "candidate",
+   "reason": "auto draft: 6 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     3663.6,
+     1989.4
+    ],
+    [
+     3481.5,
+     2008.1
+    ],
+    [
+     3114.2,
+     2020.6
+    ],
+    [
+     3054.9,
+     2017.1
+    ],
+    [
+     3047.0,
+     2005.8
+    ],
+    [
+     2874.8,
+     1623.4
+    ],
+    [
+     3219.3,
+     1605.6
+    ],
+    [
+     3440.4,
+     1595.8
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_12",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     3258.8,
+     2030.2
+    ],
+    [
+     3221.2,
+     2035.2
+    ],
+    [
+     3078.0,
+     2040.3
+    ],
+    [
+     3038.1,
+     2026.1
+    ],
+    [
+     2939.5,
+     1729.6
+    ],
+    [
+     2968.5,
+     1727.1
+    ],
+    [
+     3003.6,
+     1725.4
+    ],
+    [
+     3116.2,
+     1721.4
+    ],
+    [
+     3193.3,
+     1735.7
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_13",
+   "status": "candidate",
+   "reason": "auto draft: 10 stationary false detections on 10 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4173.4,
+     540.8
+    ],
+    [
+     4160.6,
+     590.5
+    ],
+    [
+     4045.5,
+     589.2
+    ],
+    [
+     3962.5,
+     574.0
+    ],
+    [
+     3936.6,
+     568.6
+    ],
+    [
+     3914.8,
+     559.6
+    ],
+    [
+     3917.0,
+     553.7
+    ],
+    [
+     4019.4,
+     523.1
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_14",
+   "status": "candidate",
+   "reason": "auto draft: 19 stationary false detections on 8 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     2812.1,
+     375.5
+    ],
+    [
+     2767.1,
+     405.6
+    ],
+    [
+     2716.3,
+     402.4
+    ],
+    [
+     2554.1,
+     363.6
+    ],
+    [
+     2542.3,
+     360.8
+    ],
+    [
+     2517.3,
+     354.4
+    ],
+    [
+     2588.6,
+     310.6
+    ],
+    [
+     2590.2,
+     309.8
+    ],
+    [
+     2682.1,
+     310.5
+    ],
+    [
+     2734.8,
+     311.1
+    ],
+    [
+     2807.0,
+     315.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_16",
+   "status": "candidate",
+   "reason": "auto draft: 6 stationary false detections on 6 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4532.4,
+     1378.5
+    ],
+    [
+     4319.5,
+     1410.7
+    ],
+    [
+     4273.7,
+     1415.8
+    ],
+    [
+     4064.0,
+     1387.9
+    ],
+    [
+     4055.4,
+     1384.0
+    ],
+    [
+     4059.7,
+     1374.5
+    ],
+    [
+     4213.8,
+     1328.9
+    ],
+    [
+     4335.8,
+     1332.6
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_17",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4669.5,
+     387.9
+    ],
+    [
+     4555.8,
+     437.6
+    ],
+    [
+     4494.9,
+     436.9
+    ],
+    [
+     4426.6,
+     430.8
+    ],
+    [
+     4393.0,
+     426.6
+    ],
+    [
+     4505.8,
+     377.0
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_18",
+   "status": "candidate",
+   "reason": "auto draft: 15 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     5264.5,
+     1332.6
+    ],
+    [
+     5104.2,
+     1358.9
+    ],
+    [
+     4956.0,
+     1371.0
+    ],
+    [
+     4701.4,
+     1378.1
+    ],
+    [
+     4560.1,
+     1352.9
+    ],
+    [
+     4768.0,
+     1209.2
+    ],
+    [
+     4794.9,
+     1202.5
+    ],
+    [
+     5044.0,
+     1157.9
+    ],
+    [
+     5073.1,
+     1152.9
+    ],
+    [
+     5216.4,
+     1175.5
+    ]
+   ]
+  }
+ ],
+ "boxes": 4898,
+ "kept": 3215,
+ "removed": 1683,
+ "removed_by_zone": {
+  "auto_static_00": 832,
+  "auto_static_07": 297,
+  "auto_static_10": 168,
+  "auto_static_14": 118,
+  "auto_static_01": 70,
+  "auto_static_18": 60,
+  "auto_static_08": 53,
+  "auto_static_17": 25,
+  "auto_static_02": 22,
+  "auto_static_13": 21,
+  "auto_static_16": 17
+ },
+ "removed_by_label": {
+  "car": 1004,
+  "truck": 429,
+  "bench": 50,
+  "train": 33,
+  "bus": 32,
+  "dining_table": 23,
+  "refrigerator": 22,
+  "boat": 19,
+  "oven": 17,
+  "traffic_light": 12,
+  "bed": 10,
+  "person": 9,
+  "toilet": 7,
+  "microwave": 4,
+  "stop_sign": 3
+ },
+ "at_score_0.3_car+truck+bus+motorcycle": {
+  "boxes": 1077,
+  "kept": 523,
+  "removed": 554,
+  "removed_by_zone": {
+   "auto_static_00": 327,
+   "auto_static_07": 57,
+   "auto_static_01": 41,
+   "auto_static_18": 35,
+   "auto_static_08": 28,
+   "auto_static_14": 21,
+   "auto_static_16": 16,
+   "auto_static_10": 10,
+   "auto_static_13": 10,
+   "auto_static_17": 5,
+   "auto_static_02": 4
+  },
+  "removed_by_frame": {
+   "0": 20,
+   "24": 25,
+   "48": 24,
+   "72": 31,
+   "96": 23,
+   "108": 29,
+   "120": 37,
+   "132": 31,
+   "144": 28,
+   "156": 31,
+   "168": 31,
+   "180": 26,
+   "192": 22,
+   "204": 20,
+   "216": 21,
+   "228": 11,
+   "240": 9,
+   "252": 5,
+   "264": 5,
+   "288": 3,
+   "312": 7,
+   "336": 12,
+   "360": 11,
+   "384": 14,
+   "408": 7,
+   "432": 3,
+   "456": 8,
+   "480": 8,
+   "504": 7,
+   "528": 15,
+   "552": 16,
+   "576": 14
+  }
+ },
+ "truth_check": {
+  "truth_boxes": 336,
+  "centre_outside": 0,
+  "with_a_corner_outside": 0
+ }
+}

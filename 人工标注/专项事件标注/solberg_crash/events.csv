@@ -1,0 +1,7 @@
+event_id,type,start_frame,end_frame,start_s,end_s,start_recording_s,end_recording_s,confidence_frames,notes
+E1,offtrack,113,213,4.52,8.52,11.3673,15.5274,+-2 / +-2,"first departure: ground point leaves the left edge of the left-hand bend (car straddles 106-118, fully off from 120); back on the road at the lower bend ~214. Car not visible in 139-147 and 165-207."
+E2,on_road_crossing,214,221,8.56,8.84,15.5567,15.7618,+-2,crosses the road at the lower bend (about 0.3 s on the tarmac)
+E3,offtrack,224,329,8.96,13.16,15.8497,20.3615,+-2 / clip end,second departure over the right edge into the vine rows; does not return before the clip ends
+E4,collision_approx,259,272,10.36,10.88,16.9044,17.2853,low,impact with vines / a tree while hidden under foliage; not directly visible
+E5,stopped_after_collision,276,329,11.04,13.16,17.4024,20.3615,+-5 / clip end,stationary beside a tree trunk until the clip ends
+A1,accident_merged,113,329,4.52,13.16,11.3673,20.3615,,E1 + E2 + E3 as one off-road accident (the 0.3 s crossing counted as part of it)

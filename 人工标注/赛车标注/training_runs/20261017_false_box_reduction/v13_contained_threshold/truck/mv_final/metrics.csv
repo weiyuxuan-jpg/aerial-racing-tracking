@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍卡车比赛.mp4,model.onnx,car,car,0.55,0.5,True,26,200,155,108,92,47,0.697,0.54,0.608,0.574,0.879,0.902,1.808
+素材/航拍卡车比赛.mp4,model.onnx,car_strict,car,0.55,0.5,False,26,200,155,108,92,47,0.697,0.54,0.608,0.574,0.879,0.902,1.808
+素材/航拍卡车比赛.mp4,model.onnx,car_iou03,car,0.55,0.3,True,26,200,155,108,92,47,0.697,0.54,0.608,0.574,0.879,0.902,1.808
+素材/航拍卡车比赛.mp4,model.onnx,vehicle,"car,truck,bus,motorcycle",0.55,0.5,True,26,200,155,108,92,47,0.697,0.54,0.608,0.574,0.879,0.902,1.808
+素材/航拍卡车比赛.mp4,model.onnx,car@0.1,car,0.1,0.5,True,26,200,296,135,65,161,0.456,0.675,0.544,0.574,0.86,0.882,6.192
+素材/航拍卡车比赛.mp4,model.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,26,200,296,135,65,161,0.456,0.675,0.544,0.574,0.86,0.882,6.192
+素材/航拍卡车比赛.mp4,model.onnx,car@0.2,car,0.2,0.5,True,26,200,239,126,74,113,0.527,0.63,0.574,0.574,0.869,0.892,4.346
+素材/航拍卡车比赛.mp4,model.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,26,200,239,126,74,113,0.527,0.63,0.574,0.574,0.869,0.892,4.346
+素材/航拍卡车比赛.mp4,model.onnx,car@0.5,car,0.5,0.5,True,26,200,163,111,89,52,0.681,0.555,0.612,0.574,0.879,0.901,2.0
+素材/航拍卡车比赛.mp4,model.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,26,200,163,111,89,52,0.681,0.555,0.612,0.574,0.879,0.901,2.0

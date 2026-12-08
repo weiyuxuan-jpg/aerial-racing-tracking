@@ -1,0 +1,55 @@
+{
+ "video": "overtaking",
+ "status": "reviewed masks",
+ "frames_scored": [
+  0,
+  288,
+  777,
+  979,
+  2275,
+  2332
+ ],
+ "frames_not_reviewed": 0,
+ "per_class": {
+  "track": {
+   "gt_pixels": 7651617,
+   "pred_pixels": 7593894,
+   "iou": 0.9808,
+   "dice": 0.9903,
+   "abstained_as_uncertain": 0
+  },
+  "runoff_grass": {
+   "gt_pixels": 4081952,
+   "pred_pixels": 4158052,
+   "iou": 0.9342,
+   "dice": 0.966,
+   "abstained_as_uncertain": 0
+  },
+  "pit": {
+   "gt_pixels": 0,
+   "pred_pixels": 10024,
+   "iou": 0.0,
+   "dice": 0.0,
+   "abstained_as_uncertain": 0
+  },
+  "parking_paddock": {
+   "gt_pixels": 0,
+   "pred_pixels": 0,
+   "iou": null,
+   "dice": null,
+   "abstained_as_uncertain": 0
+  },
+  "fixed_scene": {
+   "gt_pixels": 4854338,
+   "pred_pixels": 4825937,
+   "iou": 0.971,
+   "dice": 0.9853,
+   "abstained_as_uncertain": 0
+  }
+ },
+ "runoff_predicted_as_parking_or_fixed_scene": {
+  "pixels": 57045,
+  "of_runoff_pixels": 4081952,
+  "share": 0.014
+ }
+}

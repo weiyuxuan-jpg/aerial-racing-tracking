@@ -1,0 +1,417 @@
+{
+ "shot": "hua3",
+ "video": "data/raw/hua3.mp4",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24.0,
+ "frame_count": 578,
+ "reference_frame": 0,
+ "keyframe_interval_s": 2.0,
+ "pair_offset_s": null,
+ "keyframes": [
+  0,
+  48,
+  96,
+  144,
+  192,
+  240,
+  288,
+  336,
+  384,
+  432,
+  480,
+  528,
+  576
+ ],
+ "pairs": {},
+ "t_s": {
+  "0": 0.0,
+  "48": 2.0,
+  "96": 4.0,
+  "144": 6.0,
+  "192": 8.0,
+  "240": 10.0,
+  "288": 12.0,
+  "336": 14.0,
+  "384": 16.0,
+  "432": 18.0,
+  "480": 20.0,
+  "528": 22.0,
+  "576": 24.0
+ },
+ "split_seed": 0,
+ "protocol": "docs/annotation_protocol.md",
+ "frames": {
+  "0": {
+   "status": "reviewed",
+   "annotator": "AI-draft",
+   "updated_at": "2026-11-03T17:20:33-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "f095b94157906786c154ac21c2eb6aadba5ecff385475a81c34e6e7f465d4746"
+  },
+  "48": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:37:46-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "8e10796c48be700c5c0922cf369e0731c0afe4bcaf34e7cc9e17d2edb33aa05d"
+  },
+  "96": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:43:11-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "f97d8cc51270992cfe1255fe4767053ccbc71d0e85961f88003f3bf521aabf0d"
+  },
+  "144": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:48:29-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "75f3ab42f2be1cd74aa9a9656795bbc9e42389331987598bc3a8933b52453305"
+  },
+  "192": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:55:28-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "d30539fbf2a6af41af6f0ef28af8c0d0acd4ac9f27aa40db9ce65e7ab60a8c02"
+  },
+  "240": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:16:23-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "43152cc32c6169936a785beaab90cdd489015802147a7570c8132f7d4b3365e8"
+  },
+  "288": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:55:49-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "8c83ddd86bcdb6b808d5eaeabdcc5708b9e6acef63d445bdc75dca3c354f3f6c"
+  },
+  "336": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:55:49-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "5fdbe70897fb0f5d0ab7d741ec286ea6ae3c0348ddc23527537867661e9d1870"
+  },
+  "384": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:52:49-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "425c1d3631f29f690dcd3dd61b852b0a2bc5a58e613a1b34b1bccde15ba7e1eb"
+  },
+  "432": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:53:12-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "5e0183a71f058f277eb9c79ffc793e2cd697adb4acf7011d1afdd0301add80f0"
+  },
+  "480": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:55:28-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:16:59-05:00",
+   "sha256": "55f5244edc4bb9e4c194cda72428dc752be50d03bf9be4a3c63e494bb9f9f323"
+  },
+  "528": {
+   "status": "human_in_progress",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:37:46-05:00"
+  },
+  "576": {
+   "status": "human_in_progress",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T14:55:28-05:00"
+  }
+ },
+ "history": [
+  {
+   "time": "2026-10-23T09:22:16-04:00",
+   "who": "",
+   "what": "created: 13 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:16-04:00",
+   "who": "Claude (setup for Yuxuan Wei)",
+   "what": "created from data/raw/hua3.mp4: 13 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:40-04:00",
+   "who": "AI-draft",
+   "what": "draft: 1 candidate landmarks on R (track band of the reviewed region mask of frame 0)"
+  },
+  {
+   "time": "2026-10-23T09:23:41-04:00",
+   "who": "Claude (AI drafter)",
+   "what": "removed AI candidates on R that are not on the ground or have no corner: [1] (1 on a light pole); kept none; ids not reused"
+  },
+  {
+   "time": "2026-11-03T17:20:33-05:00",
+   "who": "Claude (AI landmarks on R)",
+   "what": "34 landmarks placed on R by Claude at the user's request (2026-11-03; the user reviews them): painted-line corners, crossings, line / dash ends picked by eye from corner detections inside zones of flat paved ground (parking lot, roads, parking marks, one dash on the track edge), sub-pixel refined (cornerSubPix); annotator AI-draft until the user checks them"
+  },
+  {
+   "time": "2026-11-03T17:21:21-05:00",
+   "who": "Claude (AI landmarks on R)",
+   "what": "removed AI landmark 26 on R: its line end runs into a tree shadow, so the end is not clear; ids not reused"
+  },
+  {
+   "time": "2026-12-07T14:26:53-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 17 points"
+  },
+  {
+   "time": "2026-12-07T14:28:31-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 17 points"
+  },
+  {
+   "time": "2026-12-07T14:29:13-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 29 points"
+  },
+  {
+   "time": "2026-12-07T14:30:44-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 38 points"
+  },
+  {
+   "time": "2026-12-07T14:32:13-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 42 points"
+  },
+  {
+   "time": "2026-12-07T14:32:48-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 48 points"
+  },
+  {
+   "time": "2026-12-07T14:33:29-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 60 points"
+  },
+  {
+   "time": "2026-12-07T14:37:46-05:00",
+   "who": "Claude",
+   "what": "draft review by Claude (side-by-side sheets): 33 correct, 119 deleted (parked cars, buildings, roofs, trees, poles, fences, grass, kerb/grass edges: not painted ground marks, protocol 4 and 14 hua3 rule)"
+  },
+  {
+   "time": "2026-12-07T14:40:26-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 6 points"
+  },
+  {
+   "time": "2026-12-07T14:43:11-05:00",
+   "who": "Claude",
+   "what": "Claude picked 5 landmarks on keyframe 96 (painted mark on pavement): ids [137, 138, 139, 140, 141]"
+  },
+  {
+   "time": "2026-12-07T14:43:21-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 3 points"
+  },
+  {
+   "time": "2026-12-07T14:44:53-05:00",
+   "who": "Claude",
+   "what": "Claude picked 5 landmarks on keyframe 144 (painted mark on pavement): ids [142, 143, 144, 145, 146]"
+  },
+  {
+   "time": "2026-12-07T14:45:03-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 4 points"
+  },
+  {
+   "time": "2026-12-07T14:46:35-05:00",
+   "who": "Claude",
+   "what": "Claude placed landmarks by eye (pit-exit line junctions): 141@144:2255.2:1161 141@192:2006.5:1227 141@240:1741.5:1299.2 nJ2@144:2444:1209 nJ2@192:2219:1270 nJ2@240:1990:1341"
+  },
+  {
+   "time": "2026-12-07T14:47:11-05:00",
+   "who": "Claude",
+   "what": "Claude picked 4 landmarks on keyframe 192 (painted mark on pavement): ids [148, 149, 150, 151]"
+  },
+  {
+   "time": "2026-12-07T14:47:22-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 7 points"
+  },
+  {
+   "time": "2026-12-07T14:48:29-05:00",
+   "who": "Claude",
+   "what": "Claude: ids 147 (kf144-240) and 93 (kf432) are the same point as 81 (pit-exit line meets the kerb): 147's positions moved to 81, 93 deleted as a duplicate; 147 on kf336-432 had jumped to another kerb block, deleted"
+  },
+  {
+   "time": "2026-12-07T14:49:09-05:00",
+   "who": "Claude",
+   "what": "Claude placed landmarks by eye (pit-exit lines): 81@288:1818.9:1441.1 nDS@288:1504:1428 nDE@288:1768.9:1463.1"
+  },
+  {
+   "time": "2026-12-07T14:49:46-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [152] carried 288->240 by a local homography on anchors [141, 81] + NCC (search 12 px)"
+  },
+  {
+   "time": "2026-12-07T14:49:46-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [152, 153] carried 288->336 by a local homography on anchors [141, 81] + NCC (search 12 px)"
+  },
+  {
+   "time": "2026-12-07T14:50:31-05:00",
+   "who": "Claude",
+   "what": "Claude placed landmarks by eye (dash ends, road right of the infield): nR1@288:3630.5:1563! nR4@288:3669:1723.5! nR6@288:3734.5:1636! nR8@288:3712:1932!"
+  },
+  {
+   "time": "2026-12-07T14:50:50-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [154] carried 288->240 by a local homography on anchors [141, 81, 152] + NCC (search 16 px)"
+  },
+  {
+   "time": "2026-12-07T14:50:50-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [154, 155, 156] carried 288->336 by a local homography on anchors [141, 81, 152] + NCC (search 16 px)"
+  },
+  {
+   "time": "2026-12-07T14:50:56-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [152, 153] carried 336->384 by a local homography on anchors [141, 81, 67] + NCC (search 16 px)"
+  },
+  {
+   "time": "2026-12-07T14:50:57-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [152, 153] carried 384->432 by a local homography on anchors [141, 81, 67] + NCC (search 16 px)"
+  },
+  {
+   "time": "2026-12-07T14:52:00-05:00",
+   "who": "Claude",
+   "what": "Claude: removed 155-157 (dash ends on the road right of the infield: which dash is which cannot be told between keyframes)"
+  },
+  {
+   "time": "2026-12-07T14:52:49-05:00",
+   "who": "Claude",
+   "what": "Claude picked 8 landmarks on keyframe 384 (kerb: blue block corner on the asphalt side): ids [155, 156, 157, 158, 159, 160, 161, 162]"
+  },
+  {
+   "time": "2026-12-07T14:53:12-05:00",
+   "who": "Claude",
+   "what": "Claude: kerb ids 155-157 renumbered 163-165 (155-157 had been used by the deleted road-dash points; ids are not reused)"
+  },
+  {
+   "time": "2026-12-07T14:53:12-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [163, 164, 165, 158, 159, 160, 161] carried 384->336 by a local homography on anchors [141, 81, 152, 153, 67, 128] + NCC (search 12 px)"
+  },
+  {
+   "time": "2026-12-07T14:53:12-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [163, 164, 165, 158, 159, 160, 161, 162] carried 384->432 by a local homography on anchors [141, 81, 152, 153, 67, 128] + NCC (search 12 px)"
+  },
+  {
+   "time": "2026-12-07T14:53:19-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [163, 164, 165, 159, 160] carried 336->288 by a local homography on anchors [141, 81, 152, 153, 67, 128] + NCC (search 12 px)"
+  },
+  {
+   "time": "2026-12-07T14:54:10-05:00",
+   "who": "Claude",
+   "what": "Claude: ids [164, 158, 159, 160, 161, 162] carried 432->480 by a local homography on anchors [] + NCC (search 40 px)"
+  },
+  {
+   "time": "2026-12-07T14:55:28-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [150]: 150: faint line end, position not sure to 2 px"
+  },
+  {
+   "time": "2026-12-07T14:55:28-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [129, 130, 131, 132, 133, 134, 135, 136]: automatic candidates on far buildings / infield, on keyframes that cannot be linked to their neighbours"
+  },
+  {
+   "time": "2026-12-07T14:55:49-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [154]: dash end on the road right of the infield: 297 px off the homography between kf288 and kf336, the dash it sits on cannot be told apart from its neighbours"
+  },
+  {
+   "time": "2026-12-07T15:39:40-05:00",
+   "who": "Claude",
+   "what": "tyre points drafted by Claude on keyframes 0-240 (target visible): near-side (right) contacts read by eye at the bottom of the visible tyre, moved half a tread inward; far-side (left) contacts estimated a track width (0.30 L, wheelbase 0.55 L) across with camera elevation ~35 deg; estimated = 1 on the far side; annotator AI-draft, for Yuxuan Wei to review"
+  },
+  {
+   "time": "2026-12-07T20:16:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "blind check follow-up by Claude (delegated by Yuxuan Wei, 2026-12-07): keyframe 240 landmark 141 moved (the draft had slid ~5.8 px along the diagonal line; blind check 5.71 px, source keyframe 192)"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 0 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 48 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 96 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 144 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 192 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 240 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 288 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 336 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 384 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 432 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  },
+  {
+   "time": "2026-12-07T20:16:59-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 480 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:16:59-05:00; delegated review: blind check by a separate-context Claude subagent (10 points, median 1.46 px; 4 over 2 px, all but one a consistent definition offset); every AI point then checked against its source keyframe; 240/141 moved 5.9 px"
+  }
+ ],
+ "max_id": 165
+}

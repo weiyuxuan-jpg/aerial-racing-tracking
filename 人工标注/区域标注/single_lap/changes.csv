@@ -1,0 +1,35 @@
+time,frame,who,what
+2026-10-17T23:13:48-04:00,0,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-17T23:13:48-04:00,231,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-17T23:13:48-04:00,1039,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-17T23:13:48-04:00,1963,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-17T23:13:48-04:00,4042,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-17T23:13:48-04:00,6293,make_region_templates.py,created (unlabelled; 0 draft polygons)
+2026-10-18T00:15:52-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:16:18-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:18:37-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:18:37-04:00,231,Claude (AI draft),AI draft: 13 polygons (draft_pending_review)
+2026-10-18T00:20:13-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:20:14-04:00,231,Claude (AI draft),AI draft: 13 polygons (draft_pending_review)
+2026-10-18T00:20:14-04:00,1039,Claude (AI draft),AI draft: 14 polygons (draft_pending_review)
+2026-10-18T00:21:33-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:21:34-04:00,231,Claude (AI draft),AI draft: 13 polygons (draft_pending_review)
+2026-10-18T00:21:34-04:00,1039,Claude (AI draft),AI draft: 14 polygons (draft_pending_review)
+2026-10-18T00:21:34-04:00,1963,Claude (AI draft),AI draft: 15 polygons (draft_pending_review)
+2026-10-18T00:22:42-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:22:42-04:00,231,Claude (AI draft),AI draft: 13 polygons (draft_pending_review)
+2026-10-18T00:22:43-04:00,1039,Claude (AI draft),AI draft: 14 polygons (draft_pending_review)
+2026-10-18T00:22:43-04:00,1963,Claude (AI draft),AI draft: 15 polygons (draft_pending_review)
+2026-10-18T00:22:43-04:00,4042,Claude (AI draft),AI draft: 11 polygons (draft_pending_review)
+2026-10-18T00:24:29-04:00,0,Claude (AI draft),AI draft: 20 polygons (draft_pending_review)
+2026-10-18T00:24:29-04:00,231,Claude (AI draft),AI draft: 13 polygons (draft_pending_review)
+2026-10-18T00:24:29-04:00,1039,Claude (AI draft),AI draft: 14 polygons (draft_pending_review)
+2026-10-18T00:24:30-04:00,1963,Claude (AI draft),AI draft: 15 polygons (draft_pending_review)
+2026-10-18T00:24:30-04:00,4042,Claude (AI draft),AI draft: 11 polygons (draft_pending_review)
+2026-10-18T00:24:30-04:00,6293,Claude (AI draft),AI draft: 18 polygons (draft_pending_review)
+2026-10-18T00:34:49-04:00,0,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T00:34:49-04:00,231,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T00:34:49-04:00,1039,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T00:34:50-04:00,1963,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T00:34:50-04:00,4042,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T00:34:50-04:00,6293,Yuxuan Wei,approved (reviewed) on 2026-10-18

@@ -1,0 +1,74 @@
+# AI DRAFT (Claude), drawn by hand-placed polygons from each frame's picture (edge positions
+# checked with per-row colour probes); no segmentation model, no SAM. Painted in order: later
+# shapes cover earlier ones; "unlabelled" erases. Screen recording: letterbox bars, player
+# controls, title text, logos, clock, watermark and progress bar are left / set UNLABELLED.
+# Status in the records: draft_pending_review. NOT ground truth until a person reviews it.
+frames:
+  0:
+    - {label: uncertain, note: "beyond the left guardrail: grass bank with spectators, path, trees", points: [[0,166],[208,166],[1425,1808],[0,1808]]}
+    - {label: uncertain, note: "beyond the right guardrail: grass bank / slope", points: [[1195,166],[2940,166],[2940,1808],[2428,1808]]}
+    - {label: runoff_grass, note: "grass verge between the left guardrail and the track", points: [[228,166],[474,166],[1650,1808],[1468,1808]]}
+    - {label: runoff_grass, note: "grass verge between the kerb and the right guardrail", points: [[1013,166],[1162,166],[2370,1808],[2215,1808]]}
+    - {label: track, note: "track incl. the red-white kerb on the right", points: [[474,166],[1013,166],[2215,1808],[1650,1808]]}
+    - {label: fixed_scene, note: "left guardrail (the barrier itself)", points: [[208,166],[228,166],[1468,1808],[1425,1808]]}
+    - {label: fixed_scene, note: "right guardrail (the barrier itself)", points: [[1162,166],[1195,166],[2428,1808],[2370,1808]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}
+    - {label: unlabelled, note: "overlay: uploader avatar / follow button", points: [[40,180],[255,180],[255,270],[40,270]]}
+    - {label: unlabelled, note: "overlay: player progress bar", points: [[0,1742],[2940,1742],[2940,1772],[0,1772]]}
+  288:
+    - {label: uncertain, note: "beyond the left guardrail: grassy slope with a path and spectators", points: [[0,163],[780,163],[800,200],[1000,400],[1203,600],[1376,800],[1520,1000],[1596,1200],[1665,1400],[1729,1600],[1788,1815],[0,1815]]}
+    - {label: fixed_scene, note: "woodland on the left", points: [[0,163],[600,163],[660,350],[720,600],[760,900],[800,1100],[860,1400],[950,1815],[0,1815]]}
+    - {label: uncertain, note: "beyond the right guardrail: grass bank and woods", points: [[1630,163],[2940,163],[2940,1815],[2700,1815],[2616,1600],[2536,1400],[2451,1200],[2347,1000],[2221,800],[2058,600],[1868,400],[1656,200]]}
+    - {label: runoff_grass, note: "grass verge between the left guardrail and the kerb", points: [[800,163],[915,163],[927,200],[1150,400],[1338,600],[1519,800],[1643,1000],[1768,1200],[1853,1400],[1930,1600],[2000,1815],[1800,1815],[1736,1600],[1677,1400],[1606,1200],[1548,1000],[1397,800],[1212,600],[1030,400],[820,200]]}
+    - {label: runoff_grass, note: "grass verge between the track and the right guardrail", points: [[1405,163],[1595,163],[1619,200],[1826,400],[2025,600],[2189,800],[2315,1000],[2421,1200],[2513,1400],[2594,1600],[2680,1815],[2480,1815],[2400,1600],[2317,1400],[2232,1200],[2137,1000],[2017,800],[1860,600],[1658,400],[1434,200]]}
+    - {label: track, note: "track incl. the red-white kerb on the inside of the bend", points: [[915,163],[927,200],[1150,400],[1338,600],[1519,800],[1643,1000],[1768,1200],[1853,1400],[1930,1600],[2000,1815],[2480,1815],[2400,1600],[2317,1400],[2232,1200],[2137,1000],[2017,800],[1860,600],[1658,400],[1434,200],[1405,163]]}
+    - {label: fixed_scene, note: "left guardrail", points: [[780,163],[800,163],[820,200],[1030,400],[1212,600],[1397,800],[1548,1000],[1606,1200],[1677,1400],[1736,1600],[1800,1815],[1788,1815],[1729,1600],[1665,1400],[1596,1200],[1520,1000],[1376,800],[1203,600],[1000,400],[800,200]]}
+    - {label: fixed_scene, note: "right guardrail", points: [[1595,163],[1630,163],[1656,200],[1868,400],[2058,600],[2221,800],[2347,1000],[2451,1200],[2536,1400],[2616,1600],[2700,1815],[2680,1815],[2594,1600],[2513,1400],[2421,1200],[2315,1000],[2189,800],[2025,600],[1826,400],[1619,200]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}
+  777:
+    - {label: fixed_scene, note: "forest left of the left guardrail", points: [[0,163],[1045,163],[990,400],[965,600],[925,800],[890,1000],[860,1200],[820,1400],[765,1600],[740,1815],[0,1815]]}
+    - {label: fixed_scene, note: "forest on the right", points: [[2010,163],[2940,163],[2940,1815],[2010,1815]]}
+    - {label: uncertain, note: "right verge outer edge / possible barrier: not clear in this dark frame", points: [[1940,163],[2010,163],[2010,1815],[1940,1815]]}
+    - {label: runoff_grass, note: "dark grass verge right of the track", points: [[1825,163],[1940,163],[1940,1815],[1792,1815],[1790,600],[1828,592]]}
+    - {label: runoff_grass, note: "light verge between the left guardrail and the track", points: [[1062,163],[1150,163],[1162,590],[1200,600],[1175,800],[1160,1000],[1140,1200],[1100,1400],[1075,1600],[1025,1800],[1020,1815],[758,1815],[785,1600],[840,1400],[880,1200],[910,1000],[945,800],[985,600],[1010,400],[1060,200]]}
+    - {label: track, note: "track incl. the red-white kerbs in the upper third", points: [[1150,163],[1162,590],[1200,600],[1175,800],[1160,1000],[1140,1200],[1100,1400],[1075,1600],[1025,1800],[1020,1815],[1792,1815],[1790,600],[1828,592],[1825,163]]}
+    - {label: fixed_scene, note: "left guardrail", points: [[1045,163],[1062,163],[1060,200],[1010,400],[985,600],[945,800],[910,1000],[880,1200],[840,1400],[785,1600],[758,1815],[740,1815],[765,1600],[820,1400],[860,1200],[890,1000],[925,800],[965,600],[990,400],[1040,200]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}
+  979:
+    - {label: uncertain, note: "beyond the left guardrail (lower left)", points: [[0,735],[28,800],[110,1100],[198,1400],[276,1700],[305,1800],[310,1815],[0,1815]]}
+    - {label: uncertain, note: "beyond the right guardrail: grass bank / slope", points: [[1770,163],[2940,163],[2940,1815],[2684,1815],[2676,1800],[2620,1700],[2449,1400],[2289,1100],[2125,800],[1961,500],[1791,200]]}
+    - {label: runoff_grass, note: "grass verge left of the track (up to the left guardrail where visible)", points: [[0,163],[266,163],[278,200],[377,500],[481,800],[579,1100],[682,1400],[785,1700],[824,1815],[320,1815],[309,1800],[280,1700],[202,1400],[114,1100],[31,800],[0,720]]}
+    - {label: runoff_grass, note: "grass verge between the track and the right guardrail", points: [[1434,163],[1690,163],[1714,200],[1884,500],[2040,800],[2183,1100],[2357,1400],[2520,1700],[2573,1800],[2580,1815],[2251,1815],[2243,1800],[2193,1700],[2044,1400],[1895,1100],[1748,800],[1599,500],[1452,200]]}
+    - {label: track, note: "track between the two white edge lines", points: [[266,163],[1434,163],[1452,200],[1599,500],[1748,800],[1895,1100],[2044,1400],[2193,1700],[2251,1815],[824,1815],[819,1800],[785,1700],[682,1400],[579,1100],[481,800],[377,500],[278,200]]}
+    - {label: fixed_scene, note: "left guardrail (lower left)", points: [[0,700],[5,700],[40,800],[122,1100],[210,1400],[289,1700],[318,1800],[322,1815],[310,1815],[305,1800],[276,1700],[198,1400],[110,1100],[28,800],[0,735]]}
+    - {label: fixed_scene, note: "right guardrail", points: [[1690,163],[1770,163],[1791,200],[1961,500],[2125,800],[2289,1100],[2449,1400],[2620,1700],[2676,1800],[2684,1815],[2580,1815],[2573,1800],[2520,1700],[2357,1400],[2183,1100],[2040,800],[1884,500],[1714,200]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}
+  2275:
+    - {label: uncertain, note: "motion-blurred foreground bridge and the blurred track / verges beneath it: not identifiable", points: [[0,163],[2940,163],[2940,1815],[0,1815]]}
+    - {label: runoff_grass, note: "grass verge between the left guardrail and the kerb (clear part only)", points: [[2090,163],[2320,163],[2289,200],[2143,400],[1974,600],[1819,800],[1670,1000],[1590,1110],[1560,1090],[1508,1000],[1627,800],[1763,600],[1919,400],[2069,200]]}
+    - {label: track, note: "track incl. the red-white kerb, down to where the bridge covers it", points: [[2320,163],[2940,163],[2940,862],[2446,1492],[2208,1400],[1720,1200],[1590,1110],[1670,1000],[1819,800],[1974,600],[2143,400],[2289,200]]}
+    - {label: runoff_grass, note: "grass verge right of the track, up to the right guardrail", points: [[2940,862],[2940,1340],[2885,1400],[2780,1600],[2677,1785],[2660,1815],[2232,1815],[2446,1492]]}
+    - {label: fixed_scene, note: "left guardrail (blurred dark band)", points: [[2010,163],[2090,163],[2069,200],[1918,400],[1762,600],[1605,800],[1495,1000],[1470,1050],[1340,1050],[1360,1000],[1517,800],[1675,600],[1832,400],[1986,200]]}
+    - {label: fixed_scene, note: "right guardrail (lower right)", points: [[2885,1400],[2940,1340],[2940,1420],[2805,1600],[2700,1790],[2690,1815],[2660,1815],[2677,1785],[2780,1600]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}
+  2332:
+    - {label: uncertain, note: "left of the inner guardrail: second rail, blurred slope and tree line, and another road (track section or public road: unclear)", points: [[0,163],[1385,163],[1373,200],[1298,500],[1213,800],[1126,1100],[1024,1400],[927,1700],[884,1815],[0,1815]]}
+    - {label: fixed_scene, note: "inner (left) guardrail", points: [[1385,163],[1470,163],[1460,200],[1379,500],[1293,800],[1207,1100],[1114,1400],[1014,1700],[975,1815],[884,1815],[927,1700],[1024,1400],[1126,1100],[1213,800],[1298,500],[1373,200]]}
+    - {label: runoff_grass, note: "grass verge between the left guardrail and the kerb", points: [[1470,163],[1660,163],[1645,200],[1572,500],[1495,800],[1413,1100],[1325,1400],[1235,1700],[1205,1815],[975,1815],[1014,1700],[1114,1400],[1207,1100],[1293,800],[1379,500],[1460,200]]}
+    - {label: track, note: "track incl. the red-white kerb on the left and the white edge line on the right", points: [[1660,163],[2650,163],[2640,200],[2580,500],[2518,800],[2450,1100],[2375,1400],[2305,1700],[2275,1815],[1205,1815],[1235,1700],[1325,1400],[1413,1100],[1495,800],[1572,500],[1645,200]]}
+    - {label: runoff_grass, note: "grass verge between the track and the right guardrail", points: [[2650,163],[2940,163],[2940,420],[2905,500],[2835,800],[2775,1100],[2710,1400],[2640,1700],[2612,1815],[2275,1815],[2305,1700],[2375,1400],[2450,1100],[2518,800],[2580,500],[2640,200]]}
+    - {label: fixed_scene, note: "right guardrail", points: [[2940,420],[2940,470],[2916,800],[2863,1100],[2795,1400],[2725,1700],[2705,1815],[2612,1815],[2640,1700],[2710,1400],[2775,1100],[2835,800],[2905,500]]}
+    - {label: uncertain, note: "beyond the right guardrail", points: [[2940,470],[2940,1815],[2705,1815],[2725,1700],[2795,1400],[2863,1100],[2916,800]]}
+    - {label: unlabelled, note: "overlay: ADAC / Nurburgring logo", points: [[2360,205],[2875,205],[2875,340],[2360,340]]}
+    - {label: unlabelled, note: "overlay: clock", points: [[2515,350],[2845,350],[2845,450],[2515,450]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2395,1645],[2905,1645],[2905,1775],[2395,1775]]}

@@ -1,0 +1,52 @@
+{
+ "started_at": "2026-10-17T20:30:37-04:00",
+ "manifest": "人工标注/training_runs/20261017_false_box_reduction/inner_manifest.json",
+ "fold": {
+  "fold": "l3o_hua2",
+  "train": [
+   "single_lap",
+   "overtaking"
+  ],
+  "val": [
+   "hua2"
+  ],
+  "same_group_in_train_and_val": [],
+  "train_frames": 186,
+  "train_boxes": 267,
+  "val_frames": 57,
+  "val_boxes": 840
+ },
+ "train_frames": 186,
+ "train_boxes": 267,
+ "model": "yolox_s",
+ "init_weights": "models/yolox_s/yolox_s.pth",
+ "init_sha256": "f55ded7181e1b0c13285c56e7790b8f0e8f8db590fe4edb37f0b7f345c913a30",
+ "yolox_source": "YOLOX 0.3.0 (third_party/YOLOX-0.3.0, Apache-2.0), MPS-safe overrides",
+ "classes": "80-class COCO head kept; every box trained as COCO car (id 2)",
+ "frozen": "backbone (CSPDarknet); neck and head trained",
+ "views": "25% whole frame letterboxed to 640; 75% square crop 640-1600 px (80% around a car) resized to 640; flip 0.5; brightness/contrast 0.8 prob; letterbox top-left pad 114",
+ "optimizer": "SGD nesterov momentum 0.9, lr 0.002, wd 5e-4 (not norms/biases)",
+ "schedule": "30 warm-up iters, cosine to 5%, 1000 iters, batch 8",
+ "device": "mps",
+ "seed": 0,
+ "rotation": {
+  "rot90_probability": 0.5,
+  "random_angle_deg": 15.0,
+  "random_angle_probability": 0.5,
+  "boxes": "exact for 90 deg turns; axis-aligned box around turned corners otherwise"
+ },
+ "software": {
+  "python": "3.12.15",
+  "torch": "2.14.1",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6-arm64-arm-64bit"
+ },
+ "load_state_dict": "<All keys matched successfully>",
+ "unexpected": [],
+ "finished_at": "2026-10-17T20:43:04-04:00",
+ "train_minutes": 12.5,
+ "model_final_sha256": "538221465eb7ab7e29b7f21b1a7bfab7e86f72344cdce51cffa6cac241084790",
+ "onnx": "人工标注/training_runs/20261017_false_box_reduction/inner_runs/l3o_hua2/model.onnx",
+ "onnx_sha256": "3fd6a667822ec324b2b90cf8e0efa3c37fc81ebff70c0e7942c945ee2454e11a"
+}

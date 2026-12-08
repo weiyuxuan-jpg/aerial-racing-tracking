@@ -1,0 +1,358 @@
+{
+ "shot": "karting",
+ "video": "data/raw/karting.mp4",
+ "width": 3840,
+ "height": 2160,
+ "fps": 29.97002997002997,
+ "frame_count": 1087,
+ "reference_frame": 0,
+ "keyframe_interval_s": 2.0,
+ "pair_offset_s": null,
+ "keyframes": [
+  0,
+  60,
+  120,
+  180,
+  240,
+  300,
+  360,
+  420,
+  480,
+  539,
+  599,
+  659,
+  719,
+  779,
+  839,
+  899,
+  959,
+  1019,
+  1079
+ ],
+ "pairs": {},
+ "t_s": {
+  "0": 0.0,
+  "60": 2.002,
+  "120": 4.004,
+  "180": 6.006,
+  "240": 8.008,
+  "300": 10.01,
+  "360": 12.012,
+  "420": 14.014,
+  "480": 16.016,
+  "539": 17.9846,
+  "599": 19.9866,
+  "659": 21.9886,
+  "719": 23.9906,
+  "779": 25.9926,
+  "839": 27.9946,
+  "899": 29.9966,
+  "959": 31.9986,
+  "1019": 34.0006,
+  "1079": 36.0026
+ },
+ "split_seed": 0,
+ "protocol": "docs/annotation_protocol.md",
+ "frames": {
+  "0": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "a3f30f1acd2e20d4f093c093079056cc55ffa882279c50b18f057a9ee3969704"
+  },
+  "60": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "6e85203a99ed18c14554a3b9ba2ce834af104b2f0a25082988e1c1686afe89be"
+  },
+  "120": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "81fcbc62406ef89a0e98c6e6b18c823257b2fccb1007259f49a8e7a2d5ece550"
+  },
+  "180": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "a9a044b59c1de73d250d39f08089849488665f011651878b846de53bfe3c750c"
+  },
+  "240": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "39f03f01c91c2d9f3beb34c3edab9d2797644bf539d7708e37f27db039e0e701"
+  },
+  "300": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "63c2749b61bb6ea7e68c44be924dd4beee9bb065e877b8931af31ed1ce667cd3"
+  },
+  "360": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "4d556f3216401ed10fdcd2910cbdac9cab592fdb487872cdf8f7429a34638d35"
+  },
+  "420": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "e8797ac16278428b87541d76ffa2af4208f1fcd34eef042c88fa329785ea72e1"
+  },
+  "480": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "b7303d22dfd853389082e8552e61c20f4cc3fa7158bbc4cffa3748caa17e62ef"
+  },
+  "539": {
+   "status": "reviewed",
+   "annotator": "AI-draft",
+   "updated_at": "2026-12-07T15:23:27-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "45ac2f3b5524583278f6d163555eae12cf4930a01fb35b2c82d2260b07e0d355"
+  },
+  "599": {
+   "status": "reviewed",
+   "annotator": "AI-draft",
+   "updated_at": "2026-12-07T15:23:27-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "2e4263deeabb364770162ddd1491fba752deaeb6aeefbf57af605fce7a6f0940"
+  },
+  "659": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "e39c4dba58adc47537edab29562cf7b45423cd093e3cd6aa8bf23100c39f90c7"
+  },
+  "719": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "c08d1695e9f439255e39d63b71e506664dc15e9e927c41e94fc83fe84319341a"
+  },
+  "779": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "02bc1b3e87d2d9d049c571e6ceac8db29ddf617405bfc43661df90942794b819"
+  },
+  "839": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "b59b6db83cc0583ae2e89aeafdf9a5e0082516bf782a2cc8f4ccfa7950ba8145"
+  },
+  "899": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "ced23e57773a15d73098631e87b46fbb2963e084cdb71cc2995c695af0bed697"
+  },
+  "959": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "d4553887eca48fd2bfd40636ad8f916f787b83763215ce58977ed47ae27ae148"
+  },
+  "1019": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "304b58437daa8189483ee506d515295ae18e0739e5fc48285e1e6dcd525f848d"
+  },
+  "1079": {
+   "status": "reviewed",
+   "annotator": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "updated_at": "2026-12-07T20:33:02-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:33:33-05:00",
+   "sha256": "12db198c8a99e0b3be4007213d2aa080ad47bc67f817924a79b1148d2c6568a8"
+  }
+ },
+ "history": [
+  {
+   "time": "2026-10-23T09:22:27-04:00",
+   "who": "",
+   "what": "created: 19 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:27-04:00",
+   "who": "Claude (setup for Yuxuan Wei)",
+   "what": "created from data/raw/karting.mp4: 19 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:41-04:00",
+   "who": "AI-draft",
+   "what": "draft: 12 candidate landmarks on R (no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/karting: ground not checked)"
+  },
+  {
+   "time": "2026-10-23T09:23:41-04:00",
+   "who": "Claude (AI drafter)",
+   "what": "removed AI candidates on R that are not on the ground or have no corner: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12] (tents, a building, a car, a person, tyre walls and markers, a pole, a tree, 8 a paint mark on a kerb (no corner)); kept [7]; ids not reused"
+  },
+  {
+   "time": "2026-12-07T15:23:03-05:00",
+   "who": "Claude",
+   "what": "Claude picked 29 landmarks on R (start-grid box arms where they meet the lane lines): ids [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]; removed R candidates [1]"
+  },
+  {
+   "time": "2026-12-07T15:23:29-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 475 points"
+  },
+  {
+   "time": "2026-12-07T15:23:37-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [7]: old AI candidate next to a light-pole base (raised structure)"
+  },
+  {
+   "time": "2026-12-07T15:23:37-05:00",
+   "who": "Claude",
+   "what": "Claude picked 0 landmarks on R (R cleanup: 7 beside a light-pole base): ids []; removed R candidates [7]"
+  },
+  {
+   "time": "2026-12-07T15:51:11-05:00",
+   "who": "Claude",
+   "what": "tyre points drafted by Claude on keyframes 0, 60, 120, 180 (target visible): the kart's tyres (5-7 px) merge with the black chassis and its shadow into one dark ground-level band, so all four are estimated = 1: near / far ground lines = bottom / top of that band, axles = its ends moved in half a tyre, heading from the kart's outline; the driver's body is left out (it projects ~0.9 m upward); annotator AI-draft, for Yuxuan Wei to review"
+  },
+  {
+   "time": "2026-12-07T20:33:02-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "R review by Claude (delegated by Yuxuan Wei, 2026-12-07): landmark 29 deleted from R and 16 keyframes (on a featureless stretch of lane line, position along the line undefined; the blind checker could not place it on 959)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 0 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 60 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 120 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 180 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 240 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 300 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 360 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 420 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 480 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 539 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 599 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 659 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 719 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 779 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 839 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 899 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 959 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 1019 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  },
+  {
+   "time": "2026-12-07T20:33:33-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 1079 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:33:33-05:00; delegated review: R points checked (grid-slot bracket ends where they meet the lane line); landmark 29 deleted (featureless stretch of line); blind check by a separate-context Claude subagent (49 points, 48 found, median 0.66 px, max 2.5 px, 2 over 2 px); leave-one-out check, nothing flagged; the >5 px warnings on 779/899/1019 are a RANSAC consensus artifact (least-squares fit to R: max 1.3 px)"
+  }
+ ],
+ "max_id": 41
+}

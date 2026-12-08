@@ -1,0 +1,168 @@
+{
+ "shot": "shot01_area_demo",
+ "video": "data/raw/shot01_aerial.mp4",
+ "generated_at": "2026-10-17 15:20",
+ "source": "detector",
+ "detector": {
+  "name": "yolox_s.onnx",
+  "weights": "models/yolox_s/yolox_s.onnx",
+  "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+  "format": "yolox",
+  "input_size": 640,
+  "classes": [
+   "car"
+  ],
+  "score_threshold": 0.3,
+  "tile": 640,
+  "tile_overlap": 0.25,
+  "full_frame": true
+ },
+ "frames": [
+  0,
+  120
+ ],
+ "fps": 24.0,
+ "overlay_boxes": [],
+ "tracker": {
+  "high": 0.5,
+  "low": 0.1,
+  "new_track": 0.6,
+  "match_sim": 0.2,
+  "match_sim_low": 0.4,
+  "match_dist": 1.0,
+  "min_hits": 3,
+  "max_lost": 30,
+  "resume_frames": 5,
+  "ambiguity_margin": 0.15,
+  "overlap_iou": 0.3,
+  "appearance_max_dist": 0.6,
+  "velocity_alpha": 0.5
+ },
+ "boxes_per_frame_median": 5.0,
+ "boxes_per_frame_max": 9,
+ "cuts": [],
+ "event_counts": {
+  "overlap": 11,
+  "ambiguous": 9,
+  "ended": 3,
+  "resumed": 1
+ },
+ "tracks": [
+  {
+   "track_id": 1,
+   "first_frame": 2,
+   "last_frame": 120,
+   "matched_frames": 118,
+   "duration_s": 4.96,
+   "uncertain_frames": 16,
+   "uncertain_reasons": [
+    "ambiguous",
+    "overlap"
+   ],
+   "ended": "video end"
+  },
+  {
+   "track_id": 2,
+   "first_frame": 2,
+   "last_frame": 47,
+   "matched_frames": 6,
+   "duration_s": 1.92,
+   "uncertain_frames": 11,
+   "uncertain_reasons": [
+    "ambiguous",
+    "overlap"
+   ],
+   "ended": "unmatched for 31 frames"
+  },
+  {
+   "track_id": 3,
+   "first_frame": 4,
+   "last_frame": 120,
+   "matched_frames": 114,
+   "duration_s": 4.88,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "video end"
+  },
+  {
+   "track_id": 5,
+   "first_frame": 8,
+   "last_frame": 120,
+   "matched_frames": 110,
+   "duration_s": 4.71,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "video end"
+  },
+  {
+   "track_id": 7,
+   "first_frame": 16,
+   "last_frame": 86,
+   "matched_frames": 22,
+   "duration_s": 2.96,
+   "uncertain_frames": 1,
+   "uncertain_reasons": [
+    "resumed"
+   ],
+   "ended": "unmatched for 31 frames"
+  },
+  {
+   "track_id": 8,
+   "first_frame": 31,
+   "last_frame": 109,
+   "matched_frames": 42,
+   "duration_s": 3.29,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "unmatched for 31 frames"
+  },
+  {
+   "track_id": 10,
+   "first_frame": 47,
+   "last_frame": 120,
+   "matched_frames": 29,
+   "duration_s": 3.08,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "video end"
+  },
+  {
+   "track_id": 13,
+   "first_frame": 73,
+   "last_frame": 120,
+   "matched_frames": 37,
+   "duration_s": 2.0,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "video end"
+  },
+  {
+   "track_id": 18,
+   "first_frame": 107,
+   "last_frame": 120,
+   "matched_frames": 14,
+   "duration_s": 0.58,
+   "uncertain_frames": 0,
+   "uncertain_reasons": [],
+   "ended": "video end"
+  }
+ ],
+ "cli_hint": "data/raw/shot01_aerial.mp4 --shot shot01_area_demo --out-dir \u4eba\u5de5\u6807\u6ce8/race_area_review_20261017/shot01/track_cars_demo_yolox_s",
+ "validated": false,
+ "race_area": {
+  "config": "configs/race_areas/shot01.yaml",
+  "status": "confirmed",
+  "rows_by_zone": {
+   "left_paddock_service_road": 395,
+   "in_area": 286
+  },
+  "detections_by_zone": {
+   "left_paddock_service_road": 398,
+   "in_area": 248,
+   "top_right_car_park": 30,
+   "bottom_paddock_apron": 1
+  },
+  "left_area_candidates": 0,
+  "note": "zones are labels; no row or box was removed. Candidates say where a track went, not what happened (no accident ground truth)."
+ }
+}

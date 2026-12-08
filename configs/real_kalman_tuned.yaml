@@ -1,0 +1,11 @@
+# NOT ENABLED (decided 2026-12-07, configs/default.yaml real.kalman): tuned for the C-2 R of configs/real_kalman_r.yaml; use the two
+# together or neither. Not enabled (docs/claude_annotation_20261207.md, section 9).
+# q per condition tuned on real development shots (task C-3); written by
+# scripts/tune_real_kalman.py on 2026-12-07.
+q_cs:
+  C0: 10
+  C1: 10
+  C2: 10
+  C3: 10
+criterion: nis
+source: "nis on shot01, shot01_pack, shot01_green_pair, hua3, bend_race; R: configs/real_kalman_r.yaml (scripts/annotation_jitter.py, 40 pairs on hua3, bend_race, box_center)"

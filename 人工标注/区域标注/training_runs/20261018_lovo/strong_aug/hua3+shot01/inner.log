@@ -1,0 +1,38 @@
+{'iter': 50, 'loss': 0.873, 'minutes': 0.87}
+{'iter': 100, 'loss': 0.5328, 'minutes': 1.72, 'val_mean_iou_per_video': '{"single_lap": 0.2685}'}
+{'iter': 150, 'loss': 0.4386, 'minutes': 2.56}
+{'iter': 200, 'loss': 0.1516, 'minutes': 3.38, 'val_mean_iou_per_video': '{"single_lap": 0.314}'}
+{'iter': 250, 'loss': 0.1326, 'minutes': 4.12}
+{'iter': 300, 'loss': 0.1527, 'minutes': 4.92, 'val_mean_iou_per_video': '{"single_lap": 0.3437}'}
+{'iter': 350, 'loss': 0.1825, 'minutes': 5.77}
+{'iter': 400, 'loss': 0.0999, 'minutes': 6.58, 'val_mean_iou_per_video': '{"single_lap": 0.3262}'}
+{'iter': 450, 'loss': 0.1483, 'minutes': 7.38}
+{'iter': 500, 'loss': 0.1763, 'minutes': 8.17, 'val_mean_iou_per_video': '{"single_lap": 0.2881}'}
+{'iter': 550, 'loss': 0.0856, 'minutes': 8.96}
+{'iter': 600, 'loss': 0.1383, 'minutes': 9.74, 'val_mean_iou_per_video': '{"single_lap": 0.3547}'}
+{'iter': 650, 'loss': 0.0858, 'minutes': 10.53}
+{'iter': 700, 'loss': 0.0678, 'minutes': 11.3, 'val_mean_iou_per_video': '{"single_lap": 0.3874}'}
+{'iter': 750, 'loss': 0.0753, 'minutes': 12.03}
+{'iter': 800, 'loss': 0.18, 'minutes': 12.8, 'val_mean_iou_per_video': '{"single_lap": 0.3423}'}
+{'iter': 850, 'loss': 0.0662, 'minutes': 13.61}
+{'iter': 900, 'loss': 0.058, 'minutes': 14.39, 'val_mean_iou_per_video': '{"single_lap": 0.3859}'}
+{'iter': 950, 'loss': 0.0646, 'minutes': 15.16}
+{'iter': 1000, 'loss': 0.2199, 'minutes': 15.93, 'val_mean_iou_per_video': '{"single_lap": 0.2937}'}
+{'iter': 1050, 'loss': 0.0586, 'minutes': 16.72}
+{'iter': 1100, 'loss': 0.041, 'minutes': 17.49, 'val_mean_iou_per_video': '{"single_lap": 0.3406}'}
+{'iter': 1150, 'loss': 0.052, 'minutes': 18.27}
+{'iter': 1200, 'loss': 0.0436, 'minutes': 19.04, 'val_mean_iou_per_video': '{"single_lap": 0.3942}'}
+{'iter': 1250, 'loss': 0.0549, 'minutes': 19.89}
+{'iter': 1300, 'loss': 0.0436, 'minutes': 20.84, 'val_mean_iou_per_video': '{"single_lap": 0.3721}'}
+{'iter': 1350, 'loss': 0.0823, 'minutes': 21.92}
+{'iter': 1400, 'loss': 0.0354, 'minutes': 23.01, 'val_mean_iou_per_video': '{"single_lap": 0.3792}'}
+{'iter': 1450, 'loss': 0.0445, 'minutes': 24.12}
+{'iter': 1500, 'loss': 0.0616, 'minutes': 25.15, 'val_mean_iou_per_video': '{"single_lap": 0.394}'}
+{'iter': 1550, 'loss': 0.0491, 'minutes': 26.01}
+{'iter': 1600, 'loss': 0.0234, 'minutes': 26.84, 'val_mean_iou_per_video': '{"single_lap": 0.3891}'}
+{'iter': 1650, 'loss': 0.0256, 'minutes': 27.65}
+{'iter': 1700, 'loss': 0.0373, 'minutes': 28.45, 'val_mean_iou_per_video': '{"single_lap": 0.3862}'}
+{'iter': 1750, 'loss': 0.0375, 'minutes': 29.47}
+{'iter': 1800, 'loss': 0.0229, 'minutes': 30.52, 'val_mean_iou_per_video': '{"single_lap": 0.3855}'}
+early stop at iteration 1800: 6 validations without a new best
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/hua3+shot01/inner/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/hua3+shot01/inner/model.json

@@ -1,0 +1,428 @@
+{
+ "shot": "hua2",
+ "video": "data/raw/hua2.mp4",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24.0,
+ "frame_count": 1113,
+ "reference_frame": 0,
+ "keyframe_interval_s": 2.0,
+ "pair_offset_s": null,
+ "keyframes": [
+  0,
+  48,
+  96,
+  144,
+  192,
+  240,
+  288,
+  336,
+  384,
+  432,
+  480,
+  528,
+  576,
+  624,
+  672,
+  720,
+  768,
+  816,
+  864,
+  912,
+  960,
+  1008,
+  1056,
+  1104
+ ],
+ "pairs": {},
+ "t_s": {
+  "0": 0.0,
+  "48": 2.0,
+  "96": 4.0,
+  "144": 6.0,
+  "192": 8.0,
+  "240": 10.0,
+  "288": 12.0,
+  "336": 14.0,
+  "384": 16.0,
+  "432": 18.0,
+  "480": 20.0,
+  "528": 22.0,
+  "576": 24.0,
+  "624": 26.0,
+  "672": 28.0,
+  "720": 30.0,
+  "768": 32.0,
+  "816": 34.0,
+  "864": 36.0,
+  "912": 38.0,
+  "960": 40.0,
+  "1008": 42.0,
+  "1056": 44.0,
+  "1104": 46.0
+ },
+ "split_seed": 0,
+ "protocol": "docs/annotation_protocol.md",
+ "frames": {
+  "0": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:11:09-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "2abee866470564c6d35da75092d3534b27f7ac451c484aa1d0fe90a67b44e4da"
+  },
+  "48": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "f544047034c2b40aca96718958ba6c349e2de8c8f539300d6acfdc98c26d525a"
+  },
+  "96": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "a74cff10a6b874fcc4acede87e5d0506dddc4f487c92b406e20db425ac37e71a"
+  },
+  "144": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "2c2fb5cb8bfb1b49a6e52ba1b217ccfa174511532805b38aa20f5f6cdfc7967d"
+  },
+  "192": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "9d2aa90a269c22d0c2fdbfb39aa06cd5624050278123afdf57f2c890f44608d4"
+  },
+  "240": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "32cee5819a3dadeac41637be3f967f4a01e65c94e0258e84c34bb71a1aa9c0ed"
+  },
+  "288": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "3420bc7360b90a82dea2c61a34c07878517d8a7dc36f172c19611f234a1698fa"
+  },
+  "336": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "d21d16de05c0b011e1ef1c9a45fa2ffaddf6e1e95327961160132fa5c1fec95c"
+  },
+  "384": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "994335f0d3e518644244593291cc20bad400bfee0151a9f4c34418dcc4f0a5ab"
+  },
+  "432": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "dff6c9b32bf73a165685b3be21b323e69e77cb89acca3defd61ff831c540f573"
+  },
+  "480": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "ae451434c06a7d590ff970cfcb4c953781653bfc0c4383ee3297bcd3d550a77a"
+  },
+  "528": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "a40a834e333931fb93dd7f9c320323d172a9e8ac8b0b780d9482cf88471c8962"
+  },
+  "576": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "172785f42b47d04e17f6b877e620be3c8f983fde73cf3b2b0be2fe13392e34ba"
+  },
+  "624": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "4df85d557e4494995c3625e7028334c35302ddbfc906aca42829ada981e01758"
+  },
+  "672": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "588af087a65981efca82fe35ed9f7663a33eada9137d89af4f09b1d8555f13e8"
+  },
+  "720": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:14-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "604b27146a69205ed1b6597d8943340274bc922ea1489154400a27a9424f8ff2"
+  },
+  "768": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "071ec0c0a8ac5ae42ffc15890522bff9c8ff5814b9b6f4e66ee054e1f3b56ae2"
+  },
+  "816": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "9f3be3009b7113c61ed27e3f775e4678f551803d9638d2167ef3c9a3939cad30"
+  },
+  "864": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "7b8b4dacf2d8fdfbd56b76b0e7c58ed5d1edb98665d0a57f35903a7bc902d28c"
+  },
+  "912": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "bcf94f61dbf311e7c278eecb1a4ece68a202a2b23ee010a5693fc3d9e279303f"
+  },
+  "960": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "086e0f8e2293d5f44ec4c0bef95898333e154d4dc2da8555efc6aff07b3556dc"
+  },
+  "1008": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "a4e6b343d7dc0be5400081f03ef8a087876ab15757c1ee764fe9cafbc8bd29f2"
+  },
+  "1056": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "5ed75c34729ce5f58b18ebf45b3dfa010ab2802beb52d2e5d10e03c9348b71ed"
+  },
+  "1104": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:12:15-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:23:24-05:00",
+   "sha256": "d112739084c226e2aded36a60b29a57a498bd77a6afdc6aae516f5a9e7c6840f"
+  }
+ },
+ "history": [
+  {
+   "time": "2026-10-23T09:22:20-04:00",
+   "who": "",
+   "what": "created: 24 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:20-04:00",
+   "who": "Claude (setup for Yuxuan Wei)",
+   "what": "created from data/raw/hua2.mp4: 24 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:40-04:00",
+   "who": "AI-draft",
+   "what": "draft: 5 candidate landmarks on R (track band of the reviewed region mask of frame 0)"
+  },
+  {
+   "time": "2026-10-23T09:23:41-04:00",
+   "who": "Claude (AI drafter)",
+   "what": "removed AI candidates on R that are not on the ground or have no corner: [1, 2, 3, 4, 5] (1-3 on pit equipment / crew, 4 a small dark spot of unclear height, 5 on a parked yellow car); kept none; ids not reused"
+  },
+  {
+   "time": "2026-12-07T15:11:09-05:00",
+   "who": "Claude",
+   "what": "Claude picked 42 landmarks on R (grid-slot bracket corners on the main straight, pit-box line T junctions with the pit-lane line (centre-line intersection), pit-lane dash ends): ids [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]"
+  },
+  {
+   "time": "2026-12-07T15:11:27-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 489 points"
+  },
+  {
+   "time": "2026-12-07T15:12:15-05:00",
+   "who": "Claude",
+   "what": "Claude re-placed T junctions (centre-line intersection) and dash ends (half-brightness end) on every keyframe; NCC drafts slid along the line"
+  },
+  {
+   "time": "2026-12-07T15:12:26-05:00",
+   "who": "Claude",
+   "what": "annotator of the re-placed points back to AI-draft (Claude's placements stay drafts until the user's review)"
+  },
+  {
+   "time": "2026-12-07T15:47:50-05:00",
+   "who": "Claude",
+   "what": "tyre points drafted by Claude on keyframes 0-960 (target visible): top-down view, all four tyres hidden under the body, so estimated = 1 by the section-14 proportions (front axle 0.21 L from the nose, rear 0.24 L from the tail, +-0.15 L) around the body centre; centre line from the car's orange stripe, nose / tail from the body outline along it, L = 101 px (median of the parked frames); annotator AI-draft, for Yuxuan Wei to review"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 0 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 48 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 96 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 144 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 192 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 240 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 288 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 336 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 384 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 432 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 480 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 528 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 576 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 624 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 672 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 720 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 768 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 816 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 864 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 912 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 960 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 1008 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 1056 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  },
+  {
+   "time": "2026-12-07T20:23:24-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 1104 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:23:24-05:00; delegated review: R points checked (grid-box corners, T-junctions, dash ends on the straight); blind check by a separate-context Claude subagent (49 points, median 0.14 px, max 0.36 px); leave-one-out check between keyframes, nothing flagged; R id9 sits ~2.5 px inside its bracket angle, propagated consistently"
+  }
+ ],
+ "max_id": 5
+}

@@ -1,0 +1,30 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/truck/model/model.onnx",
+ "model_sha256": "a8d4d8313634d735530d1f78a8a8678627149d8d81ce9ee445b82ef11735c4bd",
+ "frames_segmented": [
+  0,
+  150,
+  240,
+  300,
+  315,
+  360
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {
+  "truth": {
+   "input": "人工标注/航拍卡车比赛/boxes_ai_draft.csv",
+   "rows": 200,
+   "written": 200,
+   "by_region": {
+    "not_segmented": 160,
+    "track": 21,
+    "uncertain": 14,
+    "parking_paddock": 4,
+    "fixed_scene": 1
+   }
+  }
+ }
+}

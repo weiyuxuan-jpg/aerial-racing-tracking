@@ -1,0 +1,93 @@
+{
+ "recall_by_annotation_source": {
+  "manual correction from visual review": {
+   "n": 51,
+   "recall": 0.392
+  },
+  "manual split of merged motion proposal; user flagged": {
+   "n": 14,
+   "recall": 0.786
+  },
+  "manual split of merged motion proposal; visual review": {
+   "n": 19,
+   "recall": 0.421
+  },
+  "manual visual addition after user review": {
+   "n": 23,
+   "recall": 0.826
+  },
+  "manual visual correction after user review": {
+   "n": 66,
+   "recall": 0.818
+  },
+  "motion proposal; visually inspected crop": {
+   "n": 288,
+   "recall": 0.92
+  },
+  "visual estimate": {
+   "n": 3,
+   "recall": 0.333
+  }
+ },
+ "miss_causes": {
+  "loose_box": 58,
+  "below_threshold": 20,
+  "not_detected": 5,
+  "merged": 1,
+  "occluded": 1,
+  "tiny": 1
+ },
+ "false_causes": {
+  "background": 446,
+  "loose_box": 77,
+  "duplicate": 13,
+  "merged": 9
+ },
+ "recall_by_short_side_px": {
+  "<16": {
+   "n": 49,
+   "recall": 0.959
+  },
+  "16-24": {
+   "n": 31,
+   "recall": 0.935
+  },
+  "24-32": {
+   "n": 104,
+   "recall": 0.99
+  },
+  "32-48": {
+   "n": 195,
+   "recall": 0.805
+  },
+  "48-64": {
+   "n": 68,
+   "recall": 0.529
+  },
+  ">=64": {
+   "n": 17,
+   "recall": 0.353
+  }
+ },
+ "frames_most_misses": {
+  "480": 6,
+  "168": 5,
+  "552": 5,
+  "156": 4,
+  "180": 4,
+  "516": 4,
+  "84": 3,
+  "96": 3
+ },
+ "frames_most_false": {
+  "480": 21,
+  "552": 21,
+  "540": 20,
+  "408": 19,
+  "444": 19,
+  "504": 19,
+  "336": 18,
+  "516": 18
+ },
+ "people_blurred": 0
+}

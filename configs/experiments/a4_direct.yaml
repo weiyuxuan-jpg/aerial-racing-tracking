@@ -1,0 +1,18 @@
+# Task A-4: registration.direct bounds chosen on dev shots only (scripts/calibrate_direct_quality.py
+# --screen; outputs/direct_calibration/report.md), A-1's split unchanged (on). Outputs under
+# outputs/a4_direct/new/ so the results with the earlier bounds (outputs/rq3*, rq4) stay.
+extends: ../default.yaml
+paths:
+  outputs: outputs/a4_direct/new
+registration:
+  quality_valid: null   # C1 validity = registration.quality, as before A-5 (2026-10-19)
+  direct_valid: null   # validity = the direct bounds (as before direct_valid existed)
+  direct:
+    min_overlap: 0.3
+    min_inliers: 0
+    min_inlier_ratio: 0.1
+    max_rms_px: 2.0
+    max_correction_px: 25
+tracking:
+  kalman:
+    split_on_invalid: true

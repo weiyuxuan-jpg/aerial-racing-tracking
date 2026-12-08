@@ -1,0 +1,173 @@
+[
+ {
+  "video": "hua2",
+  "frame": 0,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1750249,
+  "share_of_frame_pct": 21.1,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "hua2",
+  "frame": 336,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1747714,
+  "share_of_frame_pct": 21.07,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "hua2",
+  "frame": 648,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1755878,
+  "share_of_frame_pct": 21.17,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "hua2",
+  "frame": 816,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1764106,
+  "share_of_frame_pct": 21.27,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "hua2",
+  "frame": 1056,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1739858,
+  "share_of_frame_pct": 20.98,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "hua2",
+  "frame": 1104,
+  "status_before": "reviewed",
+  "new_polygons": 2,
+  "pixels_parking_to_fixed": 1752220,
+  "share_of_frame_pct": 21.13,
+  "other_pixels_changed": 0,
+  "parts": [
+   "garage / pit building, rooftop seating and the tower building (left)",
+   "round tower (left)"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 0,
+  "status_before": "reviewed",
+  "new_polygons": 3,
+  "pixels_parking_to_fixed": 62587,
+  "share_of_frame_pct": 0.75,
+  "other_pixels_changed": 0,
+  "parts": [
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 192,
+  "status_before": "reviewed",
+  "new_polygons": 4,
+  "pixels_parking_to_fixed": 64246,
+  "share_of_frame_pct": 0.77,
+  "other_pixels_changed": 0,
+  "parts": [
+   "green-roofed building in the bottom paddock",
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 312,
+  "status_before": "reviewed",
+  "new_polygons": 4,
+  "pixels_parking_to_fixed": 146667,
+  "share_of_frame_pct": 1.77,
+  "other_pixels_changed": 0,
+  "parts": [
+   "green-roofed building in the bottom paddock",
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 372,
+  "status_before": "reviewed",
+  "new_polygons": 5,
+  "pixels_parking_to_fixed": 152528,
+  "share_of_frame_pct": 1.84,
+  "other_pixels_changed": 0,
+  "parts": [
+   "Gainbridge sign structure",
+   "green-roofed building in the bottom paddock",
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 432,
+  "status_before": "reviewed",
+  "new_polygons": 5,
+  "pixels_parking_to_fixed": 155771,
+  "share_of_frame_pct": 1.88,
+  "other_pixels_changed": 0,
+  "parts": [
+   "Gainbridge sign structure",
+   "green-roofed building in the bottom paddock",
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ },
+ {
+  "video": "shot01",
+  "frame": 552,
+  "status_before": "reviewed",
+  "new_polygons": 6,
+  "pixels_parking_to_fixed": 205703,
+  "share_of_frame_pct": 2.48,
+  "other_pixels_changed": 0,
+  "parts": [
+   "Gainbridge sign structure",
+   "booth beside the Gainbridge structure",
+   "green-roofed building in the bottom paddock",
+   "low stands top left of the left paddock",
+   "small walled enclosure in the left paddock",
+   "stand piece below the low stands"
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+{'iter': 50, 'loss': 0.763, 'minutes': 0.75}
+{'iter': 100, 'loss': 0.3923, 'minutes': 1.49, 'val_mean_iou_per_video': '{"single_lap": 0.3695}'}
+{'iter': 150, 'loss': 0.2131, 'minutes': 2.25}
+{'iter': 200, 'loss': 0.2139, 'minutes': 2.98, 'val_mean_iou_per_video': '{"single_lap": 0.3992}'}
+{'iter': 250, 'loss': 0.2116, 'minutes': 3.74}
+{'iter': 300, 'loss': 0.2822, 'minutes': 4.48, 'val_mean_iou_per_video': '{"single_lap": 0.3632}'}
+{'iter': 350, 'loss': 0.2757, 'minutes': 5.23}
+{'iter': 400, 'loss': 0.1607, 'minutes': 5.93, 'val_mean_iou_per_video': '{"single_lap": 0.3828}'}
+{'iter': 450, 'loss': 0.1474, 'minutes': 6.68}
+{'iter': 500, 'loss': 0.1737, 'minutes': 7.43, 'val_mean_iou_per_video': '{"single_lap": 0.3689}'}
+{'iter': 550, 'loss': 0.1849, 'minutes': 8.19}
+{'iter': 600, 'loss': 0.113, 'minutes': 8.91, 'val_mean_iou_per_video': '{"single_lap": 0.3317}'}
+{'iter': 650, 'loss': 0.1205, 'minutes': 9.64}
+{'iter': 700, 'loss': 0.0902, 'minutes': 10.39, 'val_mean_iou_per_video': '{"single_lap": 0.4046}'}
+{'iter': 750, 'loss': 0.1101, 'minutes': 11.14}
+{'iter': 800, 'loss': 0.0756, 'minutes': 11.88, 'val_mean_iou_per_video': '{"single_lap": 0.4073}'}
+{'iter': 850, 'loss': 0.1026, 'minutes': 12.64}
+{'iter': 900, 'loss': 0.0764, 'minutes': 13.38, 'val_mean_iou_per_video': '{"single_lap": 0.4015}'}
+{'iter': 950, 'loss': 0.1046, 'minutes': 14.13}
+{'iter': 1000, 'loss': 0.0554, 'minutes': 14.87, 'val_mean_iou_per_video': '{"single_lap": 0.3592}'}
+{'iter': 1050, 'loss': 0.0626, 'minutes': 15.62}
+{'iter': 1100, 'loss': 0.0598, 'minutes': 16.36, 'val_mean_iou_per_video': '{"single_lap": 0.3787}'}
+{'iter': 1150, 'loss': 0.1112, 'minutes': 17.11}
+{'iter': 1200, 'loss': 0.0819, 'minutes': 17.85, 'val_mean_iou_per_video': '{"single_lap": 0.3868}'}
+{'iter': 1250, 'loss': 0.1195, 'minutes': 18.6}
+{'iter': 1300, 'loss': 0.0862, 'minutes': 19.33, 'val_mean_iou_per_video': '{"single_lap": 0.4085}'}
+{'iter': 1350, 'loss': 0.0878, 'minutes': 20.09}
+{'iter': 1400, 'loss': 0.0456, 'minutes': 20.83, 'val_mean_iou_per_video': '{"single_lap": 0.3943}'}
+{'iter': 1450, 'loss': 0.0776, 'minutes': 21.59}
+{'iter': 1500, 'loss': 0.0882, 'minutes': 22.36, 'val_mean_iou_per_video': '{"single_lap": 0.3977}'}
+{'iter': 1550, 'loss': 0.0748, 'minutes': 23.12}
+{'iter': 1600, 'loss': 0.0628, 'minutes': 23.87, 'val_mean_iou_per_video': '{"single_lap": 0.409}'}
+{'iter': 1650, 'loss': 0.1178, 'minutes': 24.63}
+{'iter': 1700, 'loss': 0.0547, 'minutes': 25.38, 'val_mean_iou_per_video': '{"single_lap": 0.4111}'}
+{'iter': 1750, 'loss': 0.0466, 'minutes': 26.15}
+{'iter': 1800, 'loss': 0.0396, 'minutes': 26.91, 'val_mean_iou_per_video': '{"single_lap": 0.4023}'}
+{'iter': 1850, 'loss': 0.0654, 'minutes': 27.68}
+{'iter': 1900, 'loss': 0.0482, 'minutes': 28.44, 'val_mean_iou_per_video': '{"single_lap": 0.3893}'}
+{'iter': 1950, 'loss': 0.0469, 'minutes': 29.31}
+{'iter': 2000, 'loss': 0.0606, 'minutes': 30.28, 'val_mean_iou_per_video': '{"single_lap": 0.411}'}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/shot01/inner/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/shot01/inner/model.json

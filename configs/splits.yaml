@@ -1,0 +1,261 @@
+# Shot registry for RQ1-RQ2 (task 0-7): stratum, venue group and role of every real shot.
+#
+# Read by aerialrace.shots.load_shots (checks below). Created 2026-10-19 from
+# docs/shot_check_20261019.md and the user's decisions; footage stays in 素材/ (read only).
+#
+# Rules (docs/core_pipeline_todo.md 0-7, docs/annotation_protocol.md sections 10 and 15):
+# - stratum: results are reported per stratum and never pooled across strata. The scope is aerial
+#   motorsport since 2026-10-19 (user): full-size cars and, as a separate stratum, karting.
+# - venue_group: shots that share a venue, or may share one, stay on the same side of a split
+#   (dev or test). A venue is never guessed: venue_confirmed says whether the user confirmed it.
+# - core: true = usable for RQ1-RQ2 (single continuous shot >= 20 s whose registration meets the
+#   feasibility criterion, median inlier ratio >= 0.5, with few invalid frames). The 20 s floor
+#   is not relaxed.
+# - role: dev (parameters and thresholds are tuned here only), test (reported once, after the
+#   method is frozen) or null (not part of the RQ1-RQ2 split). Decided by the user on 2026-10-19
+#   (task 0-7): dev = the IMS venue group (shot01, hua3, bend_race); test = hua2, track_parking
+#   and karting. On 2026-12-07 hua2 was found to be IMS as well (front straight). It keeps its
+#   test role, flagged same_venue_as_dev (aerialrace.shots), and is reported as a same-venue
+#   held-out shot. Supplementary shots keep null; solberg_crash already tuned the monitor and
+#   re-acquisition thresholds, so it counts as development data for those.
+# - enforced by aerialrace.shots.use_shot: a script that tunes on a test shot is refused; one that
+#   evaluates a test shot needs --test-shot (frozen parameters) and every such run, like screening
+#   runs on test shots, is logged in data/test_runs.csv with a config digest and the code version.
+# - parameters_from: a stratum with no dev shot of its own uses the parameters tuned on another
+#   stratum's dev shots, and its results are reported as such (a transfer, not a tuned result).
+# - segments (task A-2): single continuous shots as [first, last] frames (inclusive). Nothing is
+#   chained, filtered or matched across two segments; frames outside every segment are not used.
+#   Task 0-2 found every clip to be one continuous shot, so each has one segment.
+# - overlay_mask (task A-2): static screen graphics (logos, player controls, watermarks) kept out
+#   of the registration: png (0 = overlay) and / or boxes [x, y, w, h] / polygons in full-res px,
+#   with status draft (not yet confirmed by the user) or confirmed. null = no overlays. Drafts
+#   are applied too; result files record the status. scripts/draft_overlay_mask.py drafts them.
+
+strata:
+  full_size:
+    description: full-size race cars (GT, touring, formula, rally) seen from a helicopter or a
+      high aerial camera
+    parameters_from: full_size
+  kart:
+    description: karting, filmed by a low-altitude moving drone; added 2026-10-19 (user) as a
+      separate stratum. One shot only, so no dev shot of its own
+    parameters_from: full_size
+  race_truck:
+    description: race trucks; supplementary only (no core shot)
+    parameters_from: full_size
+
+shots:
+  # ------------------------------------------------------------ core shots (RQ1-RQ2)
+  shot01:
+    video: data/raw/shot01_aerial.mp4        # -> 素材/航拍赛车画面.mp4
+    segments: [[0, 556]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: ims
+    venue: IMS (Indianapolis Motor Speedway), infield road course
+    venue_confirmed: true                    # user, 2026-10-18
+    core: true
+    duration_s: 23.2
+    feasibility: {inlier_ratio_median: 0.968, invalid_frames: 0, check: outputs/feasibility/shot01}
+    role: dev                                # user, 2026-10-19 (task 0-7)
+    conditions: [steady_follow]   # Claude 2026-12-07 (E-1), measured: pan 0.006 frame widths/s, zoom 0.002/s
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+  hua2:
+    video: data/raw/hua2.mp4                 # -> 素材/航拍赛车画面2.mp4
+    segments: [[0, 1112]]                    # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: ims                         # Claude 2026-12-07 (was venue_hua2, see venue)
+    venue: IMS front straight and pit lane. Re-examined by Claude (delegated by Yuxuan Wei,
+      2026-12-07), which replaces the 2026-10-18 note "unknown; not IMS". Evidence. A brick-coloured
+      strip crosses the whole straight and pit lane at the start / finish line (the Yard of Bricks).
+      Same Porsche cup-style cars as shot01 / hua3. Pexels video 9737824, in the same creator's
+      series as shot01 (9737825), bend_race (9737823) and hua3 (9737833). Same 2021-10-01 export
+      batch. data/SOURCES.md
+    venue_confirmed: true                    # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye
+    same_venue_as_dev: found after the split was frozen (2026-10-19) and after the test runs of
+      2026-12-07, which used frozen parameters. hua2 stays a test shot. It is reported as a
+      same-venue held-out shot (different section and view, the top-down pit straight), never as an
+      unseen-venue test. track_parking is the only unseen-venue full-size test shot
+    core: true
+    duration_s: 46.4
+    feasibility: {inlier_ratio_median: 0.965, invalid_frames: 0, check: outputs/feasibility/hua2}
+    note: top-down, the camera barely moves (little drift information)
+    role: test                               # user, 2026-10-19 (task 0-7)
+    conditions: [steady_follow]   # Claude 2026-12-07 (E-1), measured: pan 0.001, zoom 0.001; top-down, camera barely moves
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+  hua3:
+    video: data/raw/hua3.mp4                 # -> 素材/航拍赛车画面3.mp4
+    segments: [[0, 577]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: ims
+    venue: IMS, oval with infield road course
+    venue_confirmed: true                    # user, 2026-10-18
+    core: true
+    duration_s: 24.1
+    feasibility: {inlier_ratio_median: 0.971, invalid_frames: 0, check: outputs/feasibility/hua3}
+    role: dev                                # user, 2026-10-19 (task 0-7)
+    conditions: [pan, zoom]   # Claude 2026-12-07 (E-1): measured zoom 0.043/s; pan by eye: the view turns from the main straight to the far turn and never returns (measured median 0.043 widths/s is under the 0.05 suggestion threshold, which the oblique view dilutes)
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+  track_parking:
+    video: data/raw/track_parking.mp4        # -> 素材/航拍赛道与停车场赛车.mp4 (provisional name)
+    segments: [[0, 1047]]                    # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: venue_track_parking
+    venue: unknown paved short oval, with the paddock (trailers) in the infield. Compared by eye
+      with every other clip by Claude (delegated by Yuxuan Wei, 2026-12-07). Not IMS and not the
+      venue of any other clip. Name unknown, never guessed
+    venue_confirmed: true                    # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye
+    core: true
+    duration_s: 35.0
+    feasibility: {inlier_ratio_median: 0.992, invalid_frames: 0,
+                  check: outputs/feasibility/track_parking}
+    note: top-down, pans from a car park to the track; the view leaves frame 0
+    role: test                               # user, 2026-10-19 (task 0-7)
+    conditions: [pan]   # Claude 2026-12-07 (E-1), by eye: slow monotonic pan, the view leaves frame 0 (measured 0.028 widths/s, under the 0.05 threshold)
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+  bend_race:
+    video: data/raw/bend_race.mp4            # -> 素材/航拍弯道赛车比赛.mp4 (provisional name)
+    segments: [[0, 660]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: ims
+    venue: IMS infield road course, the same hairpin and S-bend as shot01. Compared by eye by
+      Claude (delegated by Yuxuan Wei, 2026-12-07). Same blue / white kerbs. The oval and the
+      trailer car park are at the top edge, as in shot01. Pexels video 9737823, the same creator
+      series as shot01
+    venue_confirmed: true                    # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye
+    core: true
+    duration_s: 27.5
+    feasibility: {inlier_ratio_median: 0.972, invalid_frames: 0, check: outputs/feasibility/bend_race}
+    note: high oblique, the camera barely moves (little drift information); licensed (user,
+      2026-11-02; data/SOURCES.md)
+    role: dev                                # user, 2026-10-19 (task 0-7)
+    conditions: [steady_follow]   # Claude 2026-12-07 (E-1), measured: pan 0.001, zoom 0.001
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+  karting:
+    video: data/raw/karting.mp4              # -> 素材/航拍卡丁车赛道比赛.mp4 (provisional name)
+    segments: [[0, 1086]]                    # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: kart
+    venue_group: venue_karting
+    venue: unknown kart track (palm trees, tents along the paddock). The only kart clip, so not
+      the venue of any other clip. Compared by eye by Claude (delegated by Yuxuan Wei,
+      2026-12-07). Pexels video 34430977
+    venue_confirmed: true                    # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye
+    core: true
+    duration_s: 36.3
+    feasibility: {inlier_ratio_median: 0.978, invalid_frames: 0, check: outputs/feasibility/karting}
+    note: low-altitude moving drone, strong parallax (light poles, trees, tents); the view
+      leaves frame 0. The only kart shot, so it cannot be a dev shot
+    role: test                               # forced: the kart stratum has no other shot
+    conditions: [zoom, parallax]   # Claude 2026-12-07 (E-1), measured: zoom 0.038/s; parallax by eye (light poles, trees, tents; f2f residual 0.33 px under the 1.0 px threshold)
+    conditions_status: confirmed         # Claude (delegated by Yuxuan Wei, 2026-12-07), by eye with the measures
+
+  # ------------------------------------------------------------ supplementary (not RQ1-RQ2)
+  overtaking:
+    video: data/raw/overtaking.mp4           # analysis copy of 素材/航拍超车素材.mov
+    segments: [[0, 1148]]                    # one continuous shot, every frame (task 0-2)
+    overlay_mask:                            # task 0-2; regions in the .json next to the PNG
+      png: data/reference/overtaking_overlay_mask.png
+      status: confirmed                      # drawn by Claude 2026-10-19; user, 2026-10-20
+    stratum: full_size
+    venue_group: venue_overtaking
+    venue: unknown; not IMS and not the venue of any other clip
+    venue_confirmed: true                    # user, 2026-10-18 (name unknown)
+    core: false
+    why: registration fails the criterion even with the overlay mask (median inlier ratio 0.466,
+      76 % invalid frames; fast pans, tree canopy)
+    duration_s: 38.3
+    role: null
+  single_lap:
+    video: data/raw/single_lap.mp4           # analysis copy of 素材/航拍单车跑圈素材.mov
+    segments: [[0, 2582]]                    # 2583-2584 show player UI (task 0-2: 2584;
+                                             # A-2: 2583 has the end-screen icons too);
+                                             # confirmed by the user, 2026-10-20
+    overlay_mask:                            # task A-2; regions in the .json next to the PNG
+      png: data/reference/single_lap_overlay_mask.png   # drafted: avatar + music tag (top left),
+      # watermark (top right), band along the bottom edge (scripts/draft_overlay_mask.py)
+      boxes: [[0, 1520, 920, 48], [2800, 1536, 140, 32]]  # by eye (Claude): the bottom band
+      # continues to x ~900 (semi-transparent, too faint for the draft); corner icon at the right
+      status: confirmed                      # drafted by Claude 2026-10-20; user, 2026-10-20
+    stratum: full_size
+    venue_group: venue_single_lap
+    venue: unknown; not IMS and not the venue of any other clip
+    venue_confirmed: true                    # user, 2026-10-18 (name unknown)
+    core: false
+    why: low FPV drone with large roll; 88 % invalid frames
+    duration_s: 103.4
+    role: null
+  topdown:
+    video: data/raw/topdown.mp4              # -> 素材/航拍俯视赛道赛车.mp4 (provisional name)
+    segments: [[0, 375]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: venue_topdown
+    venue: unknown road course (tyre-stack wall, red / white and cyan / white kerbs, dry ground).
+      Not IMS, track_parking or karting. It may be the same circuit as woodland (similar kerbs and
+      dry grass), which cannot be told. Both are unused (role null), so this does not affect the
+      split. Compared by eye by Claude (delegated by Yuxuan Wei, 2026-12-07)
+    venue_confirmed: false
+    core: false
+    why: shorter than 20 s (15.0 s)
+    duration_s: 15.0
+    role: null
+  woodland:
+    video: data/raw/woodland.mp4             # -> 素材/航拍林地赛道赛车.mp4 (provisional name)
+    segments: [[0, 391]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: full_size
+    venue_group: venue_topdown               # Claude 2026-12-07: may share topdown's venue
+    venue: unknown road course in conifer forest, with a modern pit building. Not IMS,
+      track_parking or karting. It may be topdown's circuit (see topdown). Compared by eye by
+      Claude (delegated by Yuxuan Wei, 2026-12-07)
+    venue_confirmed: false
+    core: false
+    why: shorter than 20 s (15.7 s)
+    duration_s: 15.7
+    role: null
+  truck:
+    video: data/raw/truck.mp4                # -> 素材/航拍卡车比赛.mp4
+    segments: [[0, 406]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask: null                       # no overlays (task 0-2, four corners checked)
+    stratum: race_truck
+    venue_group: venue_truck
+    venue: unknown; not IMS and not the venue of any other clip
+    venue_confirmed: true                    # user, 2026-10-18 (name unknown)
+    core: false
+    why: shorter than 20 s (13.6 s); race trucks
+    duration_s: 13.6
+    role: null
+  solberg_crash:
+    video: data/raw/solberg_crash.mp4        # analysis copy of 素材/航拍冲出赛道.mp4
+    segments: [[0, 329]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask:                            # RTBF and WRC logos, as real_shots.solberg_crash
+      boxes: [[100, 105, 470, 160], [535, 1440, 260, 100]]   # overlay_boxes (set 2026-10-15)
+      status: confirmed                      # hand-set boxes; user, 2026-10-20
+    stratum: full_size
+    venue_group: venue_solberg
+    venue: rally stage (broadcast clip); not the venue of any other clip
+    venue_confirmed: false
+    core: false
+    why: shorter than 20 s (13.2 s); its annotations already tuned the monitor and re-acquisition
+      thresholds, so it is a dev shot for those whatever the split
+    duration_s: 13.2
+    role: null
+  f1_start_crash:
+    video: data/raw/f1_start_crash.mp4       # analysis copy of 素材/F1发车事故素材.mov
+    segments: [[0, 416]]                     # one continuous shot, every frame (task 0-2)
+    overlay_mask:                            # task A-2: F1 logo (top left), drafted
+      png: data/reference/f1_start_crash_overlay_mask.png
+      status: confirmed                      # scripts/draft_overlay_mask.py; user, 2026-10-20
+    stratum: full_size
+    venue_group: venue_f1_start
+    venue: unknown
+    venue_confirmed: false
+    core: false
+    why: shorter than 20 s (13.9 s)
+    duration_s: 13.9
+    role: null

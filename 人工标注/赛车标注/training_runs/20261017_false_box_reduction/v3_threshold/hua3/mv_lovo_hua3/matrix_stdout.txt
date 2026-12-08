@@ -1,0 +1,12 @@
+       setting  precision  recall     f1     ap  misses  false_boxes
+0          car      0.886   0.741  0.807  0.860      87           32
+1   car_strict      0.868   0.726  0.791  0.836      92           37
+2    car_iou03      0.886   0.741  0.807  0.860      87           32
+3      vehicle      0.886   0.741  0.807  0.860      87           32
+4      car@0.1      0.659   0.926  0.770  0.860      25          161
+5  vehicle@0.1      0.660   0.926  0.771  0.860      25          160
+6      car@0.2      0.726   0.884  0.797  0.860      39          112
+7  vehicle@0.2      0.726   0.884  0.797  0.860      39          112
+8      car@0.5      0.870   0.774  0.819  0.860      76           39
+9  vehicle@0.5      0.870   0.774  0.819  0.860      76           39
+metrics and reviews in 人工标注/training_runs/20261017_false_box_reduction/v3_threshold/hua3/mv_lovo_hua3

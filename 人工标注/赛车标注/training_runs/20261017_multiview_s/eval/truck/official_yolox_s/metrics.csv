@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car,car,0.3,0.5,True,26,200,915,184,16,731,0.201,0.92,0.33,0.328,0.789,0.866,28.115
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car_strict,car,0.3,0.5,False,26,200,915,179,21,736,0.196,0.895,0.321,0.312,0.8,0.869,28.308
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car_iou03,car,0.3,0.3,True,26,200,915,187,13,728,0.204,0.935,0.335,0.35,0.769,0.849,28.0
+素材/航拍卡车比赛.mp4,yolox_s.onnx,vehicle,"car,truck,bus,motorcycle",0.3,0.5,True,26,200,1111,191,9,920,0.172,0.955,0.291,0.303,0.788,0.865,35.385
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car@0.1,car,0.1,0.5,True,26,200,2120,198,2,1922,0.093,0.99,0.171,0.328,0.79,0.864,73.923
+素材/航拍卡车比赛.mp4,yolox_s.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,26,200,2514,198,2,2316,0.079,0.99,0.146,0.303,0.787,0.864,89.077
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car@0.2,car,0.2,0.5,True,26,200,1290,190,10,1100,0.147,0.95,0.255,0.328,0.789,0.864,42.308
+素材/航拍卡车比赛.mp4,yolox_s.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,26,200,1568,194,6,1374,0.124,0.97,0.219,0.303,0.789,0.859,52.846
+素材/航拍卡车比赛.mp4,yolox_s.onnx,car@0.5,car,0.5,0.5,True,26,200,456,141,59,315,0.309,0.705,0.43,0.328,0.781,0.851,12.115
+素材/航拍卡车比赛.mp4,yolox_s.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,26,200,554,155,45,399,0.28,0.775,0.411,0.303,0.79,0.867,15.346

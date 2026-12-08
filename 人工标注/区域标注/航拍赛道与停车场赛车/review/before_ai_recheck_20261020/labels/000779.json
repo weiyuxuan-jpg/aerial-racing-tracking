@@ -1,0 +1,326 @@
+{
+ "video": "素材/航拍赛道与停车场赛车.mp4",
+ "frame": 779,
+ "image": "人工标注/赛车标注/航拍赛道与停车场赛车/frames/000779.jpg",
+ "width": 1280,
+ "height": 720,
+ "status": "draft_pending_review",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     719.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1279.0,
+     0.0
+    ],
+    [
+     1279.0,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1001.4,
+     0.0
+    ],
+    [
+     976.8,
+     66.1
+    ],
+    [
+     1080.3,
+     167.0
+    ],
+    [
+     1060.5,
+     488.3
+    ],
+    [
+     0.0,
+     454.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass and dirt outside the oval and around the bottom turn, inside the outer barriers"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     803.5,
+     0.0
+    ],
+    [
+     802.1,
+     7.8
+    ],
+    [
+     737.7,
+     86.0
+    ],
+    [
+     643.8,
+     126.2
+    ],
+    [
+     575.1,
+     164.0
+    ],
+    [
+     460.1,
+     129.7
+    ],
+    [
+     404.6,
+     95.1
+    ],
+    [
+     344.0,
+     44.5
+    ],
+    [
+     317.0,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     188.2,
+     0.0
+    ],
+    [
+     257.9,
+     133.6
+    ],
+    [
+     343.6,
+     219.6
+    ],
+    [
+     458.4,
+     282.9
+    ],
+    [
+     579.0,
+     301.6
+    ],
+    [
+     700.6,
+     290.1
+    ],
+    [
+     824.2,
+     246.2
+    ],
+    [
+     912.7,
+     176.7
+    ],
+    [
+     972.7,
+     86.7
+    ],
+    [
+     998.2,
+     0.0
+    ],
+    [
+     878.2,
+     0.0
+    ],
+    [
+     869.5,
+     40.4
+    ],
+    [
+     798.1,
+     112.1
+    ],
+    [
+     704.8,
+     158.1
+    ],
+    [
+     575.1,
+     164.0
+    ],
+    [
+     460.1,
+     129.7
+    ],
+    [
+     404.6,
+     95.1
+    ],
+    [
+     344.0,
+     44.5
+    ],
+    [
+     317.0,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line"
+  },
+  {
+   "label": "pit",
+   "points": [
+    [
+     878.2,
+     0.0
+    ],
+    [
+     869.5,
+     40.4
+    ],
+    [
+     798.1,
+     112.1
+    ],
+    [
+     704.8,
+     158.1
+    ],
+    [
+     575.1,
+     164.0
+    ],
+    [
+     643.8,
+     126.2
+    ],
+    [
+     737.7,
+     86.0
+    ],
+    [
+     802.1,
+     7.8
+    ],
+    [
+     803.5,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     962.4,
+     55.8
+    ],
+    [
+     977.4,
+     54.3
+    ],
+    [
+     1092.2,
+     167.3
+    ],
+    [
+     1079.4,
+     181.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre barriers at the end of the right straight"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1066.1,
+     156.8
+    ],
+    [
+     1105.7,
+     158.0
+    ],
+    [
+     1089.3,
+     414.9
+    ],
+    [
+     1050.5,
+     413.7
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre wall along the path (bottom right)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     942.2,
+     719.0
+    ],
+    [
+     953.2,
+     512.4
+    ],
+    [
+     1279.0,
+     509.8
+    ],
+    [
+     1279.0,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "trees (bottom right)"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "",
+ "reviewed_at": "",
+ "mask_sha256": "",
+ "history": [
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "8 AI draft polygons (draft_pending_review); not reviewed"
+  },
+  {
+   "time": "2026-10-18T23:34:42-04:00",
+   "who": "Claude (recording user feedback)",
+   "what": "用户反馈（Yuxuan Wei，2026-10-18，对话中给出）：维修通道带的两条边线没有问题；多边形未改动，记录仍是 AI 初稿（draft_pending_review），未审核"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 1288)",
+ "annotation_status": "AI draft / 待用户审核",
+ "draft_source": "AI draft polygons drawn by Claude (hand polygons in frame 0 coordinates mapped by the SIFT homography chain); no segmentation model; needs human review"
+}

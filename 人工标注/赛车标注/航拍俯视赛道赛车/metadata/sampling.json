@@ -1,0 +1,250 @@
+{
+ "video": "素材/航拍俯视赛道赛车.mp4",
+ "sha256": "43cb76feef049405e0d7d4c2fc07887df6a2483fd72ad765dcfb75528546095c",
+ "width": 1920,
+ "height": 1080,
+ "fps": 25.0,
+ "frames_total": 376,
+ "duration_s": 15.04,
+ "decoder": "OpenCV FFmpeg 顺序解码，帧号从 0 开始；时间戳 = 帧号 / fps（已与解码器时间戳逐帧核对）",
+ "base_interval_s": 1.0,
+ "dense_segments": [
+  {
+   "start_s": 8.0,
+   "end_s": 9.5,
+   "interval_s": 0.5,
+   "reason": "赛车开始从右侧驶入画面，进入发夹弯"
+  },
+  {
+   "start_s": 9.6,
+   "end_s": 12.5,
+   "interval_s": 0.25,
+   "reason": "三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "start_s": 12.5,
+   "end_s": 15.0,
+   "interval_s": 0.5,
+   "reason": "红色赛车沿发夹弯出弯并从画面上方驶出"
+  }
+ ],
+ "sample_count": 36,
+ "samples": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "decoder_pts_s": 0.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 25,
+   "time_s": 1.0,
+   "decoder_pts_s": 1.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 50,
+   "time_s": 2.0,
+   "decoder_pts_s": 2.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 75,
+   "time_s": 3.0,
+   "decoder_pts_s": 3.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 100,
+   "time_s": 4.0,
+   "decoder_pts_s": 4.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 125,
+   "time_s": 5.0,
+   "decoder_pts_s": 5.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 150,
+   "time_s": 6.0,
+   "decoder_pts_s": 6.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 175,
+   "time_s": 7.0,
+   "decoder_pts_s": 7.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 200,
+   "time_s": 8.0,
+   "decoder_pts_s": 8.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 212,
+   "time_s": 8.48,
+   "decoder_pts_s": 8.48,
+   "reason": "加密（约每 0.5 秒）：赛车开始从右侧驶入画面，进入发夹弯"
+  },
+  {
+   "frame": 224,
+   "time_s": 8.96,
+   "decoder_pts_s": 8.96,
+   "reason": "加密（约每 0.5 秒）：赛车开始从右侧驶入画面，进入发夹弯"
+  },
+  {
+   "frame": 225,
+   "time_s": 9.0,
+   "decoder_pts_s": 9.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 236,
+   "time_s": 9.44,
+   "decoder_pts_s": 9.44,
+   "reason": "加密（约每 0.5 秒）：赛车开始从右侧驶入画面，进入发夹弯"
+  },
+  {
+   "frame": 240,
+   "time_s": 9.6,
+   "decoder_pts_s": 9.6,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 246,
+   "time_s": 9.84,
+   "decoder_pts_s": 9.84,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 250,
+   "time_s": 10.0,
+   "decoder_pts_s": 10.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 252,
+   "time_s": 10.08,
+   "decoder_pts_s": 10.08,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 258,
+   "time_s": 10.32,
+   "decoder_pts_s": 10.32,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 264,
+   "time_s": 10.56,
+   "decoder_pts_s": 10.56,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 270,
+   "time_s": 10.8,
+   "decoder_pts_s": 10.8,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 275,
+   "time_s": 11.0,
+   "decoder_pts_s": 11.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 276,
+   "time_s": 11.04,
+   "decoder_pts_s": 11.04,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 282,
+   "time_s": 11.28,
+   "decoder_pts_s": 11.28,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 288,
+   "time_s": 11.52,
+   "decoder_pts_s": 11.52,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 294,
+   "time_s": 11.76,
+   "decoder_pts_s": 11.76,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 300,
+   "time_s": 12.0,
+   "decoder_pts_s": 12.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 306,
+   "time_s": 12.24,
+   "decoder_pts_s": 12.24,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 312,
+   "time_s": 12.48,
+   "decoder_pts_s": 12.48,
+   "reason": "加密（约每 0.25 秒）：三辆赛车在发夹弯内相互接近、并行和超车（黄、绿、红）"
+  },
+  {
+   "frame": 324,
+   "time_s": 12.96,
+   "decoder_pts_s": 12.96,
+   "reason": "加密（约每 0.5 秒）：红色赛车沿发夹弯出弯并从画面上方驶出"
+  },
+  {
+   "frame": 325,
+   "time_s": 13.0,
+   "decoder_pts_s": 13.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 336,
+   "time_s": 13.44,
+   "decoder_pts_s": 13.44,
+   "reason": "加密（约每 0.5 秒）：红色赛车沿发夹弯出弯并从画面上方驶出"
+  },
+  {
+   "frame": 348,
+   "time_s": 13.92,
+   "decoder_pts_s": 13.92,
+   "reason": "加密（约每 0.5 秒）：红色赛车沿发夹弯出弯并从画面上方驶出"
+  },
+  {
+   "frame": 350,
+   "time_s": 14.0,
+   "decoder_pts_s": 14.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 360,
+   "time_s": 14.4,
+   "decoder_pts_s": 14.4,
+   "reason": "加密（约每 0.5 秒）：红色赛车沿发夹弯出弯并从画面上方驶出"
+  },
+  {
+   "frame": 372,
+   "time_s": 14.88,
+   "decoder_pts_s": 14.88,
+   "reason": "加密（约每 0.5 秒）：红色赛车沿发夹弯出弯并从画面上方驶出"
+  },
+  {
+   "frame": 375,
+   "time_s": 15.0,
+   "decoder_pts_s": 15.0,
+   "reason": "常规（约每 1 秒）"
+  }
+ ]
+}

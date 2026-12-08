@@ -1,0 +1,35 @@
+[
+ {
+  "video": "航拍赛车画面2",
+  "source_table": "人工标注/航拍赛车画面2/boxes_ai_draft.csv",
+  "source_sha256": "f622ff415371e8f0b8524bd65d2cec00b12ff376f20ca0263d942e3b4163342a",
+  "copy": "人工标注/model_comparison_20261017/truth_copies/航拍赛车画面2_truth_for_eval.csv",
+  "boxes": 840,
+  "frames_with_boxes": 57,
+  "empty_placeholder_frames": [
+   1080,
+   1104
+  ],
+  "changes": "added column annotator (= box_source); added placeholder rows for user-reviewed empty frames; boxes unchanged"
+ },
+ {
+  "video": "航拍赛车画面3",
+  "source_table": "人工标注/航拍赛车画面3/boxes_ai_draft.csv",
+  "source_sha256": "e07e80826dd189676fd4597293ef12a9350056ca60bcdef8b673f6fb4a890a9f",
+  "copy": "人工标注/model_comparison_20261017/truth_copies/航拍赛车画面3_truth_for_eval.csv",
+  "boxes": 336,
+  "frames_with_boxes": 32,
+  "empty_placeholder_frames": [],
+  "changes": "added column annotator (= box_source); added placeholder rows for user-reviewed empty frames; boxes unchanged"
+ },
+ {
+  "video": "航拍卡车比赛",
+  "source_table": "人工标注/航拍卡车比赛/boxes_ai_draft.csv",
+  "source_sha256": "8c13256e09686d921816e28b47eb435adbabbebde44bedddba190cda71249315",
+  "copy": "人工标注/model_comparison_20261017/truth_copies/航拍卡车比赛_truth_for_eval.csv",
+  "boxes": 200,
+  "frames_with_boxes": 26,
+  "empty_placeholder_frames": [],
+  "changes": "added column annotator (= box_source); added placeholder rows for user-reviewed empty frames; boxes unchanged"
+ }
+]

@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car,car,0.3,0.5,True,32,336,998,312,24,686,0.313,0.929,0.468,0.562,0.904,0.916,21.438
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car_strict,car,0.3,0.5,False,32,336,998,312,24,686,0.313,0.929,0.468,0.562,0.904,0.916,21.438
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car_iou03,car,0.3,0.3,True,32,336,998,312,24,686,0.313,0.929,0.468,0.562,0.904,0.916,21.438
+素材/航拍赛车画面3.mp4,yolox_s.onnx,vehicle,"car,truck,bus,motorcycle",0.3,0.5,True,32,336,1082,313,23,769,0.289,0.932,0.441,0.553,0.904,0.916,24.031
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car@0.1,car,0.1,0.5,True,32,336,1549,320,16,1229,0.207,0.952,0.34,0.562,0.901,0.916,38.406
+素材/航拍赛车画面3.mp4,yolox_s.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,32,336,1810,321,15,1489,0.177,0.955,0.299,0.553,0.902,0.916,46.531
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car@0.2,car,0.2,0.5,True,32,336,1197,313,23,884,0.261,0.932,0.408,0.562,0.904,0.916,27.625
+素材/航拍赛车画面3.mp4,yolox_s.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,32,336,1336,314,22,1022,0.235,0.935,0.376,0.553,0.904,0.917,31.938
+素材/航拍赛车画面3.mp4,yolox_s.onnx,car@0.5,car,0.5,0.5,True,32,336,669,284,52,385,0.425,0.845,0.565,0.562,0.911,0.918,12.031
+素材/航拍赛车画面3.mp4,yolox_s.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,32,336,697,284,52,413,0.407,0.845,0.55,0.553,0.911,0.918,12.906

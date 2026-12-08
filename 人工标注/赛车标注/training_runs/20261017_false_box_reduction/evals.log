@@ -1,0 +1,200 @@
+=== detect shot01 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/shot01/mv_lovo_shot01 17:40
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1620 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/shot01/mv_lovo_shot01
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/shot01/mv_lovo_shot01
+      nms      0.335   0.832 0.478 0.551          765      78               0.0
+contained      0.344   0.832 0.486 0.552          737      78               0.0
+cars seen only in tiles that cut them (score >= 0.3): 10
+0          car      0.344   0.832  0.486  0.552      78          737
+=== detect shot01 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/shot01/mv_venue_ims_out 17:43
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1136 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/shot01/mv_venue_ims_out
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/shot01/mv_venue_ims_out
+      nms      0.434   0.756 0.552 0.653          457     113               0.0
+contained      0.449   0.756 0.563 0.654          431     113               0.0
+cars seen only in tiles that cut them (score >= 0.3): 18
+0          car      0.449   0.756  0.563  0.654     113          431
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/single_lap/mv_lovo_single_lap 17:46
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+1060 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/single_lap/mv_lovo_single_lap
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/single_lap/mv_lovo_single_lap
+      nms      0.123   0.577 0.203 0.315          427      44               0.0
+contained      0.138   0.577 0.222 0.327          376      44               0.0
+cars seen only in tiles that cut them (score >= 0.3): 68
+0          car      0.138   0.577  0.222  0.327      44          376
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/overtaking/mv_lovo_overtaking 17:53
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+444 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/overtaking/mv_lovo_overtaking
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/overtaking/mv_lovo_overtaking
+      nms      0.498   0.994 0.664 0.881          163       1               0.0
+contained      0.648   0.994 0.785 0.906           88       1               0.0
+cars seen only in tiles that cut them (score >= 0.3): 1
+0          car      0.648   0.994  0.785  0.906       1           88
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua2/mv_lovo_hua2 17:57
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+3206 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua2/mv_lovo_hua2
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/hua2/mv_lovo_hua2
+      nms      0.566   0.976 0.717 0.964          628      20               0.0
+contained      0.582   0.974 0.728 0.965          588      22               2.0
+cars seen only in tiles that cut them (score >= 0.3): 36
+0          car      0.582   0.974  0.728  0.965      22          588
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua2/mv_lovo_hua2_norot 18:03
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+2033 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua2/mv_lovo_hua2_norot
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/hua2/mv_lovo_hua2_norot
+      nms      0.686   0.823 0.748 0.847          316     149               0.0
+contained      0.710   0.823 0.762 0.858          282     149               0.0
+cars seen only in tiles that cut them (score >= 0.3): 27
+0          car      0.710   0.823  0.762  0.858     149          282
+=== detect hua3 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua3/mv_lovo_hua3 18:09
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+543 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua3/mv_lovo_hua3
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/hua3/mv_lovo_hua3
+      nms      0.777   0.842 0.809 0.860           81      53               0.0
+contained      0.820   0.842 0.831 0.867           62      53               0.0
+cars seen only in tiles that cut them (score >= 0.3): 2
+0          car      0.820   0.842  0.831  0.867      53           62
+=== detect hua3 -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua3/mv_venue_ims_out 18:12
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+517 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/hua3/mv_venue_ims_out
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/hua3/mv_venue_ims_out
+      nms      0.704   0.812 0.754 0.820          115      63               0.0
+contained      0.734   0.812 0.771 0.823           99      63               0.0
+cars seen only in tiles that cut them (score >= 0.3): 1
+0          car      0.734   0.812  0.771  0.823      63           99
+=== detect truck -> 人工标注/training_runs/20261017_false_box_reduction/v1_contained/truck/mv_final 18:15
+model.onnx: 26 frames of 素材/航拍卡车比赛.mp4 (26 labelled) ...
+374 boxes on 26 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/v1_contained/truck/mv_final
+  same detections as 人工标注/training_runs/20261017_multiview_s/eval/truck/mv_final
+      nms      0.575   0.615 0.594 0.565           91      77               0.0
+contained      0.606   0.615 0.610 0.574           80      77               0.0
+cars seen only in tiles that cut them (score >= 0.3): 3
+0          car      0.606   0.615  0.610  0.574      77           80
+VARIANT 1 DONE 18:16
+=== detect shot01 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_single_lap 18:16
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1241 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_single_lap
+      nms      0.483   0.823 0.609 0.720          409      82               0.0
+contained      0.504   0.823 0.625 0.724          376      82               0.0
+cars seen only in tiles that cut them (score >= 0.3): 36
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_shot01_single_lap 18:21
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+1044 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_shot01_single_lap
+      nms      0.131   0.577 0.214 0.303          398      44               0.0
+contained      0.151   0.577 0.239 0.321          338      44               0.0
+cars seen only in tiles that cut them (score >= 0.3): 92
+=== detect shot01 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_overtaking 18:28
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1168 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_overtaking
+      nms       0.52   0.828 0.639 0.729          354      80               0.0
+contained       0.54   0.825 0.653 0.733          326      81               1.0
+cars seen only in tiles that cut them (score >= 0.3): 11
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_shot01_overtaking 18:32
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+405 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_shot01_overtaking
+      nms      0.554   0.982 0.708 0.925          129       3               0.0
+contained      0.812   0.982 0.889 0.958           37       3               0.0
+cars seen only in tiles that cut them (score >= 0.3): 4
+=== detect shot01 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_hua2 18:36
+model.onnx: 47 frames of data/raw/shot01_aerial.mp4 (47 labelled) ...
+1470 boxes on 47 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/shot01/l2o_shot01_hua2
+      nms      0.441   0.821 0.574 0.708          483      83               0.0
+contained      0.452   0.806 0.579 0.705          454      90               7.0
+cars seen only in tiles that cut them (score >= 0.3): 10
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_shot01_hua2 18:41
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+3380 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_shot01_hua2
+      nms      0.459   0.956 0.621 0.781          945      37               0.0
+contained      0.475   0.955 0.634 0.785          886      38               1.0
+cars seen only in tiles that cut them (score >= 0.3): 20
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_overtaking 18:49
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+4290 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_overtaking
+      nms      0.032   0.577 0.061 0.028         1815      44               0.0
+contained      0.033   0.577 0.062 0.029         1763      44               0.0
+cars seen only in tiles that cut them (score >= 0.3): 27
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_single_lap_overtaking 18:55
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+2358 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_single_lap_overtaking
+      nms      0.331   0.975 0.495 0.869          321       4               0.0
+contained      0.539   0.975 0.694 0.885          136       4               0.0
+cars seen only in tiles that cut them (score >= 0.3): 5
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_hua2 19:04
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+964 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_hua2
+      nms      0.164   0.587 0.257 0.301          310      43               0.0
+contained      0.192   0.587 0.289 0.319          257      43               0.0
+cars seen only in tiles that cut them (score >= 0.3): 7
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_single_lap_hua2 19:09
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+3189 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_single_lap_hua2
+      nms      0.562    0.99 0.717 0.984          648       8               0.0
+contained      0.593    0.99 0.742 0.989          571       8               0.0
+cars seen only in tiles that cut them (score >= 0.3): 54
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_hua3 19:20
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+742 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l2o_single_lap_hua3
+      nms      0.190   0.596 0.288 0.357          265      42               0.0
+contained      0.218   0.596 0.320 0.379          222      42               0.0
+cars seen only in tiles that cut them (score >= 0.3): 87
+=== detect hua3 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_single_lap_hua3 19:27
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+547 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_single_lap_hua3
+      nms      0.781   0.905 0.839 0.888           85      32               0.0
+contained      0.824   0.905 0.862 0.900           65      32               0.0
+cars seen only in tiles that cut them (score >= 0.3): 6
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_overtaking_hua2 19:34
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+393 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_overtaking_hua2
+      nms      0.554   0.969 0.705 0.713          127       5               0.0
+contained      0.656   0.969 0.782 0.749           83       5               0.0
+cars seen only in tiles that cut them (score >= 0.3): 7
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_overtaking_hua2 19:39
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+2574 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_overtaking_hua2
+      nms      0.755   0.873 0.809 0.888          238     107               0.0
+contained      0.767   0.870 0.815 0.886          222     109               2.0
+cars seen only in tiles that cut them (score >= 0.3): 24
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_overtaking_hua3 19:49
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+459 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l2o_overtaking_hua3
+      nms      0.474   0.988 0.640 0.897          179       2               0.0
+contained      0.729   0.988 0.839 0.937           60       2               0.0
+cars seen only in tiles that cut them (score >= 0.3): 1
+=== detect hua3 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_overtaking_hua3 19:54
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+485 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_overtaking_hua3
+      nms      0.816   0.872 0.843 0.887           66      43               0.0
+contained      0.867   0.872 0.869 0.899           45      43               0.0
+cars seen only in tiles that cut them (score >= 0.3): 6
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_hua2_hua3 20:03
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+3391 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l2o_hua2_hua3
+      nms      0.585   0.968 0.729 0.904          576      27               0.0
+contained      0.635   0.964 0.766 0.920          465      30               3.0
+cars seen only in tiles that cut them (score >= 0.3): 40
+=== detect hua3 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_hua2_hua3 20:08
+model.onnx: 32 frames of 素材/航拍赛车画面3.mp4 (32 labelled) ...
+542 boxes on 32 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua3/l2o_hua2_hua3
+      nms      0.804   0.759 0.781 0.803           62      81               0.0
+contained      0.853   0.759 0.803 0.826           44      81               0.0
+cars seen only in tiles that cut them (score >= 0.3): 6
+=== detect single_lap -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l3o_single_lap 20:18
+model.onnx: 111 frames of 素材/航拍单车跑圈素材.mov (104 labelled) ...
+582 boxes on 111 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/single_lap/l3o_single_lap
+      nms      0.246   0.635 0.355 0.44          202      38               0.0
+contained      0.306   0.635 0.412 0.45          150      38               0.0
+cars seen only in tiles that cut them (score >= 0.3): 41
+=== detect overtaking -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l3o_overtaking 20:31
+model.onnx: 82 frames of 素材/航拍超车素材.mov (82 labelled) ...
+462 boxes on 82 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/overtaking/l3o_overtaking
+      nms      0.580   0.975 0.728 0.858          115       4               0.0
+contained      0.733   0.975 0.837 0.897           58       4               0.0
+cars seen only in tiles that cut them (score >= 0.3): 1
+=== detect hua2 -> 人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l3o_hua2 20:43
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (59 labelled) ...
+1826 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_false_box_reduction/inner_eval/hua2/l3o_hua2
+      nms      0.714   0.738 0.726 0.822          248     220               0.0
+contained      0.717   0.729 0.723 0.811          242     228               8.0
+cars seen only in tiles that cut them (score >= 0.3): 4
+INNER EVALS DONE 20:46

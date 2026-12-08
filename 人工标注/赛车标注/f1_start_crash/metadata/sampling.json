@@ -1,0 +1,18 @@
+{
+  "shot": "f1_start_crash",
+  "source_video": "素材/F1发车事故素材.mov",
+  "width": 2940,
+  "height": 1912,
+  "fps": 56.41891891891892,
+  "frames_total": 835,
+  "duration_s": 14.8,
+  "sample_count": 45,
+  "sampling_interval_s": 0.5,
+  "extra_dense_sampling": [
+    [
+      6.0,
+      14.05,
+      0.25
+    ]
+  ]
+}

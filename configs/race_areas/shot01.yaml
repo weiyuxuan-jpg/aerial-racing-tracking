@@ -1,0 +1,44 @@
+# Race area for shot01 (scripts/filter_race_area.py --race-area configs/race_areas/shot01.yaml).
+# Drafted by Claude on 2026-10-16 from the frames and the detector's false boxes. CONFIRMED by the
+# user (Yuxuan Wei) on 2026-10-16 after checking
+# 人工标注/区域标注/race_area/race_area_review_20261016/shot01/yolox_l/area_filter/area_candidate_mosaic.jpg (frame-0
+# coordinates, 100 px grid) and the per-frame drawings. Valid for shot01 only.
+#
+# Approach: the whole picture is race area (track, run-off, grass, the oval, the stands) EXCEPT
+# three zones that are clearly not part of the race: the paddock, service road and car parks
+# behind the walls. Each excluded edge runs 25-30 px beyond the wall, so a car that leaves the
+# track and hits the wall still counts. A box is in the area when its centre is.
+#
+# The drone moves (up to ~230 px and ~6 deg over the shot), so the polygons are in REFERENCE
+# coordinates (frame 0 pixels) and are carried into each frame with the stored frame -> frame 0
+# homographies (C2 chain of the reinit evaluation; valid on all 557 frames of shot01). Points may
+# lie outside frame 0: later frames see more of the ground. The homography file is a pipeline
+# output (outputs/ is not in git): without it the filter stops with an error, nothing is dropped.
+video: data/raw/shot01_aerial.mp4
+status: confirmed      # user, 2026-10-16
+coords: reference
+homographies:
+  file: outputs/reinit_eval/reference/shot01_front_end_v2.npz
+  key: H_C2            # H[t]: frame t -> frame 0
+rule: centre
+include: null          # the whole frame, minus the zones below
+exclude:
+  - name: left_paddock_service_road
+    reason: >-
+      Left of the long white wall from (961, 450) to (317, 2105): service road with moving road
+      vehicles, paddock car park, small buildings and bleachers. Edge 30 px left of the wall.
+    status: confirmed
+    polygon: [[-300, 480], [919, 480], [287, 2105], [-300, 2105]]
+  - name: bottom_paddock_apron
+    reason: >-
+      Below the bottom wall from (479, 2036) to (1490, 2190) to (3871, 2024): paddock buildings,
+      apron and car parks with parked road cars. Edge about 25 px below the wall.
+    status: confirmed
+    polygon: [[-300, 2105], [287, 2105], [470, 2062], [680, 2075], [800, 2180], [1490, 2215],
+              [1640, 2192], [2320, 2085], [3871, 2050], [4300, 2050], [4300, 3200], [-300, 3200]]
+  - name: top_right_car_park
+    reason: >-
+      Beyond the oval's outer grandstands at the top right: a car park with a parked road car
+      (around (3817, 253)). Bounded below by the top edge of the stands.
+    status: confirmed
+    polygon: [[3530, -100], [4300, -100], [4300, 470], [4210, 470], [3590, 300], [3530, 160]]

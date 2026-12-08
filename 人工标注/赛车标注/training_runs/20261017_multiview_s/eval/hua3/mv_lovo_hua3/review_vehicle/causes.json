@@ -1,0 +1,59 @@
+{
+ "recall_by_annotation_source": {},
+ "miss_causes": {
+  "below_threshold": 31,
+  "occluded": 22
+ },
+ "false_causes": {
+  "background": 45,
+  "duplicate": 32,
+  "merged": 4
+ },
+ "recall_by_short_side_px": {
+  "<16": {
+   "n": 4,
+   "recall": 0.0
+  },
+  "16-24": {
+   "n": 89,
+   "recall": 0.539
+  },
+  "24-32": {
+   "n": 122,
+   "recall": 0.943
+  },
+  "32-48": {
+   "n": 95,
+   "recall": 0.989
+  },
+  "48-64": {
+   "n": 25,
+   "recall": 1.0
+  },
+  ">=64": {
+   "n": 1,
+   "recall": 1.0
+  }
+ },
+ "frames_most_misses": {
+  "552": 11,
+  "528": 8,
+  "576": 8,
+  "504": 5,
+  "384": 4,
+  "480": 4,
+  "312": 2,
+  "456": 2
+ },
+ "frames_most_false": {
+  "576": 8,
+  "552": 6,
+  "120": 5,
+  "228": 5,
+  "528": 5,
+  "168": 4,
+  "180": 4,
+  "204": 4
+ },
+ "people_blurred": 0
+}

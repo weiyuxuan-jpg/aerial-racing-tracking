@@ -1,0 +1,919 @@
+{
+ "race_area": "configs/race_areas/candidates/hua3_candidate.yaml",
+ "mode": "tag",
+ "deleted": 0,
+ "status": "candidate",
+ "coords": "reference",
+ "rule": "centre",
+ "zones": [
+  {
+   "name": "auto_static_00",
+   "status": "candidate",
+   "reason": "auto draft: 313 stationary false detections on 16 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     -390.3,
+     1290.4
+    ],
+    [
+     -403.3,
+     1296.7
+    ],
+    [
+     -547.1,
+     1363.9
+    ],
+    [
+     -647.2,
+     1386.5
+    ],
+    [
+     -1266.6,
+     1523.6
+    ],
+    [
+     -1379.5,
+     1521.9
+    ],
+    [
+     -1469.8,
+     1508.3
+    ],
+    [
+     -1477.5,
+     1506.2
+    ],
+    [
+     -1487.4,
+     1499.6
+    ],
+    [
+     -1602.0,
+     1420.9
+    ],
+    [
+     -1659.2,
+     1365.5
+    ],
+    [
+     -1659.6,
+     1363.3
+    ],
+    [
+     -1439.4,
+     1240.0
+    ],
+    [
+     -614.7,
+     908.4
+    ],
+    [
+     -576.0,
+     907.0
+    ],
+    [
+     -558.8,
+     907.1
+    ],
+    [
+     -557.9,
+     907.4
+    ],
+    [
+     -526.2,
+     940.5
+    ],
+    [
+     -390.4,
+     1289.2
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_01",
+   "status": "candidate",
+   "reason": "auto draft: 41 stationary false detections on 14 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     -703.0,
+     895.5
+    ],
+    [
+     -704.6,
+     967.3
+    ],
+    [
+     -846.4,
+     990.2
+    ],
+    [
+     -879.7,
+     991.7
+    ],
+    [
+     -897.5,
+     990.6
+    ],
+    [
+     -929.6,
+     987.6
+    ],
+    [
+     -963.2,
+     983.5
+    ],
+    [
+     -1061.6,
+     949.1
+    ],
+    [
+     -1123.1,
+     912.4
+    ],
+    [
+     -1129.1,
+     878.9
+    ],
+    [
+     -1074.3,
+     870.1
+    ],
+    [
+     -909.1,
+     860.2
+    ],
+    [
+     -783.2,
+     855.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_02",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     838.9,
+     678.9
+    ],
+    [
+     692.8,
+     697.0
+    ],
+    [
+     350.7,
+     548.2
+    ],
+    [
+     456.8,
+     532.7
+    ],
+    [
+     634.2,
+     551.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_07",
+   "status": "candidate",
+   "reason": "auto draft: 44 stationary false detections on 17 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     1906.2,
+     415.1
+    ],
+    [
+     1719.7,
+     483.8
+    ],
+    [
+     1205.5,
+     492.5
+    ],
+    [
+     1133.0,
+     444.1
+    ],
+    [
+     1504.6,
+     382.2
+    ],
+    [
+     1550.7,
+     379.9
+    ],
+    [
+     1805.5,
+     385.7
+    ],
+    [
+     1865.7,
+     387.9
+    ],
+    [
+     1891.5,
+     392.7
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_08",
+   "status": "candidate",
+   "reason": "auto draft: 21 stationary false detections on 12 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     2121.0,
+     775.9
+    ],
+    [
+     2040.0,
+     783.4
+    ],
+    [
+     1789.1,
+     788.8
+    ],
+    [
+     1564.5,
+     790.9
+    ],
+    [
+     1530.7,
+     754.9
+    ],
+    [
+     1526.0,
+     748.8
+    ],
+    [
+     1604.2,
+     743.1
+    ],
+    [
+     1766.7,
+     733.0
+    ],
+    [
+     2061.8,
+     733.3
+    ],
+    [
+     2070.4,
+     737.2
+    ],
+    [
+     2073.4,
+     739.4
+    ],
+    [
+     2111.1,
+     767.9
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_10",
+   "status": "candidate",
+   "reason": "auto draft: 6 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     3663.6,
+     1989.4
+    ],
+    [
+     3481.5,
+     2008.1
+    ],
+    [
+     3114.2,
+     2020.6
+    ],
+    [
+     3054.9,
+     2017.1
+    ],
+    [
+     3047.0,
+     2005.8
+    ],
+    [
+     2874.8,
+     1623.4
+    ],
+    [
+     3219.3,
+     1605.6
+    ],
+    [
+     3440.4,
+     1595.8
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_12",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     3258.8,
+     2030.2
+    ],
+    [
+     3221.2,
+     2035.2
+    ],
+    [
+     3078.0,
+     2040.3
+    ],
+    [
+     3038.1,
+     2026.1
+    ],
+    [
+     2939.5,
+     1729.6
+    ],
+    [
+     2968.5,
+     1727.1
+    ],
+    [
+     3003.6,
+     1725.4
+    ],
+    [
+     3116.2,
+     1721.4
+    ],
+    [
+     3193.3,
+     1735.7
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_13",
+   "status": "candidate",
+   "reason": "auto draft: 10 stationary false detections on 10 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4173.4,
+     540.8
+    ],
+    [
+     4160.6,
+     590.5
+    ],
+    [
+     4045.5,
+     589.2
+    ],
+    [
+     3962.5,
+     574.0
+    ],
+    [
+     3936.6,
+     568.6
+    ],
+    [
+     3914.8,
+     559.6
+    ],
+    [
+     3917.0,
+     553.7
+    ],
+    [
+     4019.4,
+     523.1
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_14",
+   "status": "candidate",
+   "reason": "auto draft: 19 stationary false detections on 8 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     2812.1,
+     375.5
+    ],
+    [
+     2767.1,
+     405.6
+    ],
+    [
+     2716.3,
+     402.4
+    ],
+    [
+     2554.1,
+     363.6
+    ],
+    [
+     2542.3,
+     360.8
+    ],
+    [
+     2517.3,
+     354.4
+    ],
+    [
+     2588.6,
+     310.6
+    ],
+    [
+     2590.2,
+     309.8
+    ],
+    [
+     2682.1,
+     310.5
+    ],
+    [
+     2734.8,
+     311.1
+    ],
+    [
+     2807.0,
+     315.5
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_16",
+   "status": "candidate",
+   "reason": "auto draft: 6 stationary false detections on 6 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4532.4,
+     1378.5
+    ],
+    [
+     4319.5,
+     1410.7
+    ],
+    [
+     4273.7,
+     1415.8
+    ],
+    [
+     4064.0,
+     1387.9
+    ],
+    [
+     4055.4,
+     1384.0
+    ],
+    [
+     4059.7,
+     1374.5
+    ],
+    [
+     4213.8,
+     1328.9
+    ],
+    [
+     4335.8,
+     1332.6
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_17",
+   "status": "candidate",
+   "reason": "auto draft: 4 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     4669.5,
+     387.9
+    ],
+    [
+     4555.8,
+     437.6
+    ],
+    [
+     4494.9,
+     436.9
+    ],
+    [
+     4426.6,
+     430.8
+    ],
+    [
+     4393.0,
+     426.6
+    ],
+    [
+     4505.8,
+     377.0
+    ]
+   ]
+  },
+  {
+   "name": "auto_static_18",
+   "status": "candidate",
+   "reason": "auto draft: 15 stationary false detections on 4 sampled frames (parked or fixed vehicles); hull + margin; CHECK on the drawings",
+   "polygon": [
+    [
+     5264.5,
+     1332.6
+    ],
+    [
+     5104.2,
+     1358.9
+    ],
+    [
+     4956.0,
+     1371.0
+    ],
+    [
+     4701.4,
+     1378.1
+    ],
+    [
+     4560.1,
+     1352.9
+    ],
+    [
+     4768.0,
+     1209.2
+    ],
+    [
+     4794.9,
+     1202.5
+    ],
+    [
+     5044.0,
+     1157.9
+    ],
+    [
+     5073.1,
+     1152.9
+    ],
+    [
+     5216.4,
+     1175.5
+    ]
+   ]
+  },
+  {
+   "name": "outside_car_parks_beyond_main_stand_f504",
+   "status": "candidate",
+   "reason": "Open car park and industrial yards behind the main grandstand, outside the oval (parked road cars, a truck at a yard, vehicles by a building at the left edge). Bottom edge runs along the treeline, then the grandstand's back edge ((1600, 716) to (2610, 632)); stops at the far grandstand's left end (x 2680), so the stands, the gap between them, the oval and its walls stay in the area.",
+   "polygon": [
+    [
+     3154.436,
+     200.577
+    ],
+    [
+     6101.378,
+     391.111
+    ],
+    [
+     5181.272,
+     683.338
+    ],
+    [
+     5024.68,
+     699.883
+    ],
+    [
+     3825.352,
+     657.468
+    ],
+    [
+     3751.053,
+     549.818
+    ],
+    [
+     3356.77,
+     479.121
+    ],
+    [
+     2730.48,
+     422.688
+    ]
+   ]
+  },
+  {
+   "name": "infield_plaza_car_park_f528",
+   "status": "candidate",
+   "reason": "Infield plaza right of the video screen, behind the road-course wall and catch fence: parked road cars and service vehicles, plus the plaza's service road down to y 1330. Top edge = plaza-side foot of the wall + 2 px (wall foot (3400, 1016) to (3800, 1061)).",
+   "polygon": [
+    [
+     5745.636,
+     1036.829
+    ],
+    [
+     6206.782,
+     1157.283
+    ],
+    [
+     5459.052,
+     1299.965
+    ],
+    [
+     4883.627,
+     1206.532
+    ],
+    [
+     5690.844,
+     1029.445
+    ]
+   ]
+  },
+  {
+   "name": "outside_car_parks_beyond_main_stand_f528",
+   "status": "candidate",
+   "reason": "Open car park and industrial yards behind the main grandstand, outside the oval (parked road cars, a truck at a yard). Bottom edge follows the grandstand's back edge; the zone stops at the far grandstand's left end, so the gap between the stands, the stands' front, the oval and its walls stay in the area.",
+   "polygon": [
+    [
+     3700.482,
+     223.764
+    ],
+    [
+     6187.549,
+     413.244
+    ],
+    [
+     5226.22,
+     682.054
+    ],
+    [
+     4826.394,
+     670.1
+    ],
+    [
+     3879.106,
+     652.319
+    ],
+    [
+     3450.296,
+     600.625
+    ],
+    [
+     3040.417,
+     506.788
+    ]
+   ]
+  },
+  {
+   "name": "infield_plaza_car_park_f552",
+   "status": "candidate",
+   "reason": "Infield plaza right of the video screen behind the road-course wall, and the lined car park to its right (parked road cars, service vehicles, a booth). Top edge = plaza-side foot of the wall + 2 px (wall foot (3050, 1012) to (3800, 1079)).",
+   "polygon": [
+    [
+     5760.827,
+     1044.048
+    ],
+    [
+     6597.332,
+     1256.421
+    ],
+    [
+     5137.798,
+     1466.398
+    ],
+    [
+     4789.21,
+     1394.522
+    ],
+    [
+     5373.203,
+     1300.054
+    ],
+    [
+     4877.445,
+     1208.867
+    ]
+   ]
+  },
+  {
+   "name": "outside_car_parks_beyond_main_stand_f552",
+   "status": "candidate",
+   "reason": "Open car park and industrial yards behind the main grandstand, outside the oval. Bottom edge follows the grandstand's back edge; stops at the far grandstand's left end.",
+   "polygon": [
+    [
+     4280.044,
+     223.961
+    ],
+    [
+     6414.59,
+     398.428
+    ],
+    [
+     5352.413,
+     662.478
+    ],
+    [
+     4775.478,
+     693.448
+    ],
+    [
+     3812.923,
+     687.121
+    ],
+    [
+     3834.489,
+     607.05
+    ],
+    [
+     3451.511,
+     522.524
+    ]
+   ]
+  },
+  {
+   "name": "infield_plaza_car_park_f576",
+   "status": "candidate",
+   "reason": "Infield plaza right of the video screen behind the road-course wall, the lined car park to its right and the plaza entrance road. Top edge = plaza-side foot of the wall + 2 px, measured every 50-200 px from (2800, 1050) to (3800, 1118).",
+   "polygon": [
+    [
+     5799.947,
+     1055.215
+    ],
+    [
+     5997.415,
+     1107.569
+    ],
+    [
+     6205.32,
+     1155.702
+    ],
+    [
+     6410.724,
+     1207.401
+    ],
+    [
+     6628.413,
+     1260.706
+    ],
+    [
+     6917.811,
+     1325.873
+    ],
+    [
+     5284.825,
+     1509.729
+    ],
+    [
+     4899.042,
+     1422.755
+    ],
+    [
+     5687.811,
+     1318.804
+    ],
+    [
+     5005.041,
+     1185.684
+    ]
+   ]
+  },
+  {
+   "name": "outside_car_parks_beyond_main_stand_f576",
+   "status": "candidate",
+   "reason": "Open car park and industrial yards behind the main grandstand, outside the oval. Bottom edge follows the grandstand's back edge; stops at the far grandstand's left end.",
+   "polygon": [
+    [
+     4797.309,
+     206.588
+    ],
+    [
+     6718.269,
+     365.313
+    ],
+    [
+     5323.031,
+     681.673
+    ],
+    [
+     4883.749,
+     674.831
+    ],
+    [
+     3846.348,
+     684.865
+    ],
+    [
+     3890.834,
+     627.176
+    ],
+    [
+     3637.961,
+     572.442
+    ]
+   ]
+  }
+ ],
+ "boxes": 4898,
+ "kept": 3031,
+ "removed": 1867,
+ "removed_by_zone": {
+  "auto_static_00": 832,
+  "auto_static_07": 297,
+  "auto_static_10": 168,
+  "auto_static_14": 118,
+  "auto_static_01": 70,
+  "auto_static_18": 60,
+  "auto_static_08": 53,
+  "outside_car_parks_beyond_main_stand_f504": 43,
+  "infield_plaza_car_park_f552": 30,
+  "infield_plaza_car_park_f576": 29,
+  "auto_static_17": 25,
+  "outside_car_parks_beyond_main_stand_f576": 24,
+  "auto_static_02": 22,
+  "auto_static_13": 21,
+  "outside_car_parks_beyond_main_stand_f528": 21,
+  "outside_car_parks_beyond_main_stand_f552": 20,
+  "auto_static_16": 17,
+  "infield_plaza_car_park_f528": 17
+ },
+ "removed_by_label": {
+  "car": 1075,
+  "truck": 473,
+  "bench": 61,
+  "train": 57,
+  "bus": 37,
+  "refrigerator": 24,
+  "dining_table": 23,
+  "boat": 20,
+  "oven": 17,
+  "traffic_light": 16,
+  "person": 15,
+  "bed": 10,
+  "sink": 10,
+  "toilet": 7,
+  "microwave": 4
+ },
+ "at_score_0.3_car+truck+bus+motorcycle": {
+  "boxes": 1077,
+  "kept": 472,
+  "removed": 605,
+  "removed_by_zone": {
+   "auto_static_00": 327,
+   "auto_static_07": 57,
+   "auto_static_01": 41,
+   "auto_static_18": 35,
+   "auto_static_08": 28,
+   "auto_static_14": 21,
+   "auto_static_16": 16,
+   "infield_plaza_car_park_f576": 15,
+   "infield_plaza_car_park_f552": 14,
+   "auto_static_10": 10,
+   "auto_static_13": 10,
+   "outside_car_parks_beyond_main_stand_f504": 6,
+   "auto_static_17": 5,
+   "infield_plaza_car_park_f528": 5,
+   "auto_static_02": 4,
+   "outside_car_parks_beyond_main_stand_f528": 4,
+   "outside_car_parks_beyond_main_stand_f576": 4,
+   "outside_car_parks_beyond_main_stand_f552": 3
+  },
+  "removed_by_frame": {
+   "0": 20,
+   "24": 25,
+   "48": 24,
+   "72": 31,
+   "96": 23,
+   "108": 29,
+   "120": 37,
+   "132": 31,
+   "144": 28,
+   "156": 31,
+   "168": 31,
+   "180": 26,
+   "192": 22,
+   "204": 20,
+   "216": 21,
+   "228": 11,
+   "240": 9,
+   "252": 5,
+   "264": 5,
+   "288": 3,
+   "312": 7,
+   "336": 12,
+   "360": 11,
+   "384": 14,
+   "408": 7,
+   "432": 3,
+   "456": 8,
+   "480": 8,
+   "504": 13,
+   "528": 24,
+   "552": 33,
+   "576": 33
+  }
+ },
+ "truth_check": {
+  "truth_boxes": 336,
+  "centre_outside": 0,
+  "with_a_corner_outside": 0
+ }
+}

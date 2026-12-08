@@ -1,0 +1,44 @@
+unlabelled: 255
+classes:
+- id: 0
+  name: track
+  zh: 赛道
+  bgr:
+  - 90
+  - 90
+  - 90
+- id: 1
+  name: runoff_grass
+  zh: 缓冲区/草地/可能的事故区域
+  bgr:
+  - 60
+  - 200
+  - 60
+- id: 2
+  name: pit
+  zh: 维修区/维修通道
+  bgr:
+  - 0
+  - 200
+  - 255
+- id: 3
+  name: parking_paddock
+  zh: 停车场/围场/服务道路
+  bgr:
+  - 200
+  - 80
+  - 200
+- id: 4
+  name: fixed_scene
+  zh: 看台/建筑/广告牌等固定场景
+  bgr:
+  - 200
+  - 160
+  - 60
+- id: 5
+  name: uncertain
+  zh: 不确定
+  bgr:
+  - 0
+  - 0
+  - 220

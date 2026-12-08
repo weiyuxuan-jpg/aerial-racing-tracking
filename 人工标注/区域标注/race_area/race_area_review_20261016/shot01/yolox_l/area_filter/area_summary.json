@@ -1,0 +1,221 @@
+{
+ "race_area": "configs/race_areas/shot01.yaml",
+ "status": "confirmed",
+ "coords": "reference",
+ "rule": "centre",
+ "zones": [
+  {
+   "name": "left_paddock_service_road",
+   "status": "confirmed",
+   "reason": "Left of the long white wall from (961, 450) to (317, 2105): service road with moving road vehicles, paddock car park, small buildings and bleachers. Edge 30 px left of the wall.",
+   "polygon": [
+    [
+     -300.0,
+     480.0
+    ],
+    [
+     919.0,
+     480.0
+    ],
+    [
+     287.0,
+     2105.0
+    ],
+    [
+     -300.0,
+     2105.0
+    ]
+   ]
+  },
+  {
+   "name": "bottom_paddock_apron",
+   "status": "confirmed",
+   "reason": "Below the bottom wall from (479, 2036) to (1490, 2190) to (3871, 2024): paddock buildings, apron and car parks with parked road cars. Edge about 25 px below the wall.",
+   "polygon": [
+    [
+     -300.0,
+     2105.0
+    ],
+    [
+     287.0,
+     2105.0
+    ],
+    [
+     470.0,
+     2062.0
+    ],
+    [
+     680.0,
+     2075.0
+    ],
+    [
+     800.0,
+     2180.0
+    ],
+    [
+     1490.0,
+     2215.0
+    ],
+    [
+     1640.0,
+     2192.0
+    ],
+    [
+     2320.0,
+     2085.0
+    ],
+    [
+     3871.0,
+     2050.0
+    ],
+    [
+     4300.0,
+     2050.0
+    ],
+    [
+     4300.0,
+     3200.0
+    ],
+    [
+     -300.0,
+     3200.0
+    ]
+   ]
+  },
+  {
+   "name": "top_right_car_park",
+   "status": "confirmed",
+   "reason": "Beyond the oval's outer grandstands at the top right: a car park with a parked road car (around (3817, 253)). Bounded below by the top edge of the stands.",
+   "polygon": [
+    [
+     3530.0,
+     -100.0
+    ],
+    [
+     4300.0,
+     -100.0
+    ],
+    [
+     4300.0,
+     470.0
+    ],
+    [
+     4210.0,
+     470.0
+    ],
+    [
+     3590.0,
+     300.0
+    ],
+    [
+     3530.0,
+     160.0
+    ]
+   ]
+  }
+ ],
+ "boxes": 5078,
+ "kept": 2070,
+ "removed": 3008,
+ "removed_by_zone": {
+  "bottom_paddock_apron": 1653,
+  "left_paddock_service_road": 1297,
+  "top_right_car_park": 58
+ },
+ "removed_by_label": {
+  "car": 1435,
+  "truck": 773,
+  "cell_phone": 209,
+  "person": 76,
+  "toilet": 62,
+  "kite": 59,
+  "bus": 50,
+  "sink": 49,
+  "suitcase": 45,
+  "bench": 40,
+  "boat": 35,
+  "bottle": 32,
+  "bird": 23,
+  "teddy_bear": 23,
+  "snowboard": 17
+ },
+ "at_score_0.3_car": {
+  "boxes": 1093,
+  "kept": 191,
+  "removed": 902,
+  "removed_by_zone": {
+   "bottom_paddock_apron": 607,
+   "left_paddock_service_road": 267,
+   "top_right_car_park": 28
+  },
+  "removed_by_frame": {
+   "0": 4,
+   "12": 7,
+   "24": 5,
+   "36": 5,
+   "48": 5,
+   "60": 5,
+   "72": 4,
+   "84": 6,
+   "96": 7,
+   "108": 7,
+   "120": 6,
+   "132": 11,
+   "144": 10,
+   "156": 10,
+   "168": 13,
+   "180": 13,
+   "192": 14,
+   "204": 16,
+   "216": 16,
+   "228": 15,
+   "240": 21,
+   "252": 22,
+   "264": 23,
+   "276": 22,
+   "288": 24,
+   "300": 23,
+   "312": 25,
+   "324": 25,
+   "336": 27,
+   "348": 28,
+   "360": 24,
+   "372": 25,
+   "384": 29,
+   "396": 26,
+   "408": 27,
+   "420": 25,
+   "432": 24,
+   "444": 27,
+   "456": 29,
+   "468": 32,
+   "480": 29,
+   "492": 29,
+   "504": 31,
+   "516": 30,
+   "528": 29,
+   "540": 34,
+   "552": 33
+  }
+ },
+ "truth_check": {
+  "truth_boxes": 464,
+  "centre_outside": 0,
+  "with_a_corner_outside": 0
+ },
+ "mosaic": {
+  "origin": [
+   -274,
+   -40
+  ],
+  "size": [
+   4538,
+   3122
+  ],
+  "frames": [
+   0,
+   276,
+   552
+  ]
+ }
+}

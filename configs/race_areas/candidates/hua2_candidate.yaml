@@ -1,0 +1,46 @@
+# CANDIDATE race area for 素材/航拍赛车画面2.mp4 (top-down main straight, near-fixed camera).
+# Drawn by Claude on 2026-10-17 from frames 0 and 600 (100 px grid) and the official YOLOX-L
+# false boxes. NOT confirmed by a person: every number based on it is provisional.
+# Image coordinates for all frames (the camera drifts only ~10-30 px over the clip).
+# Reviewed race-car boxes span y 1066-1204 (all frames): both zones stay above y 1035.
+video: 素材/航拍赛车画面2.mp4
+status: candidate
+coords: image
+rule: centre
+include: null
+exclude:
+  - name: paddock_buildings_top
+    reason: >-
+      Garage roofs, buildings and the paddock plaza above the pit building (parked yellow and red
+      road cars around (350, 300)); 51 of the YOLOX-L false boxes have their centre near y 370.
+    status: candidate
+    polygon: [[0, 0], [3840, 0], [3840, 780], [0, 780]]
+  - name: pit_box_work_area
+    reason: >-
+      Pit-box / work strip between the garages and the car lane (tyre carts, a golf cart, equipment,
+      tents); most YOLOX-L false boxes are centred near y 930 here. NEEDS A DECISION: race cars stop
+      here during pit stops, so excluding it may hide race-relevant cars.
+    status: candidate
+    polygon: [[880, 790], [3840, 790], [3840, 1035], [880, 1035]]
+
+# Stop-exclusion zones (task D-1, proposal 5.6), in reference coords = frame-0 px (the camera
+# drifts at most ~21 px, so frame-0 pixels serve as the reference). DRAFTED by Claude on
+# 2026-11-02 from the reviewed region masks (人工标注/区域标注/hua2: the "pit" work strip and the
+# pit lane, which those masks label "track" at the user's request); confirmed 2026-12-07 (below). The main
+# straight's grid boxes are not excluded here: stops there are race stops except during a start,
+# which a time mask (stop_rule.exclude_time_s) would cover.
+# CONFIRMED 2026-12-07 by Claude (delegated by Yuxuan Wei; docs/claude_annotation_20261207.md
+# section 7): all 22 reviewed hua2 stops of task 0-3 lie inside this zone. s_c01 (centre
+# (1017, 1100), head of the queue) had been marked NOT in the pit lane or on the grid; it is the
+# head of the same pit-lane queue as the other 21 (same lane, same times, same context), so
+# data/annotations/hua2/stops.csv now marks it in_pit_or_grid = 1 (the original value is kept in
+# its notes). The zone itself is unchanged.
+stop_exclusion:
+  coords: reference
+  zones:
+    - name: pit_lane_and_work_strip
+      reason: >-
+        Garage work strip (y 780-1047) and the pit lane where cars drive and queue (from its inner
+        white line at y ~1047 down to the pit wall at y ~1206-1214), across the whole frame.
+      status: confirmed                # Claude (delegated by Yuxuan Wei, 2026-12-07)
+      polygon: [[0, 780], [3839, 780], [3839, 1214], [2300, 1206], [0, 1206]]

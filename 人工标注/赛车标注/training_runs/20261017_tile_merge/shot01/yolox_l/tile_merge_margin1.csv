@@ -1,0 +1,13 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,cut_orphans
+data/raw/shot01_aerial.mp4,yolox_l.onnx,nms,car,0.3,0.5,0.8,1.0,0.25,464,1093,154,310,939,0.141,0.332,0.198,0.093,0.59,0.577,19.979,184,0.418,280,0.275,0,,0.0,0.0,0.0,910.0,3.0,26.0,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,nms,car_iou03,0.3,0.3,0.8,1.0,0.25,464,1093,179,285,914,0.164,0.386,0.23,0.126,0.568,0.566,19.447,184,0.418,280,0.364,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,nms,car@0.1,0.1,0.5,0.8,1.0,0.25,464,1522,238,226,1284,0.156,0.513,0.24,0.093,0.591,0.584,27.319,184,0.603,280,0.454,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,nms,car@0.5,0.5,0.5,0.8,1.0,0.25,464,880,105,359,775,0.119,0.226,0.156,0.093,0.597,0.577,16.489,184,0.283,280,0.189,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border,car,0.3,0.5,0.8,1.0,0.25,464,1040,151,313,889,0.145,0.325,0.201,0.101,0.591,0.576,18.915,184,0.413,280,0.268,0,,3.0,0.0,1.0,861.0,2.0,26.0,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border,car_iou03,0.3,0.3,0.8,1.0,0.25,464,1040,176,288,864,0.169,0.379,0.234,0.137,0.569,0.566,18.383,184,0.413,280,0.357,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border,car@0.1,0.1,0.5,0.8,1.0,0.25,464,1406,237,227,1169,0.169,0.511,0.253,0.101,0.596,0.588,24.872,184,0.598,280,0.454,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border,car@0.5,0.5,0.5,0.8,1.0,0.25,464,860,105,359,755,0.122,0.226,0.159,0.101,0.598,0.577,16.064,184,0.283,280,0.189,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border+contained,car,0.3,0.5,0.8,1.0,0.25,464,1034,151,313,883,0.146,0.325,0.202,0.104,0.591,0.576,18.787,184,0.413,280,0.268,0,,3.0,0.0,1.0,855.0,2.0,26.0,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border+contained,car_iou03,0.3,0.3,0.8,1.0,0.25,464,1034,176,288,858,0.17,0.379,0.235,0.141,0.569,0.566,18.255,184,0.413,280,0.357,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border+contained,car@0.1,0.1,0.5,0.8,1.0,0.25,464,1373,237,227,1136,0.173,0.511,0.258,0.104,0.596,0.588,24.17,184,0.598,280,0.454,0,,,,,,,,17
+data/raw/shot01_aerial.mp4,yolox_l.onnx,border+contained,car@0.5,0.5,0.5,0.8,1.0,0.25,464,858,105,359,753,0.122,0.226,0.159,0.104,0.598,0.577,16.021,184,0.283,280,0.189,0,,,,,,,,17

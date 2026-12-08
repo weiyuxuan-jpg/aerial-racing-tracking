@@ -1,0 +1,11 @@
+frame,id,draft_x,draft_y,x,y,distance_px,found,checker,time,seen_before
+240,141,1740.3,1299.6,1746.0,1300.0,5.71,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:12:39-05:00,1
+384,128,1129.1,1769.0,1126.5,1769.0,2.6,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:12:39-05:00,1
+480,164,1429.0,1845.4,1428.5,1849.0,3.63,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:12:39-05:00,1
+48,34,3187.4,1566.2,3187.5,1565.5,0.71,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+96,31,2834.0,1770.0,2833.5,1769.5,0.71,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+144,29,2918.2,1818.0,2916.5,1817.0,1.97,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+192,146,3121.2,1970.7,3121.0,1971.0,0.36,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+288,159,2107.3,1287.0,2106.5,1287.5,0.94,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+336,160,1908.2,1343.5,1908.0,1344.0,0.54,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1
+432,67,1083.1,2034.4,1085.0,2037.5,3.64,1,"Claude subagent (blind, separate context; delegated by Yuxuan Wei)",2026-12-07T20:14:08-05:00,1

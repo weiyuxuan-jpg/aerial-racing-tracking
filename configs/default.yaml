@@ -1,0 +1,630 @@
+# Default parameters. Values marked (proposal) come from the project proposal;
+# everything else is an initial guess to be tuned on development shots only.
+
+paths:
+  data: data
+  outputs: outputs
+
+video:
+  # Pilot clip: 3840x2160, 24 fps, 557 frames (23.2 s), one continuous shot, no overlays.
+  # data/raw/shot01_aerial.mp4 is a symlink to 素材/航拍赛车画面.mp4 (ASCII path for Windows teammates).
+  path: data/raw/shot01_aerial.mp4
+  shot_id: shot01
+
+registration:            # Stage A (proposal 5.3)
+  work_scale: 0.5        # run corners/KLT on a downscaled frame; rescale H to full-res coordinates
+  max_corners: 1500
+  quality_level: 0.01
+  min_distance: 8        # px at work_scale
+  grid: [8, 6]           # bucketing cells (cols, rows) so no single region dominates the fit
+  redetect: every_frame        # every_frame | when_low (carry inliers, top up below the minimum)
+  min_corners_per_frame: 1000  # when_low only: top up empty cells when fewer inliers survive
+  klt_win_size: 21
+  klt_max_level: 3
+  klt_fb_max_err_px: 1.0       # forward-backward check, px at work_scale (null = off)
+  ransac_reproj_threshold_px: 2.0   # (proposal) about 1-3 px, at work_scale
+  ransac_confidence: 0.99           # (proposal) P = 0.99
+  car_mask_dilation_px: 20
+  keyframe_interval_s: 2.0     # C2/C3: a new keyframe every N seconds
+  # Adaptive keyframes (registration/chains.py), off here: also start one as soon as the frame
+  # has zoomed (keyframe_max_zoom, e.g. 0.1 = 10 %), rotated (keyframe_max_rotation_deg) or left
+  # the keyframe's view (keyframe_min_overlap) too far; real_shots.<shot>.registration sets them.
+  direct:                # frame -> keyframe (C2/C3) and keyframe -> reference (C3) registration
+    # A fit failing these bounds is not used: the chain keeps its prediction (C2) or the keyframe
+    # stays unanchored (C3). Under motion blur the low-inlier-ratio fits they reject are biased,
+    # and chaining through them lets the bias add up from keyframe to keyframe.
+    min_overlap: 0.3                # fraction of the target covered by the warped frame
+    min_inliers: 100
+    min_inlier_ratio: 0.5
+    # 2.5 since 2026-12-07 (task A-4, real part): scripts/calibrate_real_registration.py on the
+    # reviewed landmarks of the dev shots; at 2.0 it rejected shot01's 18 s anchor (residual
+    # 2.17 px, landmark error 1.20 px) and kept no bad fit that 2.5 lets through
+    # (outputs/registration_calibration/report.md). Decided by Claude, delegated by Yuxuan Wei.
+    max_rms_px: 2.5                 # full-resolution px
+    max_correction_px: 50.0         # refinement may move the prediction at most this far (corners)
+  # Which C2 frames still count as registered (a measurement under A-1's split_on_invalid), merged
+  # over `direct`: a frame whose fit was not used keeps the prediction and stays valid unless its
+  # fit fails these looser bounds too. Chosen on dev shots only (task A-4, 2026-10-19,
+  # scripts/calibrate_direct_quality.py --screen, docs/a4_direct_calibration.md); `max_rms_px`
+  # and `min_overlap` are inherited (per-shot overrides apply to both). null = same as `direct`,
+  # as before 2026-10-19 (configs/experiments/a4_baseline.yaml reproduces earlier results).
+  direct_valid:
+    min_inliers: 0
+    min_inlier_ratio: 0.1
+    max_correction_px: 25
+  quality:               # per-frame checks of the frame-to-frame fit (proposal 5.3 step 5), reported
+    # (PairResult.valid, feasibility, prepare_video). C1 always chains its fit, whatever they say.
+    min_inliers: 100
+    min_inlier_ratio: 0.5           # (proposal) feasibility: median inlier ratio >= 0.5
+    max_rms_px: 2.0                 # full-resolution px
+    max_scale_change: 0.05          # |scale - 1| between consecutive frames
+    max_rotation_deg: 2.0           # between consecutive frames
+  # Which C1 frames still count as registered (a measurement under A-1's split_on_invalid), merged
+  # over `quality`. A split cannot take a step's error out of the chain; under noise the 0.5 ratio
+  # split 30 % of the RQ3 stress dev frames, cost speed accuracy and excluded stops, and left the
+  # position error of every measured frame unchanged. Chosen on dev shots only (task A-5,
+  # 2026-10-19, scripts/calibrate_c1_quality.py, docs/a5_c1_quality.md); the other bounds are
+  # inherited (synthetic data never trips them). null = same as `quality`, as before 2026-10-19
+  # (configs/experiments/a5_baseline.yaml reproduces earlier results).
+  quality_valid:
+    min_inlier_ratio: 0.35
+
+feasibility:             # scripts/feasibility_check.py (proposal 6.1 b)
+  drift_check_interval_s: 1.0       # SIFT direct-to-reference check every N seconds
+  video_width: 1920                 # 2x2 overlay video; each panel is half this width
+  grid_spacing_px: 240              # reference-grid spacing, full-resolution px
+
+rq1:                     # scripts/compare_registration.py: C0-C3 drift on real footage
+  eval_interval_s: 0.5              # score every N seconds against independent SIFT matches
+  sift_match_threshold_px: 6.0      # loose RANSAC gate (work_scale px) that drops cars/mismatches
+  video_width: 1920
+
+reference:               # Stage B (proposal 5.4)
+  # The point of the tracked box that M-auto measures (aerialrace.reference.ground_point) in
+  # Stage C, RQ3, RQ4 and the real pipeline: box_center (core) | bottom_center (the proposal's
+  # comparison) | lower_centre; British spellings work too. tyre_centroid is the annotated
+  # reference g* (M-GT on keyframes with all four tyre points): no box gives it, so M-auto stops
+  # with an error. A change moves every M-auto trajectory: re-tune Stage C (stage_c_tracking.py)
+  # so the tuning.json that real shots reuse matches. The tracker, its monitor and re-acquisition
+  # keep the box centre; the road test has its own offtrack.ground_point.
+  # Kept 2026-12-07 (task B-2, real part; Claude, delegated by Yuxuan Wei): against the reviewed
+  # tyre centroids (outputs/rq2_real/<entry>/proxy_offsets.csv) the median offset is box_center
+  # 0.197 / lower_centre 0.182 / bottom_center 0.242 car sizes on shot01 (7 keyframes, tyres
+  # placed from the box: a consistency check only) and 0.129 / 0.124 / 0.295 on hua3 (2
+  # keyframes, independent near side). box_center and lower_centre are within 0.015 car sizes;
+  # too little independent evidence to move every trajectory, so box_center stays.
+  ground_point: box_center
+
+tracking:                # Stage C (proposal 5.5)
+  tracker: CSRT                     # (proposal) manual init + CSRT
+  # Stand-in for manual re-initialisation when ground truth is available: re-init from the true
+  # box when CSRT reports failure, its centre is off by more than this fraction of the box size,
+  # or its overlap with the true box falls below reinit_min_iou (a reviewer would see it is off).
+  reinit_max_centre_error_frac: 0.5
+  reinit_min_iou: 0.3
+  # Nobody can redraw the box of a hidden car: no re-init while more than half of its body is
+  # under an occluder (or it is not fully inside the frame); CSRT's own output is used meanwhile.
+  reinit_min_visible_fraction: 0.5
+  kalman:                # constant velocity, state [x, y, vx, vy] in reference px (px_ref)
+    # white-acceleration intensity q (px_ref^2/s^3), tuned per condition on the development shot
+    # by minimising the filtered speed error; R comes from the tracker's jitter on that shot
+    q_grid: [100, 300, 1000, 3000, 10000, 30000, 100000, 300000, 1000000]
+    r_gt_px: 0.5                    # measurement std when the true ground point is the measurement
+    gate_chi2: 9.21                 # (proposal) Mahalanobis gate, chi-square 2 dof at 99 %
+    max_consecutive_rejects: 3      # then restart the filter at the measurement (new segment)
+    max_gap_s: 1.0                  # longer gaps split the trajectory instead of predicting across
+    init_speed_std_px_s: 300
+    # (proposal 5.3 step 5) A frame whose registration fails registration.quality_valid (C1) or
+    # registration.direct_valid (C2; C3 also needs an anchored keyframe) gives that condition no
+    # measurement, and the trajectory is split there instead of bridged by a wrong transform.
+    # false = map and bridge every frame, as before 2026-10-18 (reproduces earlier results).
+    # Back end only: cached front ends stay valid. The local reference (real.local) is not
+    # affected; it has its own step check (min_step_inlier_ratio).
+    split_on_invalid: true
+
+stage_c:                 # scripts/stage_c_tracking.py on synthetic shots (RQ2)
+  dev: data/synthetic/follow_car_dev   # tuning only (q per condition, R)
+  # reported results (task C-5): follow_car and four more realisations of it (other camera
+  # vibration and sensor noise, same car and stops), from
+  # python scripts/make_synthetic.py --scenario follow_car --seeds 1 2 3 4
+  test:
+    - data/synthetic/follow_car
+    - data/synthetic/follow_car_s1
+    - data/synthetic/follow_car_s2
+    - data/synthetic/follow_car_s3
+    - data/synthetic/follow_car_s4
+  registration: {work_scale: 1.0}      # 1080p frames
+  world_px_per_m: 10                   # synthetic world scale: errors in metres, speeds in m/s
+
+stop_rule:               # Stage D (proposal 5.6)
+  alpha: 0.1             # (proposal) v(tau) <= alpha * v_ref(t)
+  beta: 0.3              # (proposal) v_ref(t) >= beta * v_shot
+  dwell_s: 1.0           # (proposal) T_d
+  ref_window_s: [3.0, 1.0]   # (proposal) v_ref = median speed over [t-3 s, t-1 s]
+  min_valid_fraction: 0.8    # (proposal) registration + observation valid in >= 80% of window
+  merge_gap_s: 2.0           # (proposal) merge candidates closer than 2 s
+  exclude_time_s: []         # (proposal) start / formation phases, [[t0, t1], ...]; pit-lane masks: TODO
+
+evaluation:              # proposal 7.2
+  event_iou_threshold: 0.3   # (proposal) temporal IoU for one-to-one matching
+
+synthetic:               # scripts/synthetic_drift.py (proposal 6.2): RQ1 against exact ground truth
+  # Planar world = this image. Default: frame 0 of the pilot clip (3840x2160); any track image or
+  # licensed orthophoto works via {image: path}. Derived sequences inherit the source's licence.
+  background: {video: data/raw/shot01_aerial.mp4, frame: 0}
+  frame_size: [1920, 1080]
+  fps: 24
+  # make_synthetic.py --seeds: realisation k of a scenario renders with its seed + k * seed_stride
+  # into data/synthetic/<scenario>_s<k> (the same stride as rq4.seed_stride)
+  seed_stride: 1000
+  registration: {work_scale: 1.0}   # overrides for 1080p frames (same processing size as the pilot)
+  eval_interval_s: 1.0              # SIFT proxy check: is the real-data score close to the truth?
+  # Centre line of the infield road on the default background (world px), traced by hand:
+  # top road -> hairpin -> S-bends -> left loop -> bottom straight, ~4400 px. Redraw it if the
+  # background changes. About 10 world px per metre (a 4.6 m car is ~46 px long).
+  track_centre_line: [[1650, 360], [1800, 395], [1930, 440], [2030, 490], [2095, 570],
+                      [2090, 660], [2030, 750], [1900, 820], [1720, 845], [1560, 870],
+                      [1440, 920], [1330, 1010], [1220, 1150], [1140, 1300], [1110, 1430],
+                      [1130, 1560], [1200, 1680], [1320, 1760], [1480, 1780], [1700, 1700],
+                      [2000, 1640], [2300, 1580], [2600, 1520], [2900, 1485], [3300, 1452]]
+  scenarios:             # rates are constant within a segment; jitter is smoothed random vibration
+    steady_follow:       # close to the pilot clip: slow pan and rotation
+      start: {centre: [1300, 800]}
+      segments:
+        - {duration_s: 30, pan_px_s: [30, 10], rot_deg_s: 0.3, zoom_per_s: -0.001}
+      jitter: {pos_px: 0.5, rot_deg: 0.01, zoom: 0.0003, smooth_frames: 4}
+      noise_sigma: 2.0
+      seed: 1
+    pan_zoom:            # zoom in and out, rotation, changing perspective (tilt)
+      start: {centre: [1500, 900]}
+      segments:
+        - {duration_s: 10, pan_px_s: [60, 0], zoom_per_s: 0.02, rot_deg_s: 0.5, tilt_per_s: [0.004, 0]}
+        - {duration_s: 10, pan_px_s: [0, 30], rot_deg_s: -0.5, tilt_per_s: [0, 0.003]}
+        - {duration_s: 10, pan_px_s: [-60, -30], zoom_per_s: -0.02, tilt_per_s: [-0.004, -0.003]}
+      jitter: {pos_px: 1.0, rot_deg: 0.02, zoom: 0.0005, smooth_frames: 4}
+      noise_sigma: 2.0
+      seed: 2
+    fast_pan_blur:       # fast loop that leaves frame 0's view, motion blur, stronger vibration
+      start: {centre: [1100, 650]}
+      segments:
+        - {duration_s: 7.5, pan_px_s: [200, 0], rot_deg_s: 0.2}
+        - {duration_s: 7.5, pan_px_s: [0, 100]}
+        - {duration_s: 7.5, pan_px_s: [-200, 0], rot_deg_s: -0.2}
+        - {duration_s: 7.5, pan_px_s: [0, -100]}
+      jitter: {pos_px: 2.0, rot_deg: 0.03, zoom: 0.0005, smooth_frames: 2}
+      blur_samples: 5    # average 5 sub-frame warps over the exposure
+      exposure: 0.5      # fraction of the frame interval
+      noise_sigma: 3.0
+      seed: 3
+    follow_car:          # follow shot of one car: hairpin braking (not a stop) and two stops
+      start: {zoom: 1.6}
+      follow: {lag_s: 0.3, smoothing_s: 0.5}   # camera centre trails the car (H1: it stops too)
+      segments:          # pan is ignored while following; zoom/rotation/tilt still apply
+        - {duration_s: 30, rot_deg_s: 0.1}
+      jitter: {pos_px: 1.0, rot_deg: 0.02, zoom: 0.0005, smooth_frames: 3}
+      car:
+        speed_profile:   # [t (s), speed (world px/s)], linear in between
+          - [0, 120]
+          - [2.5, 80]    # hairpin: heavy braking, never close to stopped
+          - [4, 80]
+          - [6, 180]
+          - [9, 180]
+          - [10.5, 0]    # stop 1: stationary 10.5-14.5 s
+          - [14.5, 0]
+          - [16, 180]
+          - [19, 200]
+          - [21, 200]
+          - [22, 0]      # stop 2: stationary 22-24.5 s, harder braking
+          - [24.5, 0]
+          - [26, 200]
+          - [30, 200]
+        size_px: [46, 20]          # length, width (world px)
+        colour: "#d62828"
+        body_offset_px: [0, -5]    # body drawn off its footprint: height in an oblique view
+        shadow_offset_px: [4, 3]
+      blur_samples: 3
+      exposure: 0.5
+      noise_sigma: 2.0
+      seed: 4
+    follow_car_dev:      # development shot for tuning Stage C/D: different timing, stops, seed
+      start: {zoom: 1.5}
+      follow: {lag_s: 0.25, smoothing_s: 0.4}
+      segments:
+        - {duration_s: 30, rot_deg_s: -0.1}
+      jitter: {pos_px: 1.2, rot_deg: 0.02, zoom: 0.0005, smooth_frames: 3}
+      car:
+        start_s_px: 600
+        speed_profile:
+          - [0, 160]
+          - [4, 200]
+          - [6, 0]       # stop: stationary 6-9 s
+          - [9, 0]
+          - [10.5, 180]
+          - [14, 180]
+          - [15, 60]     # slow section, not a stop
+          - [17, 60]
+          - [19, 200]
+          - [21, 200]
+          - [22, 0]      # stop: stationary 22-24 s
+          - [24, 0]
+          - [25.5, 190]
+          - [30, 190]
+        colour: "#e85d04"
+      blur_samples: 3
+      exposure: 0.5
+      noise_sigma: 2.0
+      seed: 5
+    # Harder follow shots (RQ4). ``base`` copies another scenario (top-level keys here replace
+    # its keys); ``difficulty`` applies the knobs of aerialrace.synthetic.difficulty on top.
+    follow_car_occluded:   # under a bridge for 1.5 s, then through a tree shadow for 2 s
+      base: follow_car
+      occluders:           # the target's ground point is under the band during time_s
+        - {kind: bridge, time_s: [6.0, 7.5], half_width_px: 90}
+        - {kind: shadow, time_s: [16.0, 18.0], half_width_px: 90, strength: 0.55}
+    follow_car_rival:      # a teammate in the same livery catches up and passes 3 m to the side
+      base: follow_car
+      rivals:              # gap (world px) ahead of the target, smoothstep between keyframes
+        - {lateral_px: 30, gap_px: [[3, -1500], [13, -200], [23, 200], [33, 1500]]}
+    follow_car_rough:      # noisier, blurrier and shakier, zooming in and out
+      base: follow_car
+      difficulty: {noise_sigma: 8, blur_px: 16, jitter_scale: 4, zoom_rate: 0.1}
+
+rq4:                     # scripts/rq4_sweep.py: when does the pipeline fail? (proposal RQ4)
+  # One difficulty factor at a time on top of the Stage C shots; all other settings stay
+  # nominal. Frames are rendered in memory (lossless, no H.264), and Kalman q / R are tuned once
+  # on the nominal dev shot, i.e. the pipeline is tuned on easy footage and deployed on harder.
+  shots:                 # occlusion / rival placed where the target drives at constant speed
+    test: {scenario: follow_car, seeds: [0, 1], occlusion_start_s: 6.0, rival_pass_s: 18.0}
+    dev: {scenario: follow_car_dev, seeds: [0], occlusion_start_s: 10.5, rival_pass_s: 14.0}
+  seed_stride: 1000      # seed k renders with the scenario's seed + k * seed_stride
+  factors:               # levels in increasing difficulty; null = the base scenario's own value
+    noise_sigma: [2, 6, 12, 20, 32]          # sensor noise std, 8-bit grey levels
+    blur_px: [null, 12, 24, 40, 64]          # blur length at the peak image speed (base ~6.5 px)
+    zoom_rate: [0, 0.05, 0.1, 0.2, 0.4]      # d ln(zoom)/dt, zoom in / out every 2.5 s
+    jitter_scale: [1, 4, 10, 20, 40]         # x the base jitter (1 px, 0.02 deg, 0.05 % zoom)
+    rotation_deg_s: [null, 3, 6, 12, 24]     # camera roll rate (orbit); base 0.1 deg/s
+    occlusion_s: [0, 0.5, 1.0, 2.0, 3.0]     # seconds the target is under a bridge
+    rival_offset_m: [null, 6, 4, 3, 2.4]     # lateral distance of a passing twin (car 2 m wide)
+  workers: 8             # parallel shots (each renders + runs the front end, ~1-2 min)
+  # A stage "breaks" at the first level whose value crosses its threshold (test shots, M-auto
+  # unless stated, RTS-smoothed, pooled over seeds). Nominal follow_car: ~6 re-inits/min,
+  # 0.43 m / 0.3 m/s (C2), M-GT C2 0.02 m, 4/4 stops with no false alarm.
+  break_thresholds:
+    reinits_per_min: 12          # Stage C tracker: twice the nominal intervention rate
+    reg_pos_rmse_m: 0.25         # Stage A: M-GT position error (registration only)
+    pos_rmse_m: 1.0              # Stage C: M-auto position error
+    speed_rmse_ms: 1.0           # Stage C: M-auto speed error
+    f1: 0.8                      # Stage D: below this
+  failure_labels:        # per-frame failures for the "do quality signals predict it?" check
+    reg_step_px: 0.5             # frame-to-frame fit: corner error of H_{t-1<-t} (nominal ~0.02)
+    reg_corner_px: 10.0          # C2's H_{0<-t} vs. the true one, frame corners (nominal p95 2.6)
+    track_iou: 0.3               # tracker: CSRT box IoU with the true box, before any re-init
+    pos_err_m: 1.5               # trajectory: filtered (causal) M-auto position error
+  stop_rule_grid:        # optional: re-tune the stop rule on the dev shots of all levels only
+    alpha: [0.05, 0.1, 0.15, 0.2, 0.3]
+    beta: [0.2, 0.3, 0.5]
+    dwell_s: [0.5, 1.0, 1.5]
+
+failures:                # tasks E-2 / E-3 on real keyframes: failure labels in car sizes (sqrt(w h) of
+                         # the initial box), so they hold at any resolution and zoom
+  reg_car_sizes: 0.1      # registration failed: C2 landmark transfer error above this
+  pos_car_sizes: 0.4      # trajectory failed: M-auto C2 smoothed error vs the tyre centroid
+  ground_point_car_sizes: 0.3   # the proxy (reference.ground_point) this far from the tyre centroid
+
+rq3_real:                # scripts/rq3_real.py: real stop candidates vs the reviewed stops (D-5)
+  min_stops: 10           # (proposal 6.1) test-shot stops a stratum needs for P / R / F1
+  report_kart_metrics: false   # decided 2026-12-07 (Claude, delegated by Yuxuan Wei): no real P / R / F1 for karts (0 scored kart stops; one shot, no kart dev shot)
+
+rq3:                     # scripts/rq3_synthetic.py: stop candidates on harder synthetic stops (D-4)
+  # Random follow shots (aerialrace.synthetic.stop_events): 1-2 real stops (stationary 1-5 s)
+  # and 1-2 look-alikes (a stop too brief to count, a slow corner, a crawl just above alpha) per
+  # 30 s shot, in four families. Kalman q / R and the stop rule are tuned on dev seeds only.
+  base_scenario: follow_car
+  families: [plain, occluded, camera, edge]
+  test_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  dev_seeds: [100, 101, 102, 103]
+  definition_dwell_s: 1.0        # (proposal 5.6) a ground-truth stop is slow for at least T_d
+  workers: 8
+  bootstrap: 2000                # resamples of whole test shots for the F1 interval
+  stress:                        # --stress: on every shot, below the levels where RQ4 saw C2 break
+    noise_sigma: 12
+    blur_px: 24
+    jitter_scale: 10
+
+direct_calibration:      # scripts/calibrate_direct_quality.py: registration.direct bounds (A-4)
+  # Dev shots only: the RQ4 dev shot at every level of every factor, the RQ3 dev seeds (nominal
+  # and rq3.stress). Each frame -> keyframe fit is recorded once with permissive bounds; a fit is
+  # bad when its corner error vs. the true H_{k<-t} exceeds bad_fit_px (about the RQ4 break
+  # threshold reg_pos_rmse_m 0.25 m = 2.5 px). Chosen: the grid point that flags the most bad
+  # fits while flagging at most max_false_flag of the good ones (ties: nearest current bounds).
+  # --screen: every such choice (labels label_sweep_px x screen.budgets) and the current bounds
+  # go through the back end of the cached dev front ends with A-1's split (validity recomputed
+  # from the cached signals); the bounds with the best dev stop F1 win, stops excluded for too
+  # few valid frames counting as misses (ties: fewer flagged frames, then nearest current).
+  dev_sets: [rq4, rq3, rq3_stress]
+  bad_fit_px: 2.0
+  max_false_flag: 0.01
+  label_sweep_px: [2, 5, 10, 20]
+  grid:
+    min_overlap: [0.3]           # not in cached front ends (kept for --screen); AUC only 0.67
+    min_inliers: [0, 50, 100, 200, 400]
+    min_inlier_ratio: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6]
+    max_rms_px: [1.0, 1.25, 1.5, 2.0, 3.0, null]
+    max_correction_px: [10, 25, 50, 100, null]
+  workers: 8
+  screen:
+    budgets: [0.01, 0.02]
+    front_ends:                  # Stage C front ends cached with the bounds before A-4
+      rq3: outputs/rq3/shots
+      rq3_stress: outputs/rq3_stress/shots
+      rq4: outputs/rq4/shots
+
+c1_calibration:          # scripts/calibrate_c1_quality.py: which C1 frames count as registered (A-5)
+  # Dev front ends cached with the A-4 default (outputs/a4_direct/final, dev_* shots only). C1's
+  # validity is recomputed from their signals for each min_inlier_ratio in ``grid`` (the other
+  # registration.quality bounds as they are) and screened through the back end with A-1's split.
+  # Chosen: the best dev stop F1 (M-auto, C1 smoothed, excluded stops = misses) among the values
+  # whose M-GT position / speed error on the commonly measured frames stays within
+  # max_regression of the current bounds in every set; ties: fewer invalid frames, then nearest.
+  front_ends:
+    rq4: outputs/a4_direct/final/rq4/shots
+    rq3: outputs/a4_direct/final/rq3/shots
+    rq3_stress: outputs/a4_direct/final/rq3_stress/shots
+  bad_step_px: [0.5, 1.0, 2.0]   # per-frame AUC labels; 0.5 = rq4.failure_labels.reg_step_px
+  grid:
+    min_inlier_ratio: [0.5, 0.45, 0.4, 0.35, 0.3, 0.2, 0.1, 0.0]
+  max_regression: 0.02
+  workers: 8
+
+offtrack:               # road-departure candidates (events/offtrack_rule.py, pipeline/offtrack.py)
+  # The road is annotated on keyframes and mapped into each frame through a short C1 chain; the
+  # tracked ground point is tested against it in that frame. Distances in car sizes = sqrt(w h)
+  # of the tracked box (~2.7 m for a WRC car), so one tolerance works at any zoom.
+  ground_point: lower_centre     # box_centre | lower_centre (y + 0.55 h) | bottom_centre
+  tol_out: 0.15                  # enter: ground point this far outside the road edge (~0.4 m)
+  tol_back: 0.15                 # leave: this far back inside the road (hysteresis band 0.3)
+  min_out_s: 0.2                 # outside at least this long to raise a candidate
+  min_back_s: 0.4                # back on the road at least this long to end it
+  min_valid_fraction: 0.8        # of the frames in the onset window
+  merge_gap_s: 0.0
+  max_chain_frames: 120          # keyframe -> frame mapping through at most this many C1 steps
+  min_step_inlier_ratio: 0.5     # a C1 step counts as sound above this RANSAC inlier ratio
+  min_chain_quality: 0.7         # share of sound steps needed between keyframe and frame
+  event_iou_threshold: 0.3       # matching candidates to annotated events (as for stops)
+
+real:                    # scripts/run_real_shot.py: whole pipeline on real footage, no ground truth
+  # Units (task B-4, proposal 5.4): no shot has a metric calibration (>= 4 verifiable points,
+  # checked on held-out distances), so reports and plots give px_ref/s and car sizes/s only.
+  # true: also rough km/h from approx_px_per_m / car_size_m, labelled "uncalibrated".
+  uncalibrated_kmh: false
+  # 4K input: registration at registration.work_scale (0.5), CSRT on the full-resolution frame
+  # (cars are ~55x24 px at 4K and many look alike). The dilated target box is masked out of
+  # Stage A.
+  kalman:
+    # q (per condition, M-auto) and R come from Stage C tuning on the synthetic dev shot and are
+    # rescaled by k^2, k = car length here / car length there, so the filter keeps the same
+    # acceleration intensity and the same jitter relative to the car (synthetic dev car: 46 world
+    # px x zoom 1.5 = 69 px_ref). One scale per video, not per box: a car heading down the image
+    # looks shorter (oblique view), so ``car_length_px`` is measured heading across; a shot entry
+    # may override it.
+    tuning: outputs/stage_c/tuning.json
+    synthetic_car_length_px: 69
+    car_length_px: 56            # shot01 4K: car heading across at frame 0 (incl. ~10 px blur)
+    # C0's tuned q sits at the top of q_grid: in a synthetic follow shot C0 tracks the camera, not
+    # the car. Here the camera barely moves, so C0 gets C2's q and differs from C1-C3 only by
+    # registration.
+    q_from: {C0: C2}
+    # Real-data parameters, in car sizes (sqrt(w h) of the target box), converted with each
+    # shot's initial box: R from repeated annotations (task C-2, scripts/annotation_jitter.py
+    # --estimate writes the file) and q per condition tuned on real development shots (task C-3,
+    # scripts/tune_real_kalman.py). null = the synthetic tuning above, scaled by the car length.
+    # Decided 2026-12-07 (Claude, delegated by Yuxuan Wei; docs/claude_annotation_20261207.md
+    # section 15): both stay null. With the reviewed tyre points of shot01 and hua3
+    # (tune_real_kalman.py --criterion speed; bend_race has none), the C-2 R scores worse than
+    # the current R at its best q (speed RMS C2 / C3 2.63 / 2.52 vs 2.30 / 2.21). For the current R
+    # the speed optimum q = 0.1 car sizes^2/s^3 is ~10% below the current q (~15 / 5) on a flat
+    # curve (0.3-30); it means ~1.5 m/s^2 of acceleration sigma, far below race-car braking, and
+    # the 2 s mean-speed criterion on two dev shots without braking cannot see that, so the
+    # synthetic tuning is kept.
+    r_from_annotation: null      # e.g. configs/real_kalman_r.yaml
+    tuned: null                  # e.g. configs/real_kalman_tuned.yaml
+  tracker:               # CSRT guided by the background's motion H_{t<-t-1} (tracking/guided.py)
+    # Off by default: measured with scripts/eval_reinit.py (docs/reinit_findings.md), rescaling
+    # saved no intervention. On solberg_crash the background's zoom mispredicts the car's size
+    # (the car drives towards the camera through an oblique view); on the RQ4 zoom shots CSRT
+    # copes alone. The refinement cost 2 extra re-inits on RQ4 shots, coasting 1 on solberg_crash.
+    rescale: false               # restart CSRT on a box rescaled by the background's zoom
+    zoom: max_sv                 # larger singular value of the local Jacobian: the area (sqrt det)
+                                 # also shrinks with foreshortening, which the car (3-D) does not
+                                 # (solberg_crash 30-130: area 0.25x, max_sv 0.77x, car ~1x)
+    max_scale_change: 0.15       # restart once the zoom since CSRT's last start exceeds this
+    max_rotation_deg: null       # (or once the roll exceeds this)
+    refine_scale: false          # restart size = best template match between CSRT's and the zoom's
+    scale_margin: 1.25
+    min_match_ncc: 0.4
+    coast_restart_frames: null   # restart CSRT on the coasted box after N failures
+    fill_overlays: true          # paint overlay_boxes flat in CSRT's input
+  monitor:               # suspicious tracker events; without ground truth nothing re-inits itself
+    # Motion in local coordinates (box centres carried by H_{t<-t-1}), distances in car sizes:
+    # sqrt(w h) of the (re-)init box times the background zoom at the box since then.
+    zoom: max_sv                 # that zoom: larger singular value (the area shrinks too fast on
+                                 # oblique views, see real.tracker.zoom)
+    border_margin_px: 3          # box this close to the frame edge = the car is leaving the view
+    lost_after_s: 0.5            # CSRT failing this long = lost (measurements stop until a re-init)
+    max_size_ratio: 1.5          # box width / height vs. the zoom-predicted size, either way
+    jump_window_s: 0.25          # constant-velocity fit over this window predicts the next position
+    max_jump: 0.5                # car sizes off that prediction (shot01 on the car: median 0.05,
+                                 # max 0.21; ~18 px there, the old 20 px_ref)
+    max_appearance_dist: 0.65    # Bhattacharyya distance of the box colour histogram vs. the init
+    # Lock-on (hard: the car is lost until a re-init). The box moves with the background although
+    # the car was moving: median speed against the background over parked_window_s below
+    # parked_ratio x the median over the moving_window_s before, a drop faster than max_decel.
+    # solberg_crash: 3-18 car sizes/s on the car, < 1.2 once parked; drops of 12 / 25 / 49 car
+    # sizes/s^2 at its lock-ons, against <= 6.8 on a synthetic car braking at 2 g into a stop.
+    moving_speed: 1.5            # car sizes/s: the car was moving (null = no parked check)
+    moving_window_s: 0.5
+    parked_window_s: 0.2
+    parked_ratio: 0.25
+    max_decel: 9.0               # car sizes/s^2 (~2.7 g for a 3 m box)
+    # Occlusion (hard): colours vs. the recent appearance (average over recent_tau_s of unflagged
+    # frames) beyond max_recent_dist for occluded_hold_s. solberg_crash: <= 0.57 on the car,
+    # 0.84 on the foliage that hides it.
+    max_recent_dist: 0.6         # null = no occluded check
+    recent_tau_s: 1.0
+    occluded_hold_s: 0.12
+    max_overlay_overlap: 0.3     # box share on a static overlay box (hard); null = no check
+  reacquire:             # after a hard loss, find the car again without a reviewer (tracking/reacquire.py)
+    # Candidates: the last good patch (template) near where the background's motion and the car's
+    # last velocity carry it, and blobs that move against the background (motion-compensated
+    # frame differencing). Each gets a CSRT probe; it resumes the track once it has moved like a
+    # car for confirm_frames frames. Every resume is counted (front end: reacquired).
+    enabled: true
+    after: [csrt_fail, parked, occluded, on_overlay, hidden]   # not at_border: the car left the view
+    sources: [template, motion]
+    max_lost_s: 4.0              # search this long after the last good frame
+    work_width: 960              # differencing / matching resolution (frame width, px)
+    radius: 2.0                  # car sizes around the carried prior, at the loss ...
+    radius_growth: 12.0          # ... plus this many per second lost (motion candidates)
+    template_radius_growth: 4.0  # template matches: the car looks as before, so it is not far
+    min_template_ncc: 0.6
+    diff_gap: 3                  # frames: frame t against t-3 and t-6, warped into frame t
+    min_size: 0.85               # candidate size vs the car size carried by the background's zoom
+                                 # (solberg_crash: the car comes back 1-2x that size). A box on
+                                 # the visible part of a car reads speeds too high: at < ~0.76 the
+                                 # synthetic 2 g stop (6.8 car sizes/s^2) passes monitor.max_decel
+    max_size: 3.5
+    max_probes: 5
+    confirm_frames: 4            # the probe's boxes since its start become measurements
+    min_speed: 1.5               # car sizes/s against the background (= monitor.moving_speed):
+                                 # static scenery moves with the background (solberg: <= 0.7)
+    min_foreground: 0.2          # box share whose colours are more typical of the car (its
+                                 # recent appearance) than of a ring around the box: vegetation
+                                 # hiding the car looks like the vegetation around it
+    relearn_s: 1.0               # a resumed track's colours replace the car's only after this
+  stop_guard:            # is a stop candidate a stopped car or a tracker parked on static scenery?
+    # The box inside the candidate is compared with the empty scene: the per-pixel median of the
+    # same place (via C2) in frames outside the candidate. One earlier frame is not enough: in a
+    # race another car is often in that spot.
+    sample_s: 0.5                # frames on this grid
+    margin_s: 1.0                # background frames at least this far outside the candidate
+    check_frames: 5              # grid frames inside the candidate that are checked (median NCC)
+    min_background_ncc: 0.8      # NCC with the empty scene above this = nothing is in the box
+  # km/h read-outs only: ~56 px car length heading across / 4.6 m (Porsche 911 Cup). The view is
+  # oblique: heading down the image a car looks ~0.7-0.8x as long, so speeds there read low; +-25 %.
+  approx_px_per_m: 12.2
+  review_video_width: 1920
+  local:                 # back end with each frame as its own reference (reference/local.py), for
+    # zooming, panning shots on which the chain into frame 0 degenerates. Per shot: ``reference:
+    # local`` makes it the core result (default frame0); it is computed for every shot (local/).
+    # Velocity from consecutive frames through the frame-to-frame fit, in car sizes / s (car
+    # size = sqrt(w h) of the box, ~sqrt(length x width) when the car heads along an image axis).
+    min_step_inlier_ratio: 0.5     # a frame-to-frame step is sound above this RANSAC inlier ratio
+    restart_at_reinit: true        # a reviewer box corrects the tracker's drift: not motion
+    # Kalman q / R from Stage C tuning divided by the synthetic dev car's size^2: 46 x 20 world px
+    # x zoom 1.5 = 69 x 30 px, sqrt = 45.5 px (the same relative jitter and acceleration as in
+    # frame-0 mode). init_speed_std_px_s / 45.5 = 6.6 car sizes / s.
+    synthetic_car_size_px: 45.5
+    init_speed_std_cs_s: 6.6
+    car_size_m: 2.9              # m/s read-outs: 4.6 x 1.85 m Porsche 911 Cup (shot may override)
+    size:                        # car-size track: Kalman + RTS on log size (reference/local.py)
+      zoom_std: 0.01             # per frame: error of the registration's zoom at the car
+      bias_std: 0.02             # prior of a zoom bias per frame (solberg_crash 40-148: ~ -1 %)
+      bias_drift_std: 0.0005     # how fast that bias may change, per frame
+      # A tracker that rescales its own box by the registration's zoom shares that bias: then
+      # its boxes are not independent sizes, raise box_std (the reviewer's boxes still anchor).
+      box_std: 0.25              # tracker box: lags a fast zoom, changes with the car's heading
+      reinit_box_std: 0.05       # reviewer's (re-)init box: right at its frame
+      gap_std: 0.5               # frame without a sound registration step: size unknown
+    background_max_chain_frames: 120   # stop guard: empty-scene frames at most this far (C1 chain)
+
+real_shots:              # one entry per run: a shot (video) and one target car in it
+  # Per-shot overrides of the global settings: registration, car_length_px, approx_px_per_m,
+  # reference, car_size_m, and (task C-6) monitor / reacquire, with the keys of real.monitor /
+  # real.reacquire (an unknown key is an error); run_real_shot.py and eval_reinit.py apply them.
+  shot01:                # trailing white/red car on the top straight, visible 0-14.4 s
+    video: data/raw/shot01_aerial.mp4
+    init_frame: 0
+    init_box: [112, 106, 56, 24]   # x, y, w, h at full resolution (scripts/pick_box.py)
+    reinit_boxes: {}               # {frame: [x, y, w, h]}: reviewer corrections, each one counted
+    end_frame: null                # last frame to process (null = end of the video)
+  shot01_pack:           # stress target: white car in the bunched pack at turn 1 (18 s), half a car
+    video: data/raw/shot01_aerial.mp4   # length from an orange car, next to a white kerb, then in
+    init_frame: 432                     # a train of look-alike cars down the chute until the end
+    init_box: [1158, 87, 46, 33]
+    reinit_boxes: {}
+    end_frame: null
+  shot01_green_pair:     # stress target: leading car of two same-livery green cars ~1 car length
+    video: data/raw/shot01_aerial.mp4   # apart down the chute (20-23 s), cars ahead and behind
+    init_frame: 480
+    init_box: [1268, 162, 29, 38]
+    reinit_boxes: {}
+    end_frame: null
+  solberg_crash:         # WRC broadcast clip (screen recording, licensed: user 2026-10-18): a rally car leaves the
+    # road in a vineyard bend lined with spectators. Analysis copy from scripts/make_analysis_copy.py:
+    # paused stretches and repeated captures removed, re-timed at the source's 25 fps (checked
+    # against the player's time label), player chrome cropped. Map frames back to the recording
+    # with data/raw/solberg_crash_frames.csv. Original 4.5 s = frame 11; original 11.5-15 s = 114-194.
+    video: data/raw/solberg_crash.mp4
+    init_frame: 11                 # car on the road, heading up-right (original ~4.5 s)
+    init_box: [1568, 888, 176, 114]
+    reinit_boxes: {20: [1697, 856, 100, 75], 40: [1925, 835, 65, 50], 148: [1266, 726, 58, 33], 160: [1100, 752, 115, 55], 208: [1290, 945, 390, 205], 240: [2230, 1050, 200, 260], 256: [1825, 905, 220, 260], 272: [1740, 1000, 370, 300], 290: [1050, 880, 350, 320]}
+    end_frame: null
+    overlay_boxes: [[100, 105, 470, 160], [535, 1440, 260, 100]]   # RTBF and WRC logos
+    hidden_spans: [[165, 207], [259, 268]]   # reviewer: car behind vegetation / under foliage
+    car_length_px: 150             # heading across at frame 11, blur excluded
+    approx_px_per_m: 37            # km/h read-outs only: ~150 px / 4.1 m WRC car at frame-0 zoom
+    # The camera zooms 2.4x in 2 s and orbits ~1 deg/frame: the chain into frame 0 degenerates, so
+    # speeds and stops are measured frame to frame (real.local). frame0 results stay for comparison.
+    reference: local
+    car_size_m: 2.7                # sqrt(3.95 x 1.82 m), Citroen DS3 WRC
+    events: 人工标注/专项事件标注/solberg_crash/events.csv   # draft annotation, shaded in the comparison
+    registration:                  # per-shot overrides of the registration block
+      # A 2 s keyframe interval spans a 2.4x zoom here and C2's links fail; a new keyframe at 10 %
+      # zoom, 5 deg rotation or 80 % overlap keeps each link short.
+      keyframe_max_zoom: 0.1
+      keyframe_max_rotation_deg: 5
+      keyframe_min_overlap: 0.8
+      direct: {max_rms_px: 3.0}    # this broadcast's residual floor: frame-to-frame RMS 1.5-2.3 px
+  hua3:                # target chosen by Claude from draft_target_cars.py (2026-12-07); confirmed by Claude (delegated by Yuxuan Wei, 2026-12-07) with the reviewed target boxes
+    video: data/raw/hua3.mp4
+    init_frame: 0
+    init_box: [1643, 1188, 86, 34]   # candidate 1 of draft_target_cars.py (seen driving 11.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 86     # the box's longer side at init_frame
+    approx_px_per_m: null
+  bend_race:                # target chosen by Claude from draft_target_cars.py (2026-12-07); confirmed by Claude (delegated by Yuxuan Wei, 2026-12-07) with the reviewed target boxes
+    video: data/raw/bend_race.mp4
+    init_frame: 0
+    init_box: [2383, 30, 78, 59]   # candidate 1 of draft_target_cars.py (seen driving 3.5 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 78     # the box's longer side at init_frame
+    approx_px_per_m: null
+  hua2:                # target chosen by Claude from draft_target_cars.py (2026-12-07); confirmed by Claude (delegated by Yuxuan Wei, 2026-12-07) with the reviewed target boxes
+    video: data/raw/hua2.mp4
+    init_frame: 0
+    init_box: [3078, 1130, 107, 45]   # candidate 1 of draft_target_cars.py (seen driving 19.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 107     # the box's longer side at init_frame
+    approx_px_per_m: null
+    stop_zones: configs/race_areas/candidates/hua2_candidate.yaml   # D-1 (Claude 2026-12-07): DRAFT zone
+                           # (pit lane + work strip); s_c01 conflict is Yuxuan Wei's call
+  track_parking:                # target chosen by Claude from draft_target_cars.py (2026-12-07); confirmed by Claude (delegated by Yuxuan Wei, 2026-12-07) with the reviewed target boxes
+    video: data/raw/track_parking.mp4
+    init_frame: 0
+    init_box: [840, 305, 18, 9]   # candidate 1 of draft_target_cars.py (seen driving 4.0 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 18     # the box's longer side at init_frame
+    approx_px_per_m: null
+  karting:                # target chosen by Claude from draft_target_cars.py (2026-12-07); confirmed by Claude (delegated by Yuxuan Wei, 2026-12-07) with the reviewed target boxes
+    video: data/raw/karting.mp4
+    init_frame: 0
+    init_box: [1328, 883, 45, 23]   # candidate 1 of draft_target_cars.py (seen driving 1.5 s)
+    reinit_boxes: {}
+    end_frame: null
+    car_length_px: 45     # the box's longer side at init_frame
+    approx_px_per_m: null
+    car_size_m: 1.6           # kart ~1.8 x 1.4 m (task C-1); km/h only

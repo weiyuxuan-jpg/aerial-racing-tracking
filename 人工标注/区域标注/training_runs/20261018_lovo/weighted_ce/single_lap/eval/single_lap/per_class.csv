@@ -1,0 +1,6 @@
+class,gt_pixels,pred_pixels,iou,dice,abstained_as_uncertain
+track,6522396,9430701,0.6368,0.7781,0
+runoff_grass,7482510,5970989,0.7114,0.8314,0
+pit,848811,40933,0.0,0.0,0
+parking_paddock,947186,2936738,0.1613,0.2778,0
+fixed_scene,4946993,2368535,0.1853,0.3127,0

@@ -1,0 +1,73 @@
+{
+ "what": "AI 复查修正（2026-10-20）：左直道至底部弯道的赛道外边界重新测量，改到白色边线外侧；底部弯道内侧的混凝土内墙由 track 改为 fixed_scene；右直道尽头的轮胎堆由 track / runoff_grass 改为 fixed_scene",
+ "status_after": "draft_pending_review / AI draft / 待用户审核; reviewer empty",
+ "notes": [
+  "外边界：沿以底部弯道中心为起点的射线测量，取 6 帧中位数，误差约 1–2 px",
+  "右直道外侧墙以外的 uncertain 带、围场范围、维修通道带（已确认）未改"
+ ],
+ "frames": {
+  "0": {
+   "changed_px": 2134,
+   "changed_percent": 0.232,
+   "transitions_px": {
+    "track->runoff_grass": 932,
+    "track->fixed_scene": 9,
+    "runoff_grass->track": 959,
+    "parking_paddock->track": 3,
+    "parking_paddock->fixed_scene": 231
+   }
+  },
+  "240": {
+   "changed_px": 5473,
+   "changed_percent": 0.594,
+   "transitions_px": {
+    "track->runoff_grass": 811,
+    "track->fixed_scene": 2102,
+    "runoff_grass->track": 1924,
+    "runoff_grass->fixed_scene": 150,
+    "parking_paddock->track": 1,
+    "parking_paddock->fixed_scene": 485
+   }
+  },
+  "390": {
+   "changed_px": 9389,
+   "changed_percent": 1.019,
+   "transitions_px": {
+    "track->runoff_grass": 3901,
+    "track->fixed_scene": 2923,
+    "runoff_grass->track": 1763,
+    "runoff_grass->fixed_scene": 330,
+    "parking_paddock->fixed_scene": 472
+   }
+  },
+  "644": {
+   "changed_px": 9231,
+   "changed_percent": 1.002,
+   "transitions_px": {
+    "track->runoff_grass": 3303,
+    "track->fixed_scene": 2892,
+    "runoff_grass->track": 2187,
+    "runoff_grass->fixed_scene": 350,
+    "parking_paddock->fixed_scene": 499
+   }
+  },
+  "779": {
+   "changed_px": 7212,
+   "changed_percent": 0.783,
+   "transitions_px": {
+    "track->runoff_grass": 3509,
+    "track->fixed_scene": 2394,
+    "runoff_grass->track": 997,
+    "runoff_grass->fixed_scene": 312
+   }
+  },
+  "930": {
+   "changed_px": 2618,
+   "changed_percent": 0.284,
+   "transitions_px": {
+    "track->runoff_grass": 1982,
+    "runoff_grass->track": 636
+   }
+  }
+ }
+}

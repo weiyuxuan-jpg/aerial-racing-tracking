@@ -1,0 +1,55 @@
+{
+ "video": "truck",
+ "status": "reviewed masks",
+ "frames_scored": [
+  0,
+  150,
+  240,
+  300,
+  315,
+  360
+ ],
+ "frames_not_reviewed": 0,
+ "per_class": {
+  "track": {
+   "gt_pixels": 2001580,
+   "pred_pixels": 1957524,
+   "iou": 0.91,
+   "dice": 0.9529,
+   "abstained_as_uncertain": 0
+  },
+  "runoff_grass": {
+   "gt_pixels": 4521470,
+   "pred_pixels": 4566333,
+   "iou": 0.9578,
+   "dice": 0.9784,
+   "abstained_as_uncertain": 0
+  },
+  "pit": {
+   "gt_pixels": 1188602,
+   "pred_pixels": 1234116,
+   "iou": 0.9378,
+   "dice": 0.9679,
+   "abstained_as_uncertain": 0
+  },
+  "parking_paddock": {
+   "gt_pixels": 861415,
+   "pred_pixels": 845456,
+   "iou": 0.89,
+   "dice": 0.9418,
+   "abstained_as_uncertain": 0
+  },
+  "fixed_scene": {
+   "gt_pixels": 1825553,
+   "pred_pixels": 1795191,
+   "iou": 0.8922,
+   "dice": 0.943,
+   "abstained_as_uncertain": 0
+  }
+ },
+ "runoff_predicted_as_parking_or_fixed_scene": {
+  "pixels": 11463,
+  "of_runoff_pixels": 4521470,
+  "share": 0.0025
+ }
+}

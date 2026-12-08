@@ -1,0 +1,7 @@
+# Task A-4 emulation: the front end chains through fits that pass the old registration.direct
+# bounds (as cached in outputs/rq3*, rq4), but a frame is invalid (A-1: no measurement, split) only
+# when its fit fails the looser bounds chosen on dev shots (min_inliers 0, min_inlier_ratio 0.1,
+# max_correction_px 25). Front ends: scripts/revalidate_front_ends.py; then --analyse-only.
+extends: a4_baseline.yaml
+paths:
+  outputs: outputs/a4_direct/split_roles

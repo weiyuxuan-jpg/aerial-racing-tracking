@@ -1,0 +1,17 @@
+{'iter': 50, 'loss': 0.4971, 'minutes': 0.9}
+{'iter': 100, 'loss': 0.3177, 'minutes': 1.79}
+{'iter': 150, 'loss': 0.2305, 'minutes': 2.62}
+{'iter': 200, 'loss': 0.1405, 'minutes': 3.47}
+{'iter': 250, 'loss': 0.0648, 'minutes': 4.3}
+{'iter': 300, 'loss': 0.112, 'minutes': 5.12}
+{'iter': 350, 'loss': 0.0756, 'minutes': 5.9}
+{'iter': 400, 'loss': 0.1115, 'minutes': 6.68}
+{'iter': 450, 'loss': 0.0406, 'minutes': 7.47}
+{'iter': 500, 'loss': 0.0346, 'minutes': 8.27}
+{'iter': 550, 'loss': 0.0344, 'minutes': 9.06}
+{'iter': 600, 'loss': 0.0345, 'minutes': 9.86}
+{'iter': 650, 'loss': 0.0686, 'minutes': 10.64}
+{'iter': 700, 'loss': 0.0784, 'minutes': 11.41}
+{'iter': 750, 'loss': 0.0516, 'minutes': 12.19}
+{'iter': 800, 'loss': 0.0452, 'minutes': 12.96}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/whole_frame/truck/model/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/whole_frame/truck/model/model.json

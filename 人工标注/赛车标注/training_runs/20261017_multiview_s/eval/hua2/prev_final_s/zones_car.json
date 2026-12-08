@@ -1,0 +1,60 @@
+{
+ "video": "素材/航拍赛车画面2.mp4",
+ "truth": "人工标注/training_runs/20261017_multiview_s/truth/航拍赛车画面2_truth_for_eval.csv",
+ "pred": "人工标注/training_runs/20261017_multiview_s/eval/hua2/prev_final_s/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "score_threshold": 0.3,
+ "iou": 0.5,
+ "full_frame": {
+  "frames_scored": 59,
+  "true_boxes": 840,
+  "true_positives": 825,
+  "misses": 15,
+  "false_boxes": 383,
+  "precision": 0.683,
+  "recall": 0.982,
+  "f1": 0.806,
+  "ap": 0.962,
+  "matched_iou_mean": 0.848
+ },
+ "attribution": "hits/misses by the truth box's centre zone, false boxes by the predicted box's centre zone; one full-frame matching, no re-matching",
+ "race_area": {
+  "config": "configs/race_areas/candidates/hua2_candidate.yaml",
+  "status": "candidate",
+  "provisional": true
+ },
+ "in_area": {
+  "true_boxes": 840,
+  "true_positives": 825,
+  "misses": 15,
+  "false_boxes": 23,
+  "precision": 0.973,
+  "recall": 0.982,
+  "f1": 0.977,
+  "ap": 0.99
+ },
+ "outside_area": {
+  "true_boxes": 0,
+  "true_positives": 0,
+  "misses": 0,
+  "false_boxes": 360,
+  "precision": 0.0,
+  "recall": null,
+  "f1": 0.0,
+  "ap": null
+ },
+ "outside_by_zone": {
+  "paddock_buildings_top": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 180
+  },
+  "pit_box_work_area": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 180
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "video": "素材/航拍赛车画面2.mp4",
+ "truth": "人工标注/model_comparison_20261017/truth_copies/航拍赛车画面2_truth_for_eval.csv",
+ "pred": "人工标注/model_comparison_20261017/current_yolox_l/航拍赛车画面2/detections.csv",
+ "classes": [
+  "car",
+  "truck",
+  "bus",
+  "motorcycle"
+ ],
+ "score_threshold": 0.3,
+ "iou": 0.5,
+ "full_frame": {
+  "frames_scored": 59,
+  "true_boxes": 840,
+  "true_positives": 128,
+  "misses": 712,
+  "false_boxes": 232,
+  "precision": 0.356,
+  "recall": 0.152,
+  "f1": 0.213,
+  "ap": 0.319,
+  "matched_iou_mean": 0.858
+ },
+ "attribution": "hits/misses by the truth box's centre zone, false boxes by the predicted box's centre zone; one full-frame matching, no re-matching",
+ "race_area": {
+  "config": "configs/race_areas/candidates/hua2_candidate.yaml",
+  "status": "candidate",
+  "provisional": true
+ },
+ "in_area": {
+  "true_boxes": 840,
+  "true_positives": 128,
+  "misses": 712,
+  "false_boxes": 11,
+  "precision": 0.921,
+  "recall": 0.152,
+  "f1": 0.261,
+  "ap": 0.652
+ },
+ "outside_area": {
+  "true_boxes": 0,
+  "true_positives": 0,
+  "misses": 0,
+  "false_boxes": 221,
+  "precision": 0.0,
+  "recall": null,
+  "f1": 0.0,
+  "ap": null
+ },
+ "outside_by_zone": {
+  "paddock_buildings_top": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 48
+  },
+  "pit_box_work_area": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 173
+  }
+ }
+}

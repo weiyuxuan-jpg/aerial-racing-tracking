@@ -1,0 +1,10 @@
+# Task A-5, implemented: registration.quality_valid {min_inlier_ratio: 0.35} (chosen on dev shots,
+# scripts/calibrate_c1_quality.py) decides which C1 frames count as registered (A-1);
+# registration.quality stays the reported per-frame check. The validation run of the new default
+# (front ends rerun); outputs under outputs/a5_c1_valid/final/.
+extends: ../default.yaml
+paths:
+  outputs: outputs/a5_c1_valid/final
+tracking:
+  kalman:
+    split_on_invalid: true

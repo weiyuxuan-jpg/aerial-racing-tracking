@@ -1,0 +1,167 @@
+{
+ "video": "素材/航拍超车素材.mov",
+ "truth": "人工标注/new_video_annotations_20261016/overtaking/boxes_ai_draft.csv",
+ "pred": "/Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_tile_merge/overtaking/ft_l_final/merge_border+contained/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "tile_merge": "border+contained",
+ "iou": 0.5,
+ "centre_rule_for_small_boxes": true,
+ "frames_scored": 82,
+ "score_threshold": 0.5,
+ "true_boxes": 163,
+ "predicted_boxes": 169,
+ "true_positives": 161,
+ "misses": 2,
+ "false_boxes": 8,
+ "recall": 0.988,
+ "precision": 0.953,
+ "f1": 0.97,
+ "false_boxes_per_frame": 0.098,
+ "matched_iou_mean": 0.82,
+ "matched_iou_median": 0.846,
+ "matched_iou_min": 0.501,
+ "matched_below_iou_0.5": 0,
+ "ap": 0.984,
+ "recall_by_size": {
+  "large": 0.988,
+  "medium": 1.0
+ },
+ "true_boxes_by_size": {
+  "large": 161,
+  "medium": 2
+ },
+ "recall_by_visibility": {
+  "full": 0.988
+ },
+ "boxes_or_frames_without_annotator": 0,
+ "rows_without_checked_by": 0,
+ "human_reference": true,
+ "miss_list": [
+  {
+   "frame": 979,
+   "truth_row": 69,
+   "x": 1386.15,
+   "y": 887.08,
+   "w": 289.79,
+   "h": 252.81,
+   "visibility": "full",
+   "size": "large",
+   "match_score": NaN,
+   "match_iou": NaN,
+   "hit": false
+  },
+  {
+   "frame": 1382,
+   "truth_row": 96,
+   "x": 870.69,
+   "y": 1168.65,
+   "w": 475.68,
+   "h": 325.98,
+   "visibility": "full",
+   "size": "large",
+   "match_score": NaN,
+   "match_iou": NaN,
+   "hit": false
+  }
+ ],
+ "false_list": [
+  {
+   "frame": 144,
+   "x": 1368.7,
+   "y": 759.5,
+   "w": 131.7,
+   "h": 99.5,
+   "score": 0.52,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 979,
+   "x": 1336.1,
+   "y": 745.4,
+   "w": 332.4,
+   "h": 362.6,
+   "score": 0.6936,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 979,
+   "x": 1250.2,
+   "y": 619.3,
+   "w": 401.3,
+   "h": 399.9,
+   "score": 0.5763,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 1008,
+   "x": 1175.6,
+   "y": 594.8,
+   "w": 431.5,
+   "h": 405.8,
+   "score": 0.5948,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 1353,
+   "x": 715.1,
+   "y": 904.7,
+   "w": 767.0,
+   "h": 566.9,
+   "score": 0.7161,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 1382,
+   "x": 824.2,
+   "y": 994.0,
+   "w": 579.2,
+   "h": 563.3,
+   "score": 0.7714,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 1440,
+   "x": 989.9,
+   "y": 976.5,
+   "w": 366.8,
+   "h": 310.9,
+   "score": 0.6523,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 1440,
+   "x": 573.2,
+   "y": 572.1,
+   "w": 751.6,
+   "h": 655.5,
+   "score": 0.6258,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  }
+ ]
+}

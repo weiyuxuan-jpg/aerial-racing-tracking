@@ -1,0 +1,105 @@
+video,frame,car_id,x,y,w,h,visibility,occluded_by,identity_certain,livery,annotator,checked_by,notes,confidence,review_status,region_point,region_x,region_y,region_backend,region_class,region_raw_class,region_conf
+素材/航拍单车跑圈素材.mov,0,car_1,1494.0,876.0,44.0,66.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1516.0,942.0,onnx,track,track,0.709
+素材/航拍单车跑圈素材.mov,58,car_1,1496.0,798.0,40.0,60.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1516.0,858.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,115,car_1,1494.0,650.0,38.0,56.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1513.0,706.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,173,car_1,1452.0,588.0,44.0,66.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1474.0,654.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,231,car_1,1418.0,648.0,48.0,72.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1442.0,720.0,onnx,track,track,0.992
+素材/航拍单车跑圈素材.mov,289,car_1,1392.57,740.44,44.4,81.3,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.3114,用户已审核确认,bottom_centre,1414.8,821.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,346,car_1,1418.0,796.0,84.0,126.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1460.0,922.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,404,car_1,1657.37,674.11,65.69,77.18,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.055,用户已审核确认,bottom_centre,1690.2,751.3,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,462,car_1,1716.0,648.0,72.0,108.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1752.0,756.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,520,car_1,1678.0,718.0,88.0,132.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1722.0,850.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,577,car_1,1508.0,690.0,120.0,140.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户反馈重新定位到本帧赛车车身；不包含尾烟。,,用户已审核确认,bottom_centre,1568.0,830.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,635,car_1,1491.24,754.51,73.47,97.66,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1218,用户已审核确认,bottom_centre,1528.0,852.2,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,693,car_1,1644.0,862.0,114.0,170.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1701.0,1032.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,751,car_1,1646.0,1006.0,142.0,212.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1717.0,1218.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,808,car_1,1461.54,986.02,293.13,211.99,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1546,用户已审核确认,bottom_centre,1608.1,1198.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,866,car_1,1613.98,919.01,405.15,219.67,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.2101,用户已审核确认,bottom_centre,1816.6,1138.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,924,car_1,1451.23,877.26,510.05,254.56,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.2911,用户已审核确认,bottom_centre,1706.3,1131.8,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,982,car_1,1368.0,860.0,290.0,260.0,full,,yes,blue/orange F1,人工目视收紧,Yuxuan Wei,按本帧赛车可见外缘收紧框，排除车后烟雾；尺寸按本帧画面测量。,0.0124,用户已审核确认,bottom_centre,1513.0,1120.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1039,car_1,1360.55,801.99,153.23,140.58,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0679,用户已审核确认,bottom_centre,1437.2,942.6,onnx,track,track,0.775
+素材/航拍单车跑圈素材.mov,1097,car_1,1501.3,849.6,131.1,164.7,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0306,用户已审核确认,bottom_centre,1566.8,1014.3,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1155,car_1,1566.0,770.0,242.0,362.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1687.0,1132.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1212,car_1,1720.0,808.0,352.0,528.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1896.0,1336.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1270,car_1,1516.0,716.0,474.0,710.0,full,,yes,blue/orange F1,YOLOX-L候选辅助逐帧框校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,0.011,用户已审核确认,bottom_centre,1753.0,1426.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1328,car_1,1165.0,980.0,620.0,640.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1475.0,1620.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1386,car_1,1641.78,971.24,380.34,446.02,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0151,用户已审核确认,bottom_centre,1832.0,1417.3,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1443,car_1,1640.0,940.0,220.0,300.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1750.0,1240.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1501,car_1,1539.5,820.12,140.51,195.56,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1087,用户已审核确认,bottom_centre,1609.8,1015.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1559,car_1,1514.0,814.0,198.0,298.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1613.0,1112.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1617,car_1,1444.0,948.0,246.0,370.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1567.0,1318.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1674,car_1,1510.0,830.0,190.0,250.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户本轮反馈重新定位或收紧边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1605.0,1080.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1732,car_1,1510.0,730.0,150.0,175.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1585.0,905.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1790,car_1,1480.0,810.0,150.0,190.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1555.0,1000.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1848,car_1,1490.03,976.54,77.72,149.85,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1882,用户已审核确认,bottom_centre,1528.9,1126.4,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1905,car_1,1497.22,889.84,64.21,89.45,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1243,用户已审核确认,bottom_centre,1529.3,979.3,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,1963,car_1,1450.0,720.0,130.0,170.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,0.0252,用户已审核确认,bottom_centre,1515.0,890.0,onnx,track,track,0.956
+素材/航拍单车跑圈素材.mov,2021,car_1,1450.0,710.0,130.0,160.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,0.0364,用户已审核确认,bottom_centre,1515.0,870.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2079,car_1,1422.0,622.0,128.0,192.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1486.0,814.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2136,car_1,1392.0,660.0,138.0,208.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1461.0,868.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2194,car_1,1528.5,888.33,103.24,99.36,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0747,用户已审核确认,bottom_centre,1580.1,987.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2252,car_1,1566.0,806.0,148.0,220.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1640.0,1026.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2309,car_1,1557.85,870.02,147.91,193.57,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.2664,用户已审核确认,bottom_centre,1631.8,1063.6,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2367,car_1,1496.65,775.18,212.5,187.49,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1982,用户已审核确认,bottom_centre,1602.9,962.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2425,car_1,1544.0,736.0,228.0,342.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1658.0,1078.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2483,car_1,1550.0,780.0,230.0,230.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,0.0311,用户已审核确认,bottom_centre,1665.0,1010.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2540,car_1,1464.32,839.21,182.76,174.55,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.2372,用户已审核确认,bottom_centre,1555.7,1013.8,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2598,car_1,1478.0,772.0,214.0,322.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1585.0,1094.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2656,car_1,1440.0,772.0,266.0,400.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1573.0,1172.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2714,car_1,1522.14,901.65,503.36,337.84,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.6664,用户已审核确认,bottom_centre,1773.8,1239.5,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2771,car_1,1438.35,794.49,637.22,288.44,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.5046,用户已审核确认,bottom_centre,1757.0,1082.9,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2829,car_1,1445.9,848.4,587.5,353.7,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0214,用户已审核确认,bottom_centre,1739.7,1202.1,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2887,car_1,1438.0,840.0,350.0,350.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1613.0,1190.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,2945,car_1,1407.3,938.7,188.2,338.3,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0283,用户已审核确认,bottom_centre,1501.4,1277.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3002,car_1,1488.0,895.0,185.0,270.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1580.5,1165.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3060,car_1,1545.0,820.0,175.0,205.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1632.5,1025.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3118,car_1,1528.0,700.0,150.0,145.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1603.0,845.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3176,car_1,1525.0,720.0,155.0,140.0,full,,yes,blue/orange F1,人工目视校正,Yuxuan Wei,人工按本帧赛车外缘调整；未沿用跨帧固定尺寸。,,用户已审核确认,bottom_centre,1602.5,860.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3233,car_1,1441.57,750.4,94.1,119.29,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0634,用户已审核确认,bottom_centre,1488.6,869.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3291,car_1,1420.0,690.0,145.0,185.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,0.0153,用户已审核确认,bottom_centre,1492.5,875.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3349,car_1,1490.0,780.0,150.0,180.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1565.0,960.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3407,car_1,1470.0,815.0,140.0,190.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户本轮反馈重新定位或收紧边界；框覆盖本帧赛车车身，不含尾烟。,0.0331,用户已审核确认,bottom_centre,1540.0,1005.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3464,car_1,1462.4,774.53,71.07,96.93,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,,用户已审核确认,bottom_centre,1497.9,871.5,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3522,car_1,1524.9,751.85,113.06,136.33,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.4344,用户已审核确认,bottom_centre,1581.4,888.2,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3580,car_1,1450.0,820.0,220.0,200.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1560.0,1020.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3637,car_1,1300.0,780.0,180.0,240.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1390.0,1020.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3695,car_1,1435.0,900.0,200.0,370.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户本轮反馈重新定位或收紧边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1535.0,1270.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3753,car_1,1400.0,760.0,210.0,340.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1505.0,1100.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3811,car_1,1400.0,710.0,170.0,220.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1485.0,930.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3868,car_1,1510.0,700.0,155.0,205.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1587.5,905.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3926,car_1,1570.0,520.0,130.0,150.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1635.0,670.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,3984,car_1,1570.0,520.0,110.0,140.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1625.0,660.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4042,car_1,1560.0,645.0,130.0,135.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,0.0622,用户已审核确认,bottom_centre,1625.0,780.0,onnx,track,track,0.504
+素材/航拍单车跑圈素材.mov,4099,car_1,1470.0,530.0,145.0,175.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1542.5,705.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4157,car_1,1463.41,641.28,57.52,57.16,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,,用户已审核确认,bottom_centre,1492.2,698.4,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4215,car_1,1438.0,770.0,120.0,145.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1498.0,915.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4273,car_1,1382.0,670.0,186.0,280.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1475.0,950.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4330,car_1,1384.0,656.0,206.0,310.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1487.0,966.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4388,car_1,1470.0,870.0,160.0,220.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1550.0,1090.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4446,car_1,1430.0,774.0,224.0,334.0,full,,yes,blue/orange F1,逐帧尺度插值校准,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1542.0,1108.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4504,car_1,1379.65,725.76,108.48,170.01,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.1483,用户已审核确认,bottom_centre,1433.9,895.8,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4561,car_1,1280.0,790.0,160.0,250.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1360.0,1040.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4619,car_1,1480.0,740.0,190.0,300.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1575.0,1040.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4677,car_1,1368.83,743.56,229.17,373.19,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0877,用户已审核确认,bottom_centre,1483.4,1116.8,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4734,car_1,1325.0,850.0,250.0,390.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1450.0,1240.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4792,car_1,1460.0,760.0,150.0,240.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1535.0,1000.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4850,car_1,1549.1,866.5,137.0,214.9,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0288,用户已审核确认,bottom_centre,1617.6,1081.4,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4908,car_1,1571.03,866.33,156.31,184.05,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0665,用户已审核确认,bottom_centre,1649.2,1050.4,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,4965,car_1,1460.0,840.0,150.0,190.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1535.0,1030.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5023,car_1,1406.59,900.69,102.03,179.73,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0533,用户已审核确认,bottom_centre,1457.6,1080.4,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5081,car_1,1448.04,959.27,94.76,205.62,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.051,用户已审核确认,bottom_centre,1495.4,1164.9,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5139,car_1,1510.0,790.0,150.0,180.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1585.0,970.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5196,car_1,1460.0,720.0,170.0,190.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1545.0,910.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5254,car_1,1510.0,760.0,155.0,205.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1587.5,965.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5312,car_1,1490.1,698.29,55.44,85.45,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,,用户已审核确认,bottom_centre,1517.8,783.7,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5370,car_1,1450.0,690.0,115.0,155.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1507.5,845.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5427,car_1,1465.0,820.0,100.0,140.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1515.0,960.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5485,car_1,1430.0,790.0,140.0,180.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1500.0,970.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5543,car_1,1446.0,822.0,118.0,178.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1505.0,1000.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5601,car_1,1420.0,870.0,150.0,230.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户本轮反馈重新定位并调整边界；框覆盖本帧赛车车身，不含尾烟。,,用户已审核确认,bottom_centre,1495.0,1100.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5658,car_1,1462.0,838.0,144.0,216.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1534.0,1054.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5716,car_1,1461.3,836.8,110.3,160.5,full,,yes,blue/orange F1,原始单车跟踪 + YOLOX逐帧框校准,Yuxuan Wei,本帧检测候选经与目标轨迹位置核对后校准；尺寸逐帧变化。,0.0149,用户已审核确认,bottom_centre,1516.5,997.3,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5774,car_1,1436.0,750.0,156.0,234.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1514.0,984.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5831,car_1,1436.0,774.0,136.0,204.0,full,,yes,blue/orange F1,CSRT单车身份锁定跟踪,Yuxuan Wei,逐帧框；相机缩放变化时按本帧赛车尺寸标注，边界仍需抽查。,,用户已审核确认,bottom_centre,1504.0,978.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5889,car_1,1405.0,630.0,110.0,125.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,按用户指出的问题调整位置或尺寸；框围住本帧赛车车身，不把尾烟作为车辆。,,用户已审核确认,bottom_centre,1460.0,755.0,onnx,not_segmented,,0.0
+素材/航拍单车跑圈素材.mov,5947,car_1,1420.0,870.0,130.0,220.0,full,,yes,blue/orange F1,人工按用户反馈逐帧校正,Yuxuan Wei,根据用户反馈重新定位或调整尺寸；框覆盖本帧赛车车身，不包含尾烟。,,用户已审核确认,bottom_centre,1485.0,1090.0,onnx,not_segmented,,0.0

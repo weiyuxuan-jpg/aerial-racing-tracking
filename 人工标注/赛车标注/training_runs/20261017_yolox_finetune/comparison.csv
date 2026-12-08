@@ -1,0 +1,81 @@
+video,model,fold,train_videos,kind,setting,precision,recall,f1,ap,true_positives,misses,false_boxes,matched_iou_mean,matched_iou_median,true_boxes,frames_scored
+overtaking,yolox_l,fold1,COCO only,baseline,car,0.624,0.975,0.761,0.92,159,4,96,0.939,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,car_strict,0.624,0.975,0.761,0.92,159,4,96,0.939,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,car_iou03,0.624,0.975,0.761,0.924,159,4,96,0.928,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,vehicle,0.569,0.982,0.721,0.863,160,3,121,0.932,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,car@0.1,0.471,1.0,0.64,0.92,163,0,183,0.94,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,vehicle@0.1,0.422,1.0,0.594,0.863,163,0,223,0.933,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,car@0.2,0.551,0.994,0.709,0.92,162,1,132,0.94,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,vehicle@0.2,0.497,0.994,0.663,0.863,162,1,164,0.933,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,car@0.5,0.746,0.902,0.817,0.92,147,16,50,0.94,0.999,163,82
+overtaking,yolox_l,fold1,COCO only,baseline,vehicle@0.5,0.671,0.902,0.77,0.863,147,16,72,0.933,0.999,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car,0.564,0.515,0.538,0.489,84,79,65,0.681,0.676,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car_strict,0.564,0.515,0.538,0.489,84,79,65,0.681,0.676,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car_iou03,0.617,0.564,0.59,0.587,92,71,57,0.638,0.661,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,vehicle,0.564,0.515,0.538,0.489,84,79,65,0.681,0.676,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car@0.1,0.416,0.638,0.504,0.489,104,59,146,0.675,0.675,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,vehicle@0.1,0.416,0.638,0.504,0.489,104,59,146,0.675,0.675,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car@0.2,0.487,0.571,0.525,0.489,93,70,98,0.681,0.677,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,vehicle@0.2,0.487,0.571,0.525,0.489,93,70,98,0.681,0.677,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,car@0.5,0.731,0.301,0.426,0.489,49,114,18,0.698,0.704,163,82
+overtaking,yolox_l,fold1,single_lap,fine-tuned,vehicle@0.5,0.731,0.301,0.426,0.489,49,114,18,0.698,0.704,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car,0.588,0.883,0.706,0.74,144,19,101,0.833,0.863,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car_strict,0.588,0.883,0.706,0.74,144,19,101,0.833,0.863,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car_iou03,0.6,0.902,0.721,0.762,147,16,98,0.806,0.86,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,vehicle,0.539,0.896,0.673,0.72,146,17,125,0.835,0.865,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car@0.1,0.411,0.975,0.578,0.74,159,4,228,0.834,0.863,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,vehicle@0.1,0.375,0.975,0.542,0.72,159,4,265,0.837,0.864,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car@0.2,0.531,0.939,0.678,0.74,153,10,135,0.835,0.864,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,vehicle@0.2,0.484,0.951,0.642,0.72,155,8,165,0.837,0.867,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,car@0.5,0.689,0.693,0.691,0.74,113,50,51,0.829,0.863,163,82
+overtaking,yolox_s,fold1,COCO only,baseline,vehicle@0.5,0.644,0.699,0.671,0.72,114,49,63,0.829,0.863,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car,0.57,0.626,0.596,0.637,102,61,77,0.683,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car_strict,0.57,0.626,0.596,0.637,102,61,77,0.683,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car_iou03,0.615,0.675,0.643,0.704,110,53,69,0.657,0.661,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,vehicle,0.57,0.626,0.596,0.637,102,61,77,0.683,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car@0.1,0.506,0.816,0.624,0.637,133,30,130,0.683,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,vehicle@0.1,0.506,0.816,0.624,0.637,133,30,130,0.683,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car@0.2,0.518,0.712,0.599,0.637,116,47,108,0.678,0.669,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,vehicle@0.2,0.518,0.712,0.599,0.637,116,47,108,0.678,0.669,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,car@0.5,0.726,0.472,0.572,0.637,77,86,29,0.684,0.675,163,82
+overtaking,yolox_s,fold1,single_lap,fine-tuned,vehicle@0.5,0.726,0.472,0.572,0.637,77,86,29,0.684,0.675,163,82
+single_lap,yolox_l,fold2,COCO only,baseline,car,0.014,0.038,0.02,0.007,4,100,289,0.999,0.999,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,car_strict,0.014,0.038,0.02,0.007,4,100,289,0.999,0.999,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,car_iou03,0.017,0.048,0.025,0.008,5,99,288,0.86,0.999,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,vehicle,0.064,0.221,0.1,0.044,23,81,334,0.757,0.727,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,car@0.1,0.024,0.163,0.042,0.007,17,87,687,0.999,0.999,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,vehicle@0.1,0.048,0.404,0.086,0.044,42,62,827,0.799,0.905,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,car@0.2,0.021,0.087,0.034,0.007,9,95,412,0.999,0.999,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,vehicle@0.2,0.069,0.346,0.116,0.044,36,68,483,0.782,0.826,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,car@0.5,0.015,0.019,0.017,0.007,2,102,132,1.0,1.0,104,104
+single_lap,yolox_l,fold2,COCO only,baseline,vehicle@0.5,0.081,0.135,0.101,0.044,14,90,158,0.753,0.706,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car,0.219,0.5,0.305,0.187,52,52,185,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car_strict,0.219,0.5,0.305,0.187,52,52,185,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car_iou03,0.35,0.798,0.487,0.53,83,21,154,0.573,0.526,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,vehicle,0.219,0.5,0.305,0.187,52,52,185,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car@0.1,0.168,0.5,0.251,0.187,52,52,258,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,vehicle@0.1,0.168,0.5,0.251,0.187,52,52,258,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car@0.2,0.198,0.5,0.284,0.187,52,52,210,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,vehicle@0.2,0.198,0.5,0.284,0.187,52,52,210,0.702,0.715,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,car@0.5,0.251,0.49,0.332,0.187,51,53,152,0.701,0.706,104,104
+single_lap,yolox_l,fold2,overtaking,fine-tuned,vehicle@0.5,0.251,0.49,0.332,0.187,51,53,152,0.701,0.706,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car,0.022,0.048,0.03,0.003,5,99,225,0.771,0.769,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car_strict,0.022,0.048,0.03,0.003,5,99,225,0.771,0.769,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car_iou03,0.022,0.048,0.03,0.004,5,99,225,0.771,0.769,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,vehicle,0.081,0.212,0.118,0.05,22,82,248,0.75,0.784,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car@0.1,0.012,0.087,0.021,0.003,9,95,729,0.715,0.652,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,vehicle@0.1,0.046,0.385,0.083,0.05,40,64,825,0.743,0.743,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car@0.2,0.013,0.048,0.021,0.003,5,99,377,0.771,0.769,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,vehicle@0.2,0.074,0.327,0.121,0.05,34,70,425,0.752,0.751,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,car@0.5,0.022,0.019,0.021,0.003,2,102,88,0.789,0.789,104,104
+single_lap,yolox_s,fold2,COCO only,baseline,vehicle@0.5,0.121,0.125,0.123,0.05,13,91,94,0.754,0.789,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car,0.195,0.538,0.286,0.282,56,48,231,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car_strict,0.195,0.538,0.286,0.282,56,48,231,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car_iou03,0.275,0.76,0.404,0.5,79,25,208,0.608,0.61,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,vehicle,0.195,0.538,0.286,0.282,56,48,231,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car@0.1,0.139,0.538,0.221,0.282,56,48,347,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,vehicle@0.1,0.139,0.538,0.221,0.282,56,48,347,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car@0.2,0.172,0.538,0.261,0.282,56,48,269,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,vehicle@0.2,0.172,0.538,0.261,0.282,56,48,269,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,car@0.5,0.25,0.538,0.341,0.282,56,48,168,0.724,0.73,104,104
+single_lap,yolox_s,fold2,overtaking,fine-tuned,vehicle@0.5,0.25,0.538,0.341,0.282,56,48,168,0.724,0.73,104,104

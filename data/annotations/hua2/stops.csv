@@ -1,0 +1,23 @@
+stop_id,start_s,end_s,context,in_pit_or_grid,annotator,checked_by,notes
+s_c01,0.0,3.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),"Yuxuan Wei; Claude (delegated by Yuxuan Wei, 2026-12-07)","times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track; in_pit_or_grid changed 0 -> 1 on 2026-12-07 by Claude (delegated review, task D-1): head of the same pit-lane queue as s_c02-s_c22, same lane, same times, same neutralisation context; Yuxuan Wei's original review value was 0"
+s_c02,0.0,4.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c03,0.0,7.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c04,0.0,9.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c05,0.0,10.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c06,0.0,11.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c07,0.0,15.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c08,0.0,15.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c09,0.0,17.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c10,0.0,19.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c11,0.0,19.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c12,0.0,21.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c13,0.0,4.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c14,0.0,5.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c15,0.0,8.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c16,0.0,11.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c17,0.0,10.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c18,0.0,11.5,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c19,0.0,16.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c20,0.0,17.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c21,0.0,21.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track
+s_c22,0.0,22.0,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛车画面2.mp4; region track

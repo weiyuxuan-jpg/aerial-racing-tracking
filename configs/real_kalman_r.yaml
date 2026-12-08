@@ -1,0 +1,8 @@
+# NOT ENABLED (decided 2026-12-07, configs/default.yaml real.kalman): the two passes are two independent AI
+# passes (separate contexts) on the same day, not a person on two days. sigma per pass 0.25 px
+# (hua3) / 0.44 px (bend_race) is box-reading precision on a still frame, far below the CSRT
+# measurement noise; not enabled in configs/default.yaml (docs/claude_annotation_20261207.md).
+# Measurement noise R from repeated annotations (task C-2); written by
+# scripts/annotation_jitter.py --estimate on 2026-12-07.
+r_cs2: 3.22675e-05
+source: "scripts/annotation_jitter.py, 40 pairs on hua3, bend_race, box_center"

@@ -1,0 +1,7 @@
+{'iter': 50, 'loss': 0.6424, 'minutes': 0.91}
+{'iter': 100, 'loss': 0.2434, 'minutes': 1.94}
+{'iter': 150, 'loss': 0.155, 'minutes': 2.91}
+{'iter': 200, 'loss': 0.1139, 'minutes': 3.71}
+{'iter': 250, 'loss': 0.0944, 'minutes': 4.52}
+{'iter': 300, 'loss': 0.0971, 'minutes': 5.35}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/whole_frame/hua3/model/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/whole_frame/hua3/model/model.json

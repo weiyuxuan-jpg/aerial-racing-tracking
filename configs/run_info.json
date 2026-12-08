@@ -1,0 +1,2544 @@
+{
+ "about": "which run wrote each file here (aerialrace.runinfo, task F-1)",
+ "latest_run": "20261207T165112-1cb6ad",
+ "files": {
+  "real_kalman_r.yaml": {
+   "sha256": "f4c66fd6e736aab8801010fb7c979dda180b6e4dab306593a3f2094989723080",
+   "size": 227,
+   "run": "20261207T165000-4a6236"
+  },
+  "real_kalman_tuned.yaml": {
+   "sha256": "3cf24ab2b3289e27c0745264a9fdb6abc073a6038a54d26fb2136927ed04ced7",
+   "size": 351,
+   "run": "20261207T165112-1cb6ad"
+  }
+ },
+ "runs": {
+  "20261207T165000-4a6236": {
+   "run_id": "20261207T165000-4a6236",
+   "script": "annotation_jitter.py",
+   "argv": [
+    "scripts/annotation_jitter.py",
+    "--estimate",
+    "--shots",
+    "hua3",
+    "bend_race",
+    "--write"
+   ],
+   "args": {
+    "config": null,
+    "collect": false,
+    "estimate": true,
+    "shot": null,
+    "shots": [
+     "hua3",
+     "bend_race"
+    ],
+    "annotator": "",
+    "pass_no": 1,
+    "frames": 20,
+    "seed": 0,
+    "write": true
+   },
+   "cwd": "/Users/yuxuanwei/Desktop/racing detect project",
+   "started": "2026-12-07T16:50:00-05:00",
+   "finished": "2026-12-07T16:50:00-05:00",
+   "duration_s": 0.1,
+   "status": "ok",
+   "code": {
+    "commit": "58474ad107771ff2a25df412934f45647eb19c99",
+    "describe": "58474ad-dirty",
+    "uncommitted_changes": true,
+    "changed_files": 98,
+    "digest": "da16bbe68c816fa2edee55d9247fc863c7b2e5207c6b7220adc82ec2f5d007eb",
+    "digest_files": 148,
+    "digest_of": [
+     "src",
+     "scripts",
+     "configs"
+    ]
+   },
+   "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "libraries": {
+     "numpy": "2.5.4",
+     "opencv-contrib-python": "5.0.0.93",
+     "pandas": "3.0.6",
+     "scipy": "1.18.1",
+     "matplotlib": "3.11.2"
+    }
+   },
+   "config_path": null,
+   "config_digest": "13cbded99b868be7",
+   "config": {
+    "paths": {
+     "data": "data",
+     "outputs": "outputs"
+    },
+    "video": {
+     "path": "data/raw/shot01_aerial.mp4",
+     "shot_id": "shot01"
+    },
+    "registration": {
+     "work_scale": 0.5,
+     "max_corners": 1500,
+     "quality_level": 0.01,
+     "min_distance": 8,
+     "grid": [
+      8,
+      6
+     ],
+     "redetect": "every_frame",
+     "min_corners_per_frame": 1000,
+     "klt_win_size": 21,
+     "klt_max_level": 3,
+     "klt_fb_max_err_px": 1.0,
+     "ransac_reproj_threshold_px": 2.0,
+     "ransac_confidence": 0.99,
+     "car_mask_dilation_px": 20,
+     "keyframe_interval_s": 2.0,
+     "direct": {
+      "min_overlap": 0.3,
+      "min_inliers": 100,
+      "min_inlier_ratio": 0.5,
+      "max_rms_px": 2.0,
+      "max_correction_px": 50.0
+     },
+     "direct_valid": {
+      "min_inliers": 0,
+      "min_inlier_ratio": 0.1,
+      "max_correction_px": 25
+     },
+     "quality": {
+      "min_inliers": 100,
+      "min_inlier_ratio": 0.5,
+      "max_rms_px": 2.0,
+      "max_scale_change": 0.05,
+      "max_rotation_deg": 2.0
+     },
+     "quality_valid": {
+      "min_inlier_ratio": 0.35
+     }
+    },
+    "feasibility": {
+     "drift_check_interval_s": 1.0,
+     "video_width": 1920,
+     "grid_spacing_px": 240
+    },
+    "rq1": {
+     "eval_interval_s": 0.5,
+     "sift_match_threshold_px": 6.0,
+     "video_width": 1920
+    },
+    "reference": {
+     "ground_point": "box_center"
+    },
+    "tracking": {
+     "tracker": "CSRT",
+     "reinit_max_centre_error_frac": 0.5,
+     "reinit_min_iou": 0.3,
+     "reinit_min_visible_fraction": 0.5,
+     "kalman": {
+      "q_grid": [
+       100,
+       300,
+       1000,
+       3000,
+       10000,
+       30000,
+       100000,
+       300000,
+       1000000
+      ],
+      "r_gt_px": 0.5,
+      "gate_chi2": 9.21,
+      "max_consecutive_rejects": 3,
+      "max_gap_s": 1.0,
+      "init_speed_std_px_s": 300,
+      "split_on_invalid": true
+     }
+    },
+    "stage_c": {
+     "dev": "data/synthetic/follow_car_dev",
+     "test": [
+      "data/synthetic/follow_car",
+      "data/synthetic/follow_car_s1",
+      "data/synthetic/follow_car_s2",
+      "data/synthetic/follow_car_s3",
+      "data/synthetic/follow_car_s4"
+     ],
+     "registration": {
+      "work_scale": 1.0
+     },
+     "world_px_per_m": 10
+    },
+    "stop_rule": {
+     "alpha": 0.1,
+     "beta": 0.3,
+     "dwell_s": 1.0,
+     "ref_window_s": [
+      3.0,
+      1.0
+     ],
+     "min_valid_fraction": 0.8,
+     "merge_gap_s": 2.0,
+     "exclude_time_s": []
+    },
+    "evaluation": {
+     "event_iou_threshold": 0.3
+    },
+    "synthetic": {
+     "background": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "frame": 0
+     },
+     "frame_size": [
+      1920,
+      1080
+     ],
+     "fps": 24,
+     "seed_stride": 1000,
+     "registration": {
+      "work_scale": 1.0
+     },
+     "eval_interval_s": 1.0,
+     "track_centre_line": [
+      [
+       1650,
+       360
+      ],
+      [
+       1800,
+       395
+      ],
+      [
+       1930,
+       440
+      ],
+      [
+       2030,
+       490
+      ],
+      [
+       2095,
+       570
+      ],
+      [
+       2090,
+       660
+      ],
+      [
+       2030,
+       750
+      ],
+      [
+       1900,
+       820
+      ],
+      [
+       1720,
+       845
+      ],
+      [
+       1560,
+       870
+      ],
+      [
+       1440,
+       920
+      ],
+      [
+       1330,
+       1010
+      ],
+      [
+       1220,
+       1150
+      ],
+      [
+       1140,
+       1300
+      ],
+      [
+       1110,
+       1430
+      ],
+      [
+       1130,
+       1560
+      ],
+      [
+       1200,
+       1680
+      ],
+      [
+       1320,
+       1760
+      ],
+      [
+       1480,
+       1780
+      ],
+      [
+       1700,
+       1700
+      ],
+      [
+       2000,
+       1640
+      ],
+      [
+       2300,
+       1580
+      ],
+      [
+       2600,
+       1520
+      ],
+      [
+       2900,
+       1485
+      ],
+      [
+       3300,
+       1452
+      ]
+     ],
+     "scenarios": {
+      "steady_follow": {
+       "start": {
+        "centre": [
+         1300,
+         800
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "pan_px_s": [
+          30,
+          10
+         ],
+         "rot_deg_s": 0.3,
+         "zoom_per_s": -0.001
+        }
+       ],
+       "jitter": {
+        "pos_px": 0.5,
+        "rot_deg": 0.01,
+        "zoom": 0.0003,
+        "smooth_frames": 4
+       },
+       "noise_sigma": 2.0,
+       "seed": 1
+      },
+      "pan_zoom": {
+       "start": {
+        "centre": [
+         1500,
+         900
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          60,
+          0
+         ],
+         "zoom_per_s": 0.02,
+         "rot_deg_s": 0.5,
+         "tilt_per_s": [
+          0.004,
+          0
+         ]
+        },
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          0,
+          30
+         ],
+         "rot_deg_s": -0.5,
+         "tilt_per_s": [
+          0,
+          0.003
+         ]
+        },
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          -60,
+          -30
+         ],
+         "zoom_per_s": -0.02,
+         "tilt_per_s": [
+          -0.004,
+          -0.003
+         ]
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.0,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 4
+       },
+       "noise_sigma": 2.0,
+       "seed": 2
+      },
+      "fast_pan_blur": {
+       "start": {
+        "centre": [
+         1100,
+         650
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          200,
+          0
+         ],
+         "rot_deg_s": 0.2
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          0,
+          100
+         ]
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          -200,
+          0
+         ],
+         "rot_deg_s": -0.2
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          0,
+          -100
+         ]
+        }
+       ],
+       "jitter": {
+        "pos_px": 2.0,
+        "rot_deg": 0.03,
+        "zoom": 0.0005,
+        "smooth_frames": 2
+       },
+       "blur_samples": 5,
+       "exposure": 0.5,
+       "noise_sigma": 3.0,
+       "seed": 3
+      },
+      "follow_car": {
+       "start": {
+        "zoom": 1.6
+       },
+       "follow": {
+        "lag_s": 0.3,
+        "smoothing_s": 0.5
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "rot_deg_s": 0.1
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.0,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 3
+       },
+       "car": {
+        "speed_profile": [
+         [
+          0,
+          120
+         ],
+         [
+          2.5,
+          80
+         ],
+         [
+          4,
+          80
+         ],
+         [
+          6,
+          180
+         ],
+         [
+          9,
+          180
+         ],
+         [
+          10.5,
+          0
+         ],
+         [
+          14.5,
+          0
+         ],
+         [
+          16,
+          180
+         ],
+         [
+          19,
+          200
+         ],
+         [
+          21,
+          200
+         ],
+         [
+          22,
+          0
+         ],
+         [
+          24.5,
+          0
+         ],
+         [
+          26,
+          200
+         ],
+         [
+          30,
+          200
+         ]
+        ],
+        "size_px": [
+         46,
+         20
+        ],
+        "colour": "#d62828",
+        "body_offset_px": [
+         0,
+         -5
+        ],
+        "shadow_offset_px": [
+         4,
+         3
+        ]
+       },
+       "blur_samples": 3,
+       "exposure": 0.5,
+       "noise_sigma": 2.0,
+       "seed": 4
+      },
+      "follow_car_dev": {
+       "start": {
+        "zoom": 1.5
+       },
+       "follow": {
+        "lag_s": 0.25,
+        "smoothing_s": 0.4
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "rot_deg_s": -0.1
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.2,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 3
+       },
+       "car": {
+        "start_s_px": 600,
+        "speed_profile": [
+         [
+          0,
+          160
+         ],
+         [
+          4,
+          200
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          9,
+          0
+         ],
+         [
+          10.5,
+          180
+         ],
+         [
+          14,
+          180
+         ],
+         [
+          15,
+          60
+         ],
+         [
+          17,
+          60
+         ],
+         [
+          19,
+          200
+         ],
+         [
+          21,
+          200
+         ],
+         [
+          22,
+          0
+         ],
+         [
+          24,
+          0
+         ],
+         [
+          25.5,
+          190
+         ],
+         [
+          30,
+          190
+         ]
+        ],
+        "colour": "#e85d04"
+       },
+       "blur_samples": 3,
+       "exposure": 0.5,
+       "noise_sigma": 2.0,
+       "seed": 5
+      },
+      "follow_car_occluded": {
+       "base": "follow_car",
+       "occluders": [
+        {
+         "kind": "bridge",
+         "time_s": [
+          6.0,
+          7.5
+         ],
+         "half_width_px": 90
+        },
+        {
+         "kind": "shadow",
+         "time_s": [
+          16.0,
+          18.0
+         ],
+         "half_width_px": 90,
+         "strength": 0.55
+        }
+       ]
+      },
+      "follow_car_rival": {
+       "base": "follow_car",
+       "rivals": [
+        {
+         "lateral_px": 30,
+         "gap_px": [
+          [
+           3,
+           -1500
+          ],
+          [
+           13,
+           -200
+          ],
+          [
+           23,
+           200
+          ],
+          [
+           33,
+           1500
+          ]
+         ]
+        }
+       ]
+      },
+      "follow_car_rough": {
+       "base": "follow_car",
+       "difficulty": {
+        "noise_sigma": 8,
+        "blur_px": 16,
+        "jitter_scale": 4,
+        "zoom_rate": 0.1
+       }
+      }
+     }
+    },
+    "rq4": {
+     "shots": {
+      "test": {
+       "scenario": "follow_car",
+       "seeds": [
+        0,
+        1
+       ],
+       "occlusion_start_s": 6.0,
+       "rival_pass_s": 18.0
+      },
+      "dev": {
+       "scenario": "follow_car_dev",
+       "seeds": [
+        0
+       ],
+       "occlusion_start_s": 10.5,
+       "rival_pass_s": 14.0
+      }
+     },
+     "seed_stride": 1000,
+     "factors": {
+      "noise_sigma": [
+       2,
+       6,
+       12,
+       20,
+       32
+      ],
+      "blur_px": [
+       null,
+       12,
+       24,
+       40,
+       64
+      ],
+      "zoom_rate": [
+       0,
+       0.05,
+       0.1,
+       0.2,
+       0.4
+      ],
+      "jitter_scale": [
+       1,
+       4,
+       10,
+       20,
+       40
+      ],
+      "rotation_deg_s": [
+       null,
+       3,
+       6,
+       12,
+       24
+      ],
+      "occlusion_s": [
+       0,
+       0.5,
+       1.0,
+       2.0,
+       3.0
+      ],
+      "rival_offset_m": [
+       null,
+       6,
+       4,
+       3,
+       2.4
+      ]
+     },
+     "workers": 8,
+     "break_thresholds": {
+      "reinits_per_min": 12,
+      "reg_pos_rmse_m": 0.25,
+      "pos_rmse_m": 1.0,
+      "speed_rmse_ms": 1.0,
+      "f1": 0.8
+     },
+     "failure_labels": {
+      "reg_step_px": 0.5,
+      "reg_corner_px": 10.0,
+      "track_iou": 0.3,
+      "pos_err_m": 1.5
+     },
+     "stop_rule_grid": {
+      "alpha": [
+       0.05,
+       0.1,
+       0.15,
+       0.2,
+       0.3
+      ],
+      "beta": [
+       0.2,
+       0.3,
+       0.5
+      ],
+      "dwell_s": [
+       0.5,
+       1.0,
+       1.5
+      ]
+     }
+    },
+    "failures": {
+     "reg_car_sizes": 0.1,
+     "pos_car_sizes": 0.4,
+     "ground_point_car_sizes": 0.3
+    },
+    "rq3_real": {
+     "min_stops": 10,
+     "report_kart_metrics": false
+    },
+    "rq3": {
+     "base_scenario": "follow_car",
+     "families": [
+      "plain",
+      "occluded",
+      "camera",
+      "edge"
+     ],
+     "test_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "dev_seeds": [
+      100,
+      101,
+      102,
+      103
+     ],
+     "definition_dwell_s": 1.0,
+     "workers": 8,
+     "bootstrap": 2000,
+     "stress": {
+      "noise_sigma": 12,
+      "blur_px": 24,
+      "jitter_scale": 10
+     }
+    },
+    "direct_calibration": {
+     "dev_sets": [
+      "rq4",
+      "rq3",
+      "rq3_stress"
+     ],
+     "bad_fit_px": 2.0,
+     "max_false_flag": 0.01,
+     "label_sweep_px": [
+      2,
+      5,
+      10,
+      20
+     ],
+     "grid": {
+      "min_overlap": [
+       0.3
+      ],
+      "min_inliers": [
+       0,
+       50,
+       100,
+       200,
+       400
+      ],
+      "min_inlier_ratio": [
+       0.0,
+       0.1,
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6
+      ],
+      "max_rms_px": [
+       1.0,
+       1.25,
+       1.5,
+       2.0,
+       3.0,
+       null
+      ],
+      "max_correction_px": [
+       10,
+       25,
+       50,
+       100,
+       null
+      ]
+     },
+     "workers": 8,
+     "screen": {
+      "budgets": [
+       0.01,
+       0.02
+      ],
+      "front_ends": {
+       "rq3": "outputs/rq3/shots",
+       "rq3_stress": "outputs/rq3_stress/shots",
+       "rq4": "outputs/rq4/shots"
+      }
+     }
+    },
+    "c1_calibration": {
+     "front_ends": {
+      "rq4": "outputs/a4_direct/final/rq4/shots",
+      "rq3": "outputs/a4_direct/final/rq3/shots",
+      "rq3_stress": "outputs/a4_direct/final/rq3_stress/shots"
+     },
+     "bad_step_px": [
+      0.5,
+      1.0,
+      2.0
+     ],
+     "grid": {
+      "min_inlier_ratio": [
+       0.5,
+       0.45,
+       0.4,
+       0.35,
+       0.3,
+       0.2,
+       0.1,
+       0.0
+      ]
+     },
+     "max_regression": 0.02,
+     "workers": 8
+    },
+    "offtrack": {
+     "ground_point": "lower_centre",
+     "tol_out": 0.15,
+     "tol_back": 0.15,
+     "min_out_s": 0.2,
+     "min_back_s": 0.4,
+     "min_valid_fraction": 0.8,
+     "merge_gap_s": 0.0,
+     "max_chain_frames": 120,
+     "min_step_inlier_ratio": 0.5,
+     "min_chain_quality": 0.7,
+     "event_iou_threshold": 0.3
+    },
+    "real": {
+     "uncalibrated_kmh": false,
+     "kalman": {
+      "tuning": "outputs/stage_c/tuning.json",
+      "synthetic_car_length_px": 69,
+      "car_length_px": 56,
+      "q_from": {
+       "C0": "C2"
+      },
+      "r_from_annotation": null,
+      "tuned": null
+     },
+     "tracker": {
+      "rescale": false,
+      "zoom": "max_sv",
+      "max_scale_change": 0.15,
+      "max_rotation_deg": null,
+      "refine_scale": false,
+      "scale_margin": 1.25,
+      "min_match_ncc": 0.4,
+      "coast_restart_frames": null,
+      "fill_overlays": true
+     },
+     "monitor": {
+      "zoom": "max_sv",
+      "border_margin_px": 3,
+      "lost_after_s": 0.5,
+      "max_size_ratio": 1.5,
+      "jump_window_s": 0.25,
+      "max_jump": 0.5,
+      "max_appearance_dist": 0.65,
+      "moving_speed": 1.5,
+      "moving_window_s": 0.5,
+      "parked_window_s": 0.2,
+      "parked_ratio": 0.25,
+      "max_decel": 9.0,
+      "max_recent_dist": 0.6,
+      "recent_tau_s": 1.0,
+      "occluded_hold_s": 0.12,
+      "max_overlay_overlap": 0.3
+     },
+     "reacquire": {
+      "enabled": true,
+      "after": [
+       "csrt_fail",
+       "parked",
+       "occluded",
+       "on_overlay",
+       "hidden"
+      ],
+      "sources": [
+       "template",
+       "motion"
+      ],
+      "max_lost_s": 4.0,
+      "work_width": 960,
+      "radius": 2.0,
+      "radius_growth": 12.0,
+      "template_radius_growth": 4.0,
+      "min_template_ncc": 0.6,
+      "diff_gap": 3,
+      "min_size": 0.85,
+      "max_size": 3.5,
+      "max_probes": 5,
+      "confirm_frames": 4,
+      "min_speed": 1.5,
+      "min_foreground": 0.2,
+      "relearn_s": 1.0
+     },
+     "stop_guard": {
+      "sample_s": 0.5,
+      "margin_s": 1.0,
+      "check_frames": 5,
+      "min_background_ncc": 0.8
+     },
+     "approx_px_per_m": 12.2,
+     "review_video_width": 1920,
+     "local": {
+      "min_step_inlier_ratio": 0.5,
+      "restart_at_reinit": true,
+      "synthetic_car_size_px": 45.5,
+      "init_speed_std_cs_s": 6.6,
+      "car_size_m": 2.9,
+      "size": {
+       "zoom_std": 0.01,
+       "bias_std": 0.02,
+       "bias_drift_std": 0.0005,
+       "box_std": 0.25,
+       "reinit_box_std": 0.05,
+       "gap_std": 0.5
+      },
+      "background_max_chain_frames": 120
+     }
+    },
+    "real_shots": {
+     "shot01": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 0,
+      "init_box": [
+       112,
+       106,
+       56,
+       24
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "shot01_pack": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 432,
+      "init_box": [
+       1158,
+       87,
+       46,
+       33
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "shot01_green_pair": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 480,
+      "init_box": [
+       1268,
+       162,
+       29,
+       38
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "solberg_crash": {
+      "video": "data/raw/solberg_crash.mp4",
+      "init_frame": 11,
+      "init_box": [
+       1568,
+       888,
+       176,
+       114
+      ],
+      "reinit_boxes": {
+       "20": [
+        1697,
+        856,
+        100,
+        75
+       ],
+       "40": [
+        1925,
+        835,
+        65,
+        50
+       ],
+       "148": [
+        1266,
+        726,
+        58,
+        33
+       ],
+       "160": [
+        1100,
+        752,
+        115,
+        55
+       ],
+       "208": [
+        1290,
+        945,
+        390,
+        205
+       ],
+       "240": [
+        2230,
+        1050,
+        200,
+        260
+       ],
+       "256": [
+        1825,
+        905,
+        220,
+        260
+       ],
+       "272": [
+        1740,
+        1000,
+        370,
+        300
+       ],
+       "290": [
+        1050,
+        880,
+        350,
+        320
+       ]
+      },
+      "end_frame": null,
+      "overlay_boxes": [
+       [
+        100,
+        105,
+        470,
+        160
+       ],
+       [
+        535,
+        1440,
+        260,
+        100
+       ]
+      ],
+      "hidden_spans": [
+       [
+        165,
+        207
+       ],
+       [
+        259,
+        268
+       ]
+      ],
+      "car_length_px": 150,
+      "approx_px_per_m": 37,
+      "reference": "local",
+      "car_size_m": 2.7,
+      "events": "人工标注/专项事件标注/solberg_crash/events.csv",
+      "registration": {
+       "keyframe_max_zoom": 0.1,
+       "keyframe_max_rotation_deg": 5,
+       "keyframe_min_overlap": 0.8,
+       "direct": {
+        "max_rms_px": 3.0
+       }
+      }
+     },
+     "hua3": {
+      "video": "data/raw/hua3.mp4",
+      "init_frame": 0,
+      "init_box": [
+       1643,
+       1188,
+       86,
+       34
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 86,
+      "approx_px_per_m": null
+     },
+     "bend_race": {
+      "video": "data/raw/bend_race.mp4",
+      "init_frame": 0,
+      "init_box": [
+       2383,
+       30,
+       78,
+       59
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 78,
+      "approx_px_per_m": null
+     },
+     "hua2": {
+      "video": "data/raw/hua2.mp4",
+      "init_frame": 0,
+      "init_box": [
+       3078,
+       1130,
+       107,
+       45
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 107,
+      "approx_px_per_m": null,
+      "stop_zones": "configs/race_areas/candidates/hua2_candidate.yaml"
+     },
+     "track_parking": {
+      "video": "data/raw/track_parking.mp4",
+      "init_frame": 0,
+      "init_box": [
+       840,
+       305,
+       18,
+       9
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 18,
+      "approx_px_per_m": null
+     },
+     "karting": {
+      "video": "data/raw/karting.mp4",
+      "init_frame": 0,
+      "init_box": [
+       1328,
+       883,
+       45,
+       23
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 45,
+      "approx_px_per_m": null,
+      "car_size_m": 1.6
+     }
+    }
+   },
+   "inputs": {
+    "configs/default.yaml": {
+     "size": 40261,
+     "sha256": "9eff4fb5c3e5317b5c184698ef0cf750e68a96b6db3e9aef38619964076980c9"
+    },
+    "configs/splits.yaml": {
+     "size": 14304,
+     "sha256": "288f3ee91de94b10215db5eff004939a5a4d9fac0af93833357159eea1dcd0cb"
+    },
+    "data/annotations/bend_race/repeat_boxes.csv": {
+     "size": 3608,
+     "sha256": "628ba059345414ec77da481cb752786ce7cc168446816395b7a547ad75d76498"
+    },
+    "data/annotations/hua3/repeat_boxes.csv": {
+     "size": 3607,
+     "sha256": "aa718c2afd99d7599f46f32cd91d41bdf11317d410910c38f8ad3917e20e9405"
+    }
+   },
+   "output_roots": [
+    "outputs/annotation_jitter",
+    "configs"
+   ]
+  },
+  "20261207T165112-1cb6ad": {
+   "run_id": "20261207T165112-1cb6ad",
+   "script": "tune_real_kalman.py",
+   "argv": [
+    "scripts/tune_real_kalman.py",
+    "--config",
+    "/private/tmp/claude-501/-Users-yuxuanwei-Desktop-racing-detect-project/dfb79f22-22d3-4d15-8466-eb4f0838451a/scratchpad/ann/cfg_c2r.yaml",
+    "--write"
+   ],
+   "args": {
+    "config": "/private/tmp/claude-501/-Users-yuxuanwei-Desktop-racing-detect-project/dfb79f22-22d3-4d15-8466-eb4f0838451a/scratchpad/ann/cfg_c2r.yaml",
+    "entries": null,
+    "criterion": "nis",
+    "grid": [
+     0.01,
+     0.03,
+     0.1,
+     0.3,
+     1,
+     3,
+     10,
+     30,
+     100,
+     300,
+     1000
+    ],
+    "write": true
+   },
+   "cwd": "/Users/yuxuanwei/Desktop/racing detect project",
+   "started": "2026-12-07T16:51:12-05:00",
+   "finished": "2026-12-07T16:51:13-05:00",
+   "duration_s": 1.3,
+   "status": "ok",
+   "code": {
+    "commit": "58474ad107771ff2a25df412934f45647eb19c99",
+    "describe": "58474ad-dirty",
+    "uncommitted_changes": true,
+    "changed_files": 100,
+    "digest": "faa322a30277bfc72c61d0ba9812a6b2e386b63243e2ef2cdc52fd3f2f7634b7",
+    "digest_files": 150,
+    "digest_of": [
+     "src",
+     "scripts",
+     "configs"
+    ]
+   },
+   "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "libraries": {
+     "numpy": "2.5.4",
+     "opencv-contrib-python": "5.0.0.93",
+     "pandas": "3.0.6",
+     "scipy": "1.18.1",
+     "matplotlib": "3.11.2"
+    }
+   },
+   "config_path": "/private/tmp/claude-501/-Users-yuxuanwei-Desktop-racing-detect-project/dfb79f22-22d3-4d15-8466-eb4f0838451a/scratchpad/ann/cfg_c2r.yaml",
+   "config_digest": "0fa0e31f7b0e0faf",
+   "config": {
+    "paths": {
+     "data": "data",
+     "outputs": "outputs"
+    },
+    "video": {
+     "path": "data/raw/shot01_aerial.mp4",
+     "shot_id": "shot01"
+    },
+    "registration": {
+     "work_scale": 0.5,
+     "max_corners": 1500,
+     "quality_level": 0.01,
+     "min_distance": 8,
+     "grid": [
+      8,
+      6
+     ],
+     "redetect": "every_frame",
+     "min_corners_per_frame": 1000,
+     "klt_win_size": 21,
+     "klt_max_level": 3,
+     "klt_fb_max_err_px": 1.0,
+     "ransac_reproj_threshold_px": 2.0,
+     "ransac_confidence": 0.99,
+     "car_mask_dilation_px": 20,
+     "keyframe_interval_s": 2.0,
+     "direct": {
+      "min_overlap": 0.3,
+      "min_inliers": 100,
+      "min_inlier_ratio": 0.5,
+      "max_rms_px": 2.0,
+      "max_correction_px": 50.0
+     },
+     "direct_valid": {
+      "min_inliers": 0,
+      "min_inlier_ratio": 0.1,
+      "max_correction_px": 25
+     },
+     "quality": {
+      "min_inliers": 100,
+      "min_inlier_ratio": 0.5,
+      "max_rms_px": 2.0,
+      "max_scale_change": 0.05,
+      "max_rotation_deg": 2.0
+     },
+     "quality_valid": {
+      "min_inlier_ratio": 0.35
+     }
+    },
+    "feasibility": {
+     "drift_check_interval_s": 1.0,
+     "video_width": 1920,
+     "grid_spacing_px": 240
+    },
+    "rq1": {
+     "eval_interval_s": 0.5,
+     "sift_match_threshold_px": 6.0,
+     "video_width": 1920
+    },
+    "reference": {
+     "ground_point": "box_center"
+    },
+    "tracking": {
+     "tracker": "CSRT",
+     "reinit_max_centre_error_frac": 0.5,
+     "reinit_min_iou": 0.3,
+     "reinit_min_visible_fraction": 0.5,
+     "kalman": {
+      "q_grid": [
+       100,
+       300,
+       1000,
+       3000,
+       10000,
+       30000,
+       100000,
+       300000,
+       1000000
+      ],
+      "r_gt_px": 0.5,
+      "gate_chi2": 9.21,
+      "max_consecutive_rejects": 3,
+      "max_gap_s": 1.0,
+      "init_speed_std_px_s": 300,
+      "split_on_invalid": true
+     }
+    },
+    "stage_c": {
+     "dev": "data/synthetic/follow_car_dev",
+     "test": [
+      "data/synthetic/follow_car",
+      "data/synthetic/follow_car_s1",
+      "data/synthetic/follow_car_s2",
+      "data/synthetic/follow_car_s3",
+      "data/synthetic/follow_car_s4"
+     ],
+     "registration": {
+      "work_scale": 1.0
+     },
+     "world_px_per_m": 10
+    },
+    "stop_rule": {
+     "alpha": 0.1,
+     "beta": 0.3,
+     "dwell_s": 1.0,
+     "ref_window_s": [
+      3.0,
+      1.0
+     ],
+     "min_valid_fraction": 0.8,
+     "merge_gap_s": 2.0,
+     "exclude_time_s": []
+    },
+    "evaluation": {
+     "event_iou_threshold": 0.3
+    },
+    "synthetic": {
+     "background": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "frame": 0
+     },
+     "frame_size": [
+      1920,
+      1080
+     ],
+     "fps": 24,
+     "seed_stride": 1000,
+     "registration": {
+      "work_scale": 1.0
+     },
+     "eval_interval_s": 1.0,
+     "track_centre_line": [
+      [
+       1650,
+       360
+      ],
+      [
+       1800,
+       395
+      ],
+      [
+       1930,
+       440
+      ],
+      [
+       2030,
+       490
+      ],
+      [
+       2095,
+       570
+      ],
+      [
+       2090,
+       660
+      ],
+      [
+       2030,
+       750
+      ],
+      [
+       1900,
+       820
+      ],
+      [
+       1720,
+       845
+      ],
+      [
+       1560,
+       870
+      ],
+      [
+       1440,
+       920
+      ],
+      [
+       1330,
+       1010
+      ],
+      [
+       1220,
+       1150
+      ],
+      [
+       1140,
+       1300
+      ],
+      [
+       1110,
+       1430
+      ],
+      [
+       1130,
+       1560
+      ],
+      [
+       1200,
+       1680
+      ],
+      [
+       1320,
+       1760
+      ],
+      [
+       1480,
+       1780
+      ],
+      [
+       1700,
+       1700
+      ],
+      [
+       2000,
+       1640
+      ],
+      [
+       2300,
+       1580
+      ],
+      [
+       2600,
+       1520
+      ],
+      [
+       2900,
+       1485
+      ],
+      [
+       3300,
+       1452
+      ]
+     ],
+     "scenarios": {
+      "steady_follow": {
+       "start": {
+        "centre": [
+         1300,
+         800
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "pan_px_s": [
+          30,
+          10
+         ],
+         "rot_deg_s": 0.3,
+         "zoom_per_s": -0.001
+        }
+       ],
+       "jitter": {
+        "pos_px": 0.5,
+        "rot_deg": 0.01,
+        "zoom": 0.0003,
+        "smooth_frames": 4
+       },
+       "noise_sigma": 2.0,
+       "seed": 1
+      },
+      "pan_zoom": {
+       "start": {
+        "centre": [
+         1500,
+         900
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          60,
+          0
+         ],
+         "zoom_per_s": 0.02,
+         "rot_deg_s": 0.5,
+         "tilt_per_s": [
+          0.004,
+          0
+         ]
+        },
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          0,
+          30
+         ],
+         "rot_deg_s": -0.5,
+         "tilt_per_s": [
+          0,
+          0.003
+         ]
+        },
+        {
+         "duration_s": 10,
+         "pan_px_s": [
+          -60,
+          -30
+         ],
+         "zoom_per_s": -0.02,
+         "tilt_per_s": [
+          -0.004,
+          -0.003
+         ]
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.0,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 4
+       },
+       "noise_sigma": 2.0,
+       "seed": 2
+      },
+      "fast_pan_blur": {
+       "start": {
+        "centre": [
+         1100,
+         650
+        ]
+       },
+       "segments": [
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          200,
+          0
+         ],
+         "rot_deg_s": 0.2
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          0,
+          100
+         ]
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          -200,
+          0
+         ],
+         "rot_deg_s": -0.2
+        },
+        {
+         "duration_s": 7.5,
+         "pan_px_s": [
+          0,
+          -100
+         ]
+        }
+       ],
+       "jitter": {
+        "pos_px": 2.0,
+        "rot_deg": 0.03,
+        "zoom": 0.0005,
+        "smooth_frames": 2
+       },
+       "blur_samples": 5,
+       "exposure": 0.5,
+       "noise_sigma": 3.0,
+       "seed": 3
+      },
+      "follow_car": {
+       "start": {
+        "zoom": 1.6
+       },
+       "follow": {
+        "lag_s": 0.3,
+        "smoothing_s": 0.5
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "rot_deg_s": 0.1
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.0,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 3
+       },
+       "car": {
+        "speed_profile": [
+         [
+          0,
+          120
+         ],
+         [
+          2.5,
+          80
+         ],
+         [
+          4,
+          80
+         ],
+         [
+          6,
+          180
+         ],
+         [
+          9,
+          180
+         ],
+         [
+          10.5,
+          0
+         ],
+         [
+          14.5,
+          0
+         ],
+         [
+          16,
+          180
+         ],
+         [
+          19,
+          200
+         ],
+         [
+          21,
+          200
+         ],
+         [
+          22,
+          0
+         ],
+         [
+          24.5,
+          0
+         ],
+         [
+          26,
+          200
+         ],
+         [
+          30,
+          200
+         ]
+        ],
+        "size_px": [
+         46,
+         20
+        ],
+        "colour": "#d62828",
+        "body_offset_px": [
+         0,
+         -5
+        ],
+        "shadow_offset_px": [
+         4,
+         3
+        ]
+       },
+       "blur_samples": 3,
+       "exposure": 0.5,
+       "noise_sigma": 2.0,
+       "seed": 4
+      },
+      "follow_car_dev": {
+       "start": {
+        "zoom": 1.5
+       },
+       "follow": {
+        "lag_s": 0.25,
+        "smoothing_s": 0.4
+       },
+       "segments": [
+        {
+         "duration_s": 30,
+         "rot_deg_s": -0.1
+        }
+       ],
+       "jitter": {
+        "pos_px": 1.2,
+        "rot_deg": 0.02,
+        "zoom": 0.0005,
+        "smooth_frames": 3
+       },
+       "car": {
+        "start_s_px": 600,
+        "speed_profile": [
+         [
+          0,
+          160
+         ],
+         [
+          4,
+          200
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          9,
+          0
+         ],
+         [
+          10.5,
+          180
+         ],
+         [
+          14,
+          180
+         ],
+         [
+          15,
+          60
+         ],
+         [
+          17,
+          60
+         ],
+         [
+          19,
+          200
+         ],
+         [
+          21,
+          200
+         ],
+         [
+          22,
+          0
+         ],
+         [
+          24,
+          0
+         ],
+         [
+          25.5,
+          190
+         ],
+         [
+          30,
+          190
+         ]
+        ],
+        "colour": "#e85d04"
+       },
+       "blur_samples": 3,
+       "exposure": 0.5,
+       "noise_sigma": 2.0,
+       "seed": 5
+      },
+      "follow_car_occluded": {
+       "base": "follow_car",
+       "occluders": [
+        {
+         "kind": "bridge",
+         "time_s": [
+          6.0,
+          7.5
+         ],
+         "half_width_px": 90
+        },
+        {
+         "kind": "shadow",
+         "time_s": [
+          16.0,
+          18.0
+         ],
+         "half_width_px": 90,
+         "strength": 0.55
+        }
+       ]
+      },
+      "follow_car_rival": {
+       "base": "follow_car",
+       "rivals": [
+        {
+         "lateral_px": 30,
+         "gap_px": [
+          [
+           3,
+           -1500
+          ],
+          [
+           13,
+           -200
+          ],
+          [
+           23,
+           200
+          ],
+          [
+           33,
+           1500
+          ]
+         ]
+        }
+       ]
+      },
+      "follow_car_rough": {
+       "base": "follow_car",
+       "difficulty": {
+        "noise_sigma": 8,
+        "blur_px": 16,
+        "jitter_scale": 4,
+        "zoom_rate": 0.1
+       }
+      }
+     }
+    },
+    "rq4": {
+     "shots": {
+      "test": {
+       "scenario": "follow_car",
+       "seeds": [
+        0,
+        1
+       ],
+       "occlusion_start_s": 6.0,
+       "rival_pass_s": 18.0
+      },
+      "dev": {
+       "scenario": "follow_car_dev",
+       "seeds": [
+        0
+       ],
+       "occlusion_start_s": 10.5,
+       "rival_pass_s": 14.0
+      }
+     },
+     "seed_stride": 1000,
+     "factors": {
+      "noise_sigma": [
+       2,
+       6,
+       12,
+       20,
+       32
+      ],
+      "blur_px": [
+       null,
+       12,
+       24,
+       40,
+       64
+      ],
+      "zoom_rate": [
+       0,
+       0.05,
+       0.1,
+       0.2,
+       0.4
+      ],
+      "jitter_scale": [
+       1,
+       4,
+       10,
+       20,
+       40
+      ],
+      "rotation_deg_s": [
+       null,
+       3,
+       6,
+       12,
+       24
+      ],
+      "occlusion_s": [
+       0,
+       0.5,
+       1.0,
+       2.0,
+       3.0
+      ],
+      "rival_offset_m": [
+       null,
+       6,
+       4,
+       3,
+       2.4
+      ]
+     },
+     "workers": 8,
+     "break_thresholds": {
+      "reinits_per_min": 12,
+      "reg_pos_rmse_m": 0.25,
+      "pos_rmse_m": 1.0,
+      "speed_rmse_ms": 1.0,
+      "f1": 0.8
+     },
+     "failure_labels": {
+      "reg_step_px": 0.5,
+      "reg_corner_px": 10.0,
+      "track_iou": 0.3,
+      "pos_err_m": 1.5
+     },
+     "stop_rule_grid": {
+      "alpha": [
+       0.05,
+       0.1,
+       0.15,
+       0.2,
+       0.3
+      ],
+      "beta": [
+       0.2,
+       0.3,
+       0.5
+      ],
+      "dwell_s": [
+       0.5,
+       1.0,
+       1.5
+      ]
+     }
+    },
+    "failures": {
+     "reg_car_sizes": 0.1,
+     "pos_car_sizes": 0.4,
+     "ground_point_car_sizes": 0.3
+    },
+    "rq3_real": {
+     "min_stops": 10,
+     "report_kart_metrics": false
+    },
+    "rq3": {
+     "base_scenario": "follow_car",
+     "families": [
+      "plain",
+      "occluded",
+      "camera",
+      "edge"
+     ],
+     "test_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "dev_seeds": [
+      100,
+      101,
+      102,
+      103
+     ],
+     "definition_dwell_s": 1.0,
+     "workers": 8,
+     "bootstrap": 2000,
+     "stress": {
+      "noise_sigma": 12,
+      "blur_px": 24,
+      "jitter_scale": 10
+     }
+    },
+    "direct_calibration": {
+     "dev_sets": [
+      "rq4",
+      "rq3",
+      "rq3_stress"
+     ],
+     "bad_fit_px": 2.0,
+     "max_false_flag": 0.01,
+     "label_sweep_px": [
+      2,
+      5,
+      10,
+      20
+     ],
+     "grid": {
+      "min_overlap": [
+       0.3
+      ],
+      "min_inliers": [
+       0,
+       50,
+       100,
+       200,
+       400
+      ],
+      "min_inlier_ratio": [
+       0.0,
+       0.1,
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6
+      ],
+      "max_rms_px": [
+       1.0,
+       1.25,
+       1.5,
+       2.0,
+       3.0,
+       null
+      ],
+      "max_correction_px": [
+       10,
+       25,
+       50,
+       100,
+       null
+      ]
+     },
+     "workers": 8,
+     "screen": {
+      "budgets": [
+       0.01,
+       0.02
+      ],
+      "front_ends": {
+       "rq3": "outputs/rq3/shots",
+       "rq3_stress": "outputs/rq3_stress/shots",
+       "rq4": "outputs/rq4/shots"
+      }
+     }
+    },
+    "c1_calibration": {
+     "front_ends": {
+      "rq4": "outputs/a4_direct/final/rq4/shots",
+      "rq3": "outputs/a4_direct/final/rq3/shots",
+      "rq3_stress": "outputs/a4_direct/final/rq3_stress/shots"
+     },
+     "bad_step_px": [
+      0.5,
+      1.0,
+      2.0
+     ],
+     "grid": {
+      "min_inlier_ratio": [
+       0.5,
+       0.45,
+       0.4,
+       0.35,
+       0.3,
+       0.2,
+       0.1,
+       0.0
+      ]
+     },
+     "max_regression": 0.02,
+     "workers": 8
+    },
+    "offtrack": {
+     "ground_point": "lower_centre",
+     "tol_out": 0.15,
+     "tol_back": 0.15,
+     "min_out_s": 0.2,
+     "min_back_s": 0.4,
+     "min_valid_fraction": 0.8,
+     "merge_gap_s": 0.0,
+     "max_chain_frames": 120,
+     "min_step_inlier_ratio": 0.5,
+     "min_chain_quality": 0.7,
+     "event_iou_threshold": 0.3
+    },
+    "real": {
+     "uncalibrated_kmh": false,
+     "kalman": {
+      "tuning": "outputs/stage_c/tuning.json",
+      "synthetic_car_length_px": 69,
+      "car_length_px": 56,
+      "q_from": {
+       "C0": "C2"
+      },
+      "r_from_annotation": "configs/real_kalman_r.yaml",
+      "tuned": null
+     },
+     "tracker": {
+      "rescale": false,
+      "zoom": "max_sv",
+      "max_scale_change": 0.15,
+      "max_rotation_deg": null,
+      "refine_scale": false,
+      "scale_margin": 1.25,
+      "min_match_ncc": 0.4,
+      "coast_restart_frames": null,
+      "fill_overlays": true
+     },
+     "monitor": {
+      "zoom": "max_sv",
+      "border_margin_px": 3,
+      "lost_after_s": 0.5,
+      "max_size_ratio": 1.5,
+      "jump_window_s": 0.25,
+      "max_jump": 0.5,
+      "max_appearance_dist": 0.65,
+      "moving_speed": 1.5,
+      "moving_window_s": 0.5,
+      "parked_window_s": 0.2,
+      "parked_ratio": 0.25,
+      "max_decel": 9.0,
+      "max_recent_dist": 0.6,
+      "recent_tau_s": 1.0,
+      "occluded_hold_s": 0.12,
+      "max_overlay_overlap": 0.3
+     },
+     "reacquire": {
+      "enabled": true,
+      "after": [
+       "csrt_fail",
+       "parked",
+       "occluded",
+       "on_overlay",
+       "hidden"
+      ],
+      "sources": [
+       "template",
+       "motion"
+      ],
+      "max_lost_s": 4.0,
+      "work_width": 960,
+      "radius": 2.0,
+      "radius_growth": 12.0,
+      "template_radius_growth": 4.0,
+      "min_template_ncc": 0.6,
+      "diff_gap": 3,
+      "min_size": 0.85,
+      "max_size": 3.5,
+      "max_probes": 5,
+      "confirm_frames": 4,
+      "min_speed": 1.5,
+      "min_foreground": 0.2,
+      "relearn_s": 1.0
+     },
+     "stop_guard": {
+      "sample_s": 0.5,
+      "margin_s": 1.0,
+      "check_frames": 5,
+      "min_background_ncc": 0.8
+     },
+     "approx_px_per_m": 12.2,
+     "review_video_width": 1920,
+     "local": {
+      "min_step_inlier_ratio": 0.5,
+      "restart_at_reinit": true,
+      "synthetic_car_size_px": 45.5,
+      "init_speed_std_cs_s": 6.6,
+      "car_size_m": 2.9,
+      "size": {
+       "zoom_std": 0.01,
+       "bias_std": 0.02,
+       "bias_drift_std": 0.0005,
+       "box_std": 0.25,
+       "reinit_box_std": 0.05,
+       "gap_std": 0.5
+      },
+      "background_max_chain_frames": 120
+     }
+    },
+    "real_shots": {
+     "shot01": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 0,
+      "init_box": [
+       112,
+       106,
+       56,
+       24
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "shot01_pack": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 432,
+      "init_box": [
+       1158,
+       87,
+       46,
+       33
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "shot01_green_pair": {
+      "video": "data/raw/shot01_aerial.mp4",
+      "init_frame": 480,
+      "init_box": [
+       1268,
+       162,
+       29,
+       38
+      ],
+      "reinit_boxes": {},
+      "end_frame": null
+     },
+     "solberg_crash": {
+      "video": "data/raw/solberg_crash.mp4",
+      "init_frame": 11,
+      "init_box": [
+       1568,
+       888,
+       176,
+       114
+      ],
+      "reinit_boxes": {
+       "20": [
+        1697,
+        856,
+        100,
+        75
+       ],
+       "40": [
+        1925,
+        835,
+        65,
+        50
+       ],
+       "148": [
+        1266,
+        726,
+        58,
+        33
+       ],
+       "160": [
+        1100,
+        752,
+        115,
+        55
+       ],
+       "208": [
+        1290,
+        945,
+        390,
+        205
+       ],
+       "240": [
+        2230,
+        1050,
+        200,
+        260
+       ],
+       "256": [
+        1825,
+        905,
+        220,
+        260
+       ],
+       "272": [
+        1740,
+        1000,
+        370,
+        300
+       ],
+       "290": [
+        1050,
+        880,
+        350,
+        320
+       ]
+      },
+      "end_frame": null,
+      "overlay_boxes": [
+       [
+        100,
+        105,
+        470,
+        160
+       ],
+       [
+        535,
+        1440,
+        260,
+        100
+       ]
+      ],
+      "hidden_spans": [
+       [
+        165,
+        207
+       ],
+       [
+        259,
+        268
+       ]
+      ],
+      "car_length_px": 150,
+      "approx_px_per_m": 37,
+      "reference": "local",
+      "car_size_m": 2.7,
+      "events": "人工标注/专项事件标注/solberg_crash/events.csv",
+      "registration": {
+       "keyframe_max_zoom": 0.1,
+       "keyframe_max_rotation_deg": 5,
+       "keyframe_min_overlap": 0.8,
+       "direct": {
+        "max_rms_px": 3.0
+       }
+      }
+     },
+     "hua3": {
+      "video": "data/raw/hua3.mp4",
+      "init_frame": 0,
+      "init_box": [
+       1643,
+       1188,
+       86,
+       34
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 86,
+      "approx_px_per_m": null
+     },
+     "bend_race": {
+      "video": "data/raw/bend_race.mp4",
+      "init_frame": 0,
+      "init_box": [
+       2383,
+       30,
+       78,
+       59
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 78,
+      "approx_px_per_m": null
+     },
+     "hua2": {
+      "video": "data/raw/hua2.mp4",
+      "init_frame": 0,
+      "init_box": [
+       3078,
+       1130,
+       107,
+       45
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 107,
+      "approx_px_per_m": null,
+      "stop_zones": "configs/race_areas/candidates/hua2_candidate.yaml"
+     },
+     "track_parking": {
+      "video": "data/raw/track_parking.mp4",
+      "init_frame": 0,
+      "init_box": [
+       840,
+       305,
+       18,
+       9
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 18,
+      "approx_px_per_m": null
+     },
+     "karting": {
+      "video": "data/raw/karting.mp4",
+      "init_frame": 0,
+      "init_box": [
+       1328,
+       883,
+       45,
+       23
+      ],
+      "reinit_boxes": {},
+      "end_frame": null,
+      "car_length_px": 45,
+      "approx_px_per_m": null,
+      "car_size_m": 1.6
+     }
+    }
+   },
+   "inputs": {
+    "/private/tmp/claude-501/-Users-yuxuanwei-Desktop-racing-detect-project/dfb79f22-22d3-4d15-8466-eb4f0838451a/scratchpad/ann/cfg_c2r.yaml": {
+     "size": 145,
+     "sha256": "28bf83d09dd2337565d02fc4c4b8222e57065f529e382135083e3e80c0ff3b4e"
+    },
+    "configs/default.yaml": {
+     "size": 40261,
+     "sha256": "9eff4fb5c3e5317b5c184698ef0cf750e68a96b6db3e9aef38619964076980c9"
+    },
+    "configs/real_kalman_r.yaml": {
+     "size": 227,
+     "sha256": "f4c66fd6e736aab8801010fb7c979dda180b6e4dab306593a3f2094989723080"
+    },
+    "configs/splits.yaml": {
+     "size": 14304,
+     "sha256": "288f3ee91de94b10215db5eff004939a5a4d9fac0af93833357159eea1dcd0cb"
+    },
+    "outputs/real/bend_race/front_end.npz": {
+     "size": 198698,
+     "sha256": "6bb655016614630dbe90fd77b08ffc5f4d058b2fa95a18ae8b0771689b8e461f"
+    },
+    "outputs/real/hua3/front_end.npz": {
+     "size": 133746,
+     "sha256": "361d7cbdd82b4428f4214facefaa7fd997bcf00f1ae9e2d4977f101057a01822"
+    },
+    "outputs/real/shot01/front_end.npz": {
+     "size": 169851,
+     "sha256": "d1e3c8e35265bffee64af0a717e658c57bdfeeff1c51275ebe1fa32cee40b292"
+    },
+    "outputs/real/shot01_green_pair/front_end.npz": {
+     "size": 134752,
+     "sha256": "48bef08a6944fefb070ded6f6fc2d2c55c3eabe9088debd04dbda0dc870f336a"
+    },
+    "outputs/real/shot01_pack/front_end.npz": {
+     "size": 136538,
+     "sha256": "e458015be1db9d9cc7d7e52f1ce11f0874495f8459c3f7703d1c3ee78b58b463"
+    }
+   },
+   "output_roots": [
+    "outputs/real_kalman_tuning",
+    "configs"
+   ]
+  }
+ }
+}

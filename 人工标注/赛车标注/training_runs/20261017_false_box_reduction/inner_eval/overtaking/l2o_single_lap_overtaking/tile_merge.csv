@@ -1,0 +1,9 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,cut_orphans
+素材/航拍超车素材.mov,model.onnx,nms,car,0.3,0.5,0.8,4.0,0.25,163,480,159,4,321,0.331,0.975,0.495,0.869,0.807,0.825,3.915,0,,2,1.0,161,0.975,0.0,0.0,0.0,83.0,230.0,8.0,5
+素材/航拍超车素材.mov,model.onnx,nms,car_iou03,0.3,0.3,0.8,4.0,0.25,163,480,162,1,318,0.338,0.994,0.504,0.885,0.79,0.822,3.878,0,,2,1.0,161,0.994,,,,,,,5
+素材/航拍超车素材.mov,model.onnx,nms,car@0.1,0.1,0.5,0.8,4.0,0.25,163,1379,160,3,1219,0.116,0.982,0.208,0.869,0.806,0.824,14.866,0,,2,1.0,161,0.981,,,,,,,5
+素材/航拍超车素材.mov,model.onnx,nms,car@0.5,0.5,0.5,0.8,4.0,0.25,163,331,159,4,172,0.48,0.975,0.644,0.869,0.807,0.825,2.098,0,,2,1.0,161,0.975,,,,,,,5
+素材/航拍超车素材.mov,model.onnx,contained,car,0.3,0.5,0.8,4.0,0.25,163,295,159,4,136,0.539,0.975,0.694,0.885,0.807,0.825,1.659,0,,2,1.0,161,0.975,0.0,0.0,0.0,80.0,48.0,8.0,5
+素材/航拍超车素材.mov,model.onnx,contained,car_iou03,0.3,0.3,0.8,4.0,0.25,163,295,162,1,133,0.549,0.994,0.707,0.901,0.79,0.822,1.622,0,,2,1.0,161,0.994,,,,,,,5
+素材/航拍超车素材.mov,model.onnx,contained,car@0.1,0.1,0.5,0.8,4.0,0.25,163,972,160,3,812,0.165,0.982,0.282,0.885,0.806,0.824,9.902,0,,2,1.0,161,0.981,,,,,,,5
+素材/航拍超车素材.mov,model.onnx,contained,car@0.5,0.5,0.5,0.8,4.0,0.25,163,244,159,4,85,0.652,0.975,0.781,0.885,0.807,0.825,1.037,0,,2,1.0,161,0.975,,,,,,,5

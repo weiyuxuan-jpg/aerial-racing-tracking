@@ -1,0 +1,125 @@
+{
+ "video": "素材/航拍赛车画面3.mp4",
+ "truth": "人工标注/model_comparison_20261017/truth_copies/航拍赛车画面3_truth_for_eval.csv",
+ "pred": "人工标注/model_comparison_20261017/current_yolox_l/航拍赛车画面3/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "score_threshold": 0.3,
+ "iou": 0.5,
+ "full_frame": {
+  "frames_scored": 32,
+  "true_boxes": 336,
+  "true_positives": 327,
+  "misses": 9,
+  "false_boxes": 600,
+  "precision": 0.353,
+  "recall": 0.973,
+  "f1": 0.518,
+  "ap": 0.709,
+  "matched_iou_mean": 0.93
+ },
+ "attribution": "hits/misses by the truth box's centre zone, false boxes by the predicted box's centre zone; one full-frame matching, no re-matching",
+ "race_area": {
+  "config": "configs/race_areas/candidates/hua3_candidate.yaml",
+  "status": "candidate",
+  "provisional": true
+ },
+ "in_area": {
+  "true_boxes": 336,
+  "true_positives": 327,
+  "misses": 9,
+  "false_boxes": 103,
+  "precision": 0.76,
+  "recall": 0.973,
+  "f1": 0.854,
+  "ap": 0.938
+ },
+ "outside_area": {
+  "true_boxes": 0,
+  "true_positives": 0,
+  "misses": 0,
+  "false_boxes": 497,
+  "precision": 0.0,
+  "recall": null,
+  "f1": 0.0,
+  "ap": null
+ },
+ "outside_by_zone": {
+  "auto_static_00": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 323
+  },
+  "auto_static_01": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 41
+  },
+  "auto_static_07": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 23
+  },
+  "auto_static_08": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 24
+  },
+  "auto_static_13": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 10
+  },
+  "auto_static_14": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 5
+  },
+  "auto_static_16": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 8
+  },
+  "auto_static_17": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 4
+  },
+  "auto_static_18": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 21
+  },
+  "infield_plaza_car_park_f528": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 4
+  },
+  "infield_plaza_car_park_f552": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 12
+  },
+  "infield_plaza_car_park_f576": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 13
+  },
+  "outside_car_parks_beyond_main_stand_f528": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 3
+  },
+  "outside_car_parks_beyond_main_stand_f552": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 2
+  },
+  "outside_car_parks_beyond_main_stand_f576": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 4
+  }
+ }
+}

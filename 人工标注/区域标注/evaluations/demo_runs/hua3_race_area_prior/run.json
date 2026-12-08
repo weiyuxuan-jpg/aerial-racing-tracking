@@ -1,0 +1,61 @@
+{
+ "backend": "race-area",
+ "race_area": "configs/race_areas/candidates/hua3_candidate.yaml",
+ "race_area_status": "candidate",
+ "frames_segmented": [
+  0,
+  24,
+  48,
+  72,
+  96,
+  108,
+  120,
+  132,
+  144,
+  156,
+  168,
+  180,
+  192,
+  204,
+  216,
+  228,
+  240,
+  252,
+  264,
+  288,
+  312,
+  336,
+  360,
+  384,
+  408,
+  432,
+  456,
+  480,
+  504,
+  528,
+  552,
+  576
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": true,
+ "tables": {
+  "dets": {
+   "input": "人工标注/model_comparison_20261017/current_yolox_l/航拍赛车画面3/detections.csv",
+   "rows": 4898,
+   "written": 4898,
+   "by_region": {
+    "uncertain": 3026,
+    "parking_paddock": 1872
+   }
+  },
+  "truth": {
+   "input": "人工标注/model_comparison_20261017/truth_copies/航拍赛车画面3_truth_for_eval.csv",
+   "rows": 336,
+   "written": 336,
+   "by_region": {
+    "uncertain": 336
+   }
+  }
+ }
+}

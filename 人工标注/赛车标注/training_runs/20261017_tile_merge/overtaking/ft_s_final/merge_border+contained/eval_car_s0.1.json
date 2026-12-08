@@ -1,0 +1,116 @@
+{
+ "video": "素材/航拍超车素材.mov",
+ "truth": "人工标注/new_video_annotations_20261016/overtaking/boxes_ai_draft.csv",
+ "pred": "/Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_tile_merge/overtaking/ft_s_final/merge_border+contained/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "tile_merge": "border+contained",
+ "iou": 0.5,
+ "centre_rule_for_small_boxes": true,
+ "frames_scored": 82,
+ "score_threshold": 0.1,
+ "true_boxes": 163,
+ "predicted_boxes": 169,
+ "true_positives": 163,
+ "misses": 0,
+ "false_boxes": 6,
+ "recall": 1.0,
+ "precision": 0.964,
+ "f1": 0.982,
+ "false_boxes_per_frame": 0.073,
+ "matched_iou_mean": 0.909,
+ "matched_iou_median": 0.923,
+ "matched_iou_min": 0.567,
+ "matched_below_iou_0.5": 0,
+ "ap": 1.0,
+ "recall_by_size": {
+  "large": 1.0,
+  "medium": 1.0
+ },
+ "true_boxes_by_size": {
+  "large": 161,
+  "medium": 2
+ },
+ "recall_by_visibility": {
+  "full": 1.0
+ },
+ "boxes_or_frames_without_annotator": 0,
+ "rows_without_checked_by": 0,
+ "human_reference": true,
+ "miss_list": [],
+ "false_list": [
+  {
+   "frame": 0,
+   "x": 418.2,
+   "y": 1125.1,
+   "w": 91.3,
+   "h": 119.5,
+   "score": 0.1555,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 202,
+   "x": 1996.2,
+   "y": 684.7,
+   "w": 56.0,
+   "h": 58.0,
+   "score": 0.1176,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 749,
+   "x": 1102.2,
+   "y": 208.0,
+   "w": 116.7,
+   "h": 129.4,
+   "score": 0.1007,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 864,
+   "x": 1148.3,
+   "y": 1745.4,
+   "w": 160.7,
+   "h": 71.4,
+   "score": 0.158,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 893,
+   "x": 1056.3,
+   "y": 733.5,
+   "w": 188.6,
+   "h": 143.7,
+   "score": 0.2096,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  },
+  {
+   "frame": 2275,
+   "x": 2588.7,
+   "y": 829.1,
+   "w": 184.3,
+   "h": 134.5,
+   "score": 0.1111,
+   "label": "car",
+   "tp": false,
+   "truth_row": NaN,
+   "iou": NaN
+  }
+ ]
+}

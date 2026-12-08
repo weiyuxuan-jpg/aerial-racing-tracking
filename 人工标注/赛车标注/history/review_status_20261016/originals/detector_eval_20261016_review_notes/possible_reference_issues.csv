@@ -1,0 +1,8 @@
+video,frame,x,y,w,h,issue,evidence,status
+data/raw/shot01_aerial.mp4,432,1042,32,50,25,possible unlabelled race car (green) on the top straight,YOLOX-L car 0.78 here; no reference box; visible in shot01_possible_unlabelled_cars.jpg,needs human check (reference not changed)
+data/raw/shot01_aerial.mp4,432,1016,57,56,30,possible unlabelled race car (red/dark) on the top straight,YOLOX-L car box here; no reference box,needs human check (reference not changed)
+data/raw/shot01_aerial.mp4,456,459,24,61,24,possible unlabelled race car (dark) on the top straight,YOLOX-L car 0.52 here; no reference box,needs human check (reference not changed)
+data/raw/solberg_crash.mp4,0,1400,835,160,125,reference box offset from the car (covers grass and the cursor halo; the car lies below-right),YOLOX-L car 0.46 at 1513 885 191 147 sits on the car; solberg_reference_frame_0.jpg,needs human check (reference not changed)
+data/raw/solberg_crash.mp4,144,1319,722,67,41,reference box on vineyard where the car is at most a faint glimpse (interpolated box),solberg_reference_frame_144.jpg,needs human check (reference not changed)
+data/raw/solberg_crash.mp4,156,1155,743,96,48,reference box on vineyard where the car is at most a faint glimpse (interpolated box),solberg_reference_frame_156.jpg,needs human check (reference not changed)
+data/raw/shot01_aerial.mp4,,,,,,reference boxes looser than the car (square boxes around cars seen from above),25 YOLOX-L misses at IoU 0.5 are loose_box (a tighter detector box overlaps with IoU 0.1-0.5); see review_car/truth_with_causes.csv,needs human check

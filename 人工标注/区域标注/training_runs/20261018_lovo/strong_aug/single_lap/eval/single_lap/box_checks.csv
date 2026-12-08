@@ -1,0 +1,6 @@
+frame,x,y,w,h,point_x,point_y,gt_region,pred_region,race_car_predicted_parking
+0,1494.0,876.0,44.0,66.0,1516.0,942.0,track,track,False
+231,1418.0,648.0,48.0,72.0,1442.0,720.0,track,track,False
+1039,1360.55,801.99,153.23,140.58,1437.2,942.6,track,track,False
+1963,1450.0,720.0,130.0,170.0,1515.0,890.0,track,parking_paddock,True
+4042,1560.0,645.0,130.0,135.0,1625.0,780.0,track,parking_paddock,True

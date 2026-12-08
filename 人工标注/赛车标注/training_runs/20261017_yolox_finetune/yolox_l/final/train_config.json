@@ -1,0 +1,44 @@
+{
+ "started_at": "2026-10-17T01:47:11-04:00",
+ "manifest": "人工标注/training_runs/20261017_yolox_finetune/data_manifest.json",
+ "fold": {
+  "fold": "final",
+  "train": [
+   "single_lap",
+   "overtaking"
+  ],
+  "val": [],
+  "note": "uses every reviewed frame of both videos: no held-out video",
+  "train_frames": 186,
+  "train_boxes": 267,
+  "val_frames": 0,
+  "val_boxes": 0
+ },
+ "train_frames": 186,
+ "train_boxes": 267,
+ "model": "yolox_l",
+ "init_weights": "models/yolox_l/yolox_l.pth",
+ "init_sha256": "1e6b7fa6240375370b2a8a8eab9066b3cdd43fd1d0bfa8d2027fd3a51def2917",
+ "yolox_source": "YOLOX 0.3.0 (third_party/YOLOX-0.3.0, Apache-2.0), MPS-safe overrides",
+ "classes": "80-class COCO head kept; every box trained as COCO car (id 2)",
+ "frozen": "backbone (CSPDarknet); neck and head trained",
+ "views": "25% whole frame letterboxed to 640; 75% square crop 640-1600 px (80% around a car) resized to 640; flip 0.5; brightness/contrast 0.8 prob; letterbox top-left pad 114",
+ "optimizer": "SGD nesterov momentum 0.9, lr 0.002, wd 5e-4 (not norms/biases)",
+ "schedule": "30 warm-up iters, cosine to 5%, 500 iters, batch 8",
+ "device": "mps",
+ "seed": 0,
+ "software": {
+  "python": "3.12.15",
+  "torch": "2.14.1",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "platform": "macOS-26.6-arm64-arm-64bit"
+ },
+ "load_state_dict": "<All keys matched successfully>",
+ "unexpected": [],
+ "finished_at": "2026-10-17T02:05:14-04:00",
+ "train_minutes": 18.0,
+ "model_final_sha256": "a978303667cd4bb116dbdac4b8eb0964d9aa2f50f2a966bf0821557996ada761",
+ "onnx": "models/finetuned_racing/20261017/yolox_l_racecar_final.onnx",
+ "onnx_sha256": "ab609565408f71df2c9783d0b439d8ac06d2eae95411ccc0c7d171314b29c45d"
+}

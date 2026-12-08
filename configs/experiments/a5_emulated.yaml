@@ -1,0 +1,7 @@
+# Task A-5 emulation: the A-4 final front ends (outputs/a4_direct/final/), with C1's validity
+# recomputed under registration.quality_valid {min_inlier_ratio: 0.35} by
+# scripts/revalidate_front_ends.py --c1-valid; then --analyse-only. Nothing else differs: C1
+# always chains its fit, so the registration and the tracker are those of the cache.
+extends: a5_baseline.yaml
+paths:
+  outputs: outputs/a5_c1_valid/emulated

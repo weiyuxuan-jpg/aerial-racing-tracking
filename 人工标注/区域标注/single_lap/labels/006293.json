@@ -1,0 +1,675 @@
+{
+ "video": "素材/航拍单车跑圈素材.mov",
+ "frame": 6293,
+ "image": "人工标注/new_video_annotations_20261016/single_lap/frames/006293.jpg",
+ "width": 2940,
+ "height": 1912,
+ "status": "reviewed",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     162.0
+    ],
+    [
+     2940.0,
+     162.0
+    ],
+    [
+     2940.0,
+     1815.0
+    ],
+    [
+     0.0,
+     1815.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base (frame is dimmed by a screen-capture selection overlay): the asphalt left of the grass island (hairpin return / paved area: unclear), the top-left roads, the parallel asphalt band, red / white kerb and grass on the right"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     560.0,
+     162.0
+    ],
+    [
+     1760.0,
+     162.0
+    ],
+    [
+     1702.0,
+     250.0
+    ],
+    [
+     1600.0,
+     295.0
+    ],
+    [
+     900.0,
+     300.0
+    ],
+    [
+     700.0,
+     345.0
+    ],
+    [
+     583.0,
+     355.0
+    ],
+    [
+     560.0,
+     300.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "gravel trap on the outside of the bend (top)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     360.0,
+     500.0
+    ],
+    [
+     1061.0,
+     550.0
+    ],
+    [
+     1063.0,
+     650.0
+    ],
+    [
+     992.0,
+     800.0
+    ],
+    [
+     862.0,
+     1000.0
+    ],
+    [
+     734.0,
+     1200.0
+    ],
+    [
+     606.0,
+     1400.0
+    ],
+    [
+     560.0,
+     1450.0
+    ],
+    [
+     514.0,
+     1400.0
+    ],
+    [
+     536.0,
+     1200.0
+    ],
+    [
+     539.0,
+     1000.0
+    ],
+    [
+     536.0,
+     800.0
+    ],
+    [
+     461.0,
+     650.0
+    ],
+    [
+     358.0,
+     550.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass island inside the bend, left of the straight"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1576.0,
+     350.0
+    ],
+    [
+     1600.0,
+     300.0
+    ],
+    [
+     1702.0,
+     250.0
+    ],
+    [
+     1800.0,
+     162.0
+    ],
+    [
+     1880.0,
+     162.0
+    ],
+    [
+     1906.0,
+     250.0
+    ],
+    [
+     2043.0,
+     350.0
+    ],
+    [
+     2143.0,
+     450.0
+    ],
+    [
+     2267.0,
+     550.0
+    ],
+    [
+     2390.0,
+     650.0
+    ],
+    [
+     2582.0,
+     800.0
+    ],
+    [
+     2841.0,
+     1000.0
+    ],
+    [
+     2940.0,
+     1080.0
+    ],
+    [
+     2940.0,
+     1815.0
+    ],
+    [
+     1745.0,
+     1815.0
+    ],
+    [
+     1734.0,
+     1700.0
+    ],
+    [
+     1708.0,
+     1600.0
+    ],
+    [
+     1650.0,
+     1400.0
+    ],
+    [
+     1618.0,
+     1200.0
+    ],
+    [
+     1608.0,
+     1000.0
+    ],
+    [
+     1598.0,
+     800.0
+    ],
+    [
+     1594.0,
+     650.0
+    ],
+    [
+     1590.0,
+     550.0
+    ],
+    [
+     1592.0,
+     450.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass right of the straight, up to the parallel asphalt band"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     900.0,
+     300.0
+    ],
+    [
+     1600.0,
+     295.0
+    ],
+    [
+     1576.0,
+     350.0
+    ],
+    [
+     1592.0,
+     450.0
+    ],
+    [
+     1590.0,
+     550.0
+    ],
+    [
+     1594.0,
+     650.0
+    ],
+    [
+     1598.0,
+     800.0
+    ],
+    [
+     1608.0,
+     1000.0
+    ],
+    [
+     1618.0,
+     1200.0
+    ],
+    [
+     1650.0,
+     1400.0
+    ],
+    [
+     1708.0,
+     1600.0
+    ],
+    [
+     1734.0,
+     1700.0
+    ],
+    [
+     1745.0,
+     1815.0
+    ],
+    [
+     330.0,
+     1815.0
+    ],
+    [
+     376.0,
+     1700.0
+    ],
+    [
+     403.0,
+     1600.0
+    ],
+    [
+     606.0,
+     1400.0
+    ],
+    [
+     734.0,
+     1200.0
+    ],
+    [
+     862.0,
+     1000.0
+    ],
+    [
+     992.0,
+     800.0
+    ],
+    [
+     1063.0,
+     650.0
+    ],
+    [
+     1061.0,
+     550.0
+    ],
+    [
+     700.0,
+     500.0
+    ],
+    [
+     360.0,
+     490.0
+    ],
+    [
+     380.0,
+     440.0
+    ],
+    [
+     600.0,
+     390.0
+    ],
+    [
+     700.0,
+     345.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "straight and the start of the bend at the top, between the white edge lines"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     519.0,
+     703.0
+    ],
+    [
+     1792.0,
+     703.0
+    ],
+    [
+     1792.0,
+     727.0
+    ],
+    [
+     519.0,
+     727.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: selection rectangle border and handles (top)"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     519.0,
+     1400.0
+    ],
+    [
+     1792.0,
+     1400.0
+    ],
+    [
+     1792.0,
+     1424.0
+    ],
+    [
+     519.0,
+     1424.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: selection rectangle border and handles (bottom)"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     519.0,
+     703.0
+    ],
+    [
+     543.0,
+     703.0
+    ],
+    [
+     543.0,
+     1424.0
+    ],
+    [
+     519.0,
+     1424.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: selection rectangle border and handles (left)"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     1768.0,
+     703.0
+    ],
+    [
+     1792.0,
+     703.0
+    ],
+    [
+     1792.0,
+     1424.0
+    ],
+    [
+     1768.0,
+     1424.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: selection rectangle border and handles (right)"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     1140.0,
+     700.0
+    ],
+    [
+     1170.0,
+     700.0
+    ],
+    [
+     1170.0,
+     730.0
+    ],
+    [
+     1140.0,
+     730.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: selection rectangle middle handles"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     1469.0,
+     1692.0
+    ],
+    [
+     2338.0,
+     1692.0
+    ],
+    [
+     2338.0,
+     1792.0
+    ],
+    [
+     1469.0,
+     1792.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: floating toolbar"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2753.0,
+     1585.0
+    ],
+    [
+     2862.0,
+     1585.0
+    ],
+    [
+     2862.0,
+     1692.0
+    ],
+    [
+     2753.0,
+     1692.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: play icon"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2425.0,
+     1670.0
+    ],
+    [
+     2460.0,
+     1670.0
+    ],
+    [
+     2460.0,
+     1715.0
+    ],
+    [
+     2425.0,
+     1715.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: mouse cursor"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     54.0,
+     192.0
+    ],
+    [
+     238.0,
+     192.0
+    ],
+    [
+     238.0,
+     262.0
+    ],
+    [
+     54.0,
+     262.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: avatar / follow chip"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     54.0,
+     292.0
+    ],
+    [
+     262.0,
+     292.0
+    ],
+    [
+     262.0,
+     335.0
+    ],
+    [
+     54.0,
+     335.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: music chip"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2353.0,
+     238.0
+    ],
+    [
+     2892.0,
+     238.0
+    ],
+    [
+     2892.0,
+     315.0
+    ],
+    [
+     2353.0,
+     315.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: bilibili watermark"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     0.0,
+     1740.0
+    ],
+    [
+     2940.0,
+     1740.0
+    ],
+    [
+     2940.0,
+     1772.0
+    ],
+    [
+     0.0,
+     1772.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: progress bar"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2880.0,
+     1715.0
+    ],
+    [
+     2940.0,
+     1715.0
+    ],
+    [
+     2940.0,
+     1790.0
+    ],
+    [
+     2880.0,
+     1790.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: corner icon"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "Yuxuan Wei",
+ "reviewed_at": "2026-10-18",
+ "mask_sha256": "c99cd77624f0610acad226c32f1348c15e81284ba0a7d0504ab24308c0016e5f",
+ "history": [
+  {
+   "time": "2026-10-17T23:13:48-04:00",
+   "who": "make_region_templates.py",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T00:24:30-04:00",
+   "who": "Claude (AI draft)",
+   "what": "18 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:34:50-04:00",
+   "who": "Yuxuan Wei",
+   "what": "approved (reviewed) by Yuxuan Wei on 2026-10-18; user confirmed in chat (2026-10-18) that the overtaking / single_lap / truck region drafts are correct and approved; version verified identical to the drafts shown (ai_draft_polygons.yaml, mask == record); recorded by Claude on the user's instruction"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 2759)",
+ "draft_source": "AI draft polygons drawn by Claude from the frame (ai_draft_polygons.yaml); no segmentation model; needs human review"
+}

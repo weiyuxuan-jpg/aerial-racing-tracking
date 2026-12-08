@@ -1,0 +1,12 @@
+       setting  precision  recall     f1     ap  misses  false_boxes
+0          car      0.322   0.567  0.411  0.315      45          124
+1   car_strict      0.322   0.567  0.411  0.315      45          124
+2    car_iou03      0.448   0.788  0.571  0.612      22          101
+3      vehicle      0.322   0.567  0.411  0.315      45          124
+4      car@0.1      0.079   0.596  0.140  0.315      42          719
+5  vehicle@0.1      0.079   0.596  0.140  0.315      42          718
+6      car@0.2      0.101   0.577  0.171  0.315      44          537
+7  vehicle@0.2      0.101   0.577  0.171  0.315      44          537
+8      car@0.5      0.203   0.567  0.299  0.315      45          231
+9  vehicle@0.5      0.203   0.567  0.299  0.315      45          231
+metrics and reviews in 人工标注/training_runs/20261017_false_box_reduction/v3_threshold/single_lap/mv_lovo_single_lap

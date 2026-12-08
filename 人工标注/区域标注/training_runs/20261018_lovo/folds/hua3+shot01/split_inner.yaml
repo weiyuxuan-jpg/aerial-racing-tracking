@@ -1,0 +1,12 @@
+status: generated (LOVO fold; not the confirmed split)
+notes: 'LOVO fold hua3+shot01: held-out [''hua3'', ''shot01''] is never trained or
+  validated on. Inner validation single_lap picks the iteration only.'
+train:
+- overtaking
+- truck
+- hua2
+val:
+- single_lap
+test:
+- hua3
+- shot01

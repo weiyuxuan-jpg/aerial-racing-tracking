@@ -1,0 +1,961 @@
+{
+ "video": "素材/航拍卡车比赛.mp4",
+ "frame": 150,
+ "image": "人工标注/航拍卡车比赛/frames/000150.jpg",
+ "width": 1920,
+ "height": 1080,
+ "status": "reviewed",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1404.0,
+     0.0
+    ],
+    [
+     1158.0,
+     238.0
+    ],
+    [
+     1150.0,
+     282.0
+    ],
+    [
+     400.0,
+     1080.0
+    ],
+    [
+     0.0,
+     1080.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "left of the tyre wall where not drawn: paddock behind the garages, trees, hospitality"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     0.0,
+     90.0
+    ],
+    [
+     80.0,
+     60.0
+    ],
+    [
+     250.0,
+     50.0
+    ],
+    [
+     450.0,
+     60.0
+    ],
+    [
+     600.0,
+     110.0
+    ],
+    [
+     560.0,
+     190.0
+    ],
+    [
+     400.0,
+     200.0
+    ],
+    [
+     300.0,
+     195.0
+    ],
+    [
+     150.0,
+     170.0
+    ],
+    [
+     0.0,
+     160.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "car park at the top left"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     400.0,
+     200.0
+    ],
+    [
+     560.0,
+     190.0
+    ],
+    [
+     720.0,
+     180.0
+    ],
+    [
+     900.0,
+     130.0
+    ],
+    [
+     1000.0,
+     180.0
+    ],
+    [
+     1010.0,
+     200.0
+    ],
+    [
+     900.0,
+     195.0
+    ],
+    [
+     710.0,
+     320.0
+    ],
+    [
+     560.0,
+     390.0
+    ],
+    [
+     450.0,
+     400.0
+    ],
+    [
+     300.0,
+     350.0
+    ],
+    [
+     150.0,
+     300.0
+    ],
+    [
+     0.0,
+     280.0
+    ],
+    [
+     0.0,
+     170.0
+    ],
+    [
+     150.0,
+     180.0
+    ],
+    [
+     300.0,
+     200.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "trees between the car park and the garages"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1105.0,
+     130.0
+    ],
+    [
+     1190.0,
+     40.0
+    ],
+    [
+     1250.0,
+     60.0
+    ],
+    [
+     1245.0,
+     120.0
+    ],
+    [
+     1170.0,
+     190.0
+    ],
+    [
+     1105.0,
+     175.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "hospitality stands at the top"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     0.0,
+     780.0
+    ],
+    [
+     80.0,
+     700.0
+    ],
+    [
+     270.0,
+     740.0
+    ],
+    [
+     260.0,
+     800.0
+    ],
+    [
+     120.0,
+     930.0
+    ],
+    [
+     0.0,
+     960.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "white tent roof"
+  },
+  {
+   "label": "pit",
+   "points": [
+    [
+     1150.0,
+     282.0
+    ],
+    [
+     1020.0,
+     245.0
+    ],
+    [
+     800.0,
+     392.0
+    ],
+    [
+     770.0,
+     430.0
+    ],
+    [
+     380.0,
+     700.0
+    ],
+    [
+     300.0,
+     760.0
+    ],
+    [
+     250.0,
+     1080.0
+    ],
+    [
+     400.0,
+     1080.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "pit lane and work area in front of the garages (concrete up to the tyre wall)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     710.0,
+     320.0
+    ],
+    [
+     900.0,
+     195.0
+    ],
+    [
+     1020.0,
+     215.0
+    ],
+    [
+     1020.0,
+     245.0
+    ],
+    [
+     800.0,
+     392.0
+    ],
+    [
+     790.0,
+     390.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "first pit building (garages)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     235.0,
+     595.0
+    ],
+    [
+     700.0,
+     400.0
+    ],
+    [
+     790.0,
+     400.0
+    ],
+    [
+     780.0,
+     440.0
+    ],
+    [
+     380.0,
+     700.0
+    ],
+    [
+     255.0,
+     690.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "second pit building (garages)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1172.0,
+     292.0
+    ],
+    [
+     1180.0,
+     300.0
+    ],
+    [
+     1060.0,
+     450.0
+    ],
+    [
+     930.0,
+     610.0
+    ],
+    [
+     820.0,
+     760.0
+    ],
+    [
+     700.0,
+     900.0
+    ],
+    [
+     600.0,
+     1020.0
+    ],
+    [
+     560.0,
+     1080.0
+    ],
+    [
+     470.0,
+     1080.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass strip between the tyre wall and the straight"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1227.0,
+     431.0
+    ],
+    [
+     1265.0,
+     400.0
+    ],
+    [
+     1342.0,
+     388.0
+    ],
+    [
+     1458.0,
+     388.0
+    ],
+    [
+     1573.0,
+     404.0
+    ],
+    [
+     1688.0,
+     431.0
+    ],
+    [
+     1765.0,
+     454.0
+    ],
+    [
+     1842.0,
+     485.0
+    ],
+    [
+     1920.0,
+     515.0
+    ],
+    [
+     1920.0,
+     880.0
+    ],
+    [
+     1820.0,
+     915.0
+    ],
+    [
+     1700.0,
+     912.0
+    ],
+    [
+     1500.0,
+     903.0
+    ],
+    [
+     1300.0,
+     905.0
+    ],
+    [
+     1100.0,
+     915.0
+    ],
+    [
+     1000.0,
+     940.0
+    ],
+    [
+     935.0,
+     965.0
+    ],
+    [
+     910.0,
+     940.0
+    ],
+    [
+     925.0,
+     900.0
+    ],
+    [
+     955.0,
+     840.0
+    ],
+    [
+     1000.0,
+     740.0
+    ],
+    [
+     1100.0,
+     580.0
+    ],
+    [
+     1200.0,
+     440.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "infield grass (lower)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1496.0,
+     0.0
+    ],
+    [
+     1627.0,
+     0.0
+    ],
+    [
+     1688.0,
+     31.0
+    ],
+    [
+     1765.0,
+     54.0
+    ],
+    [
+     1920.0,
+     85.0
+    ],
+    [
+     1920.0,
+     162.0
+    ],
+    [
+     1827.0,
+     165.0
+    ],
+    [
+     1788.0,
+     162.0
+    ],
+    [
+     1758.0,
+     165.0
+    ],
+    [
+     1742.0,
+     200.0
+    ],
+    [
+     1727.0,
+     269.0
+    ],
+    [
+     1712.0,
+     323.0
+    ],
+    [
+     1700.0,
+     362.0
+    ],
+    [
+     1688.0,
+     377.0
+    ],
+    [
+     1650.0,
+     369.0
+    ],
+    [
+     1596.0,
+     354.0
+    ],
+    [
+     1519.0,
+     331.0
+    ],
+    [
+     1442.0,
+     308.0
+    ],
+    [
+     1381.0,
+     285.0
+    ],
+    [
+     1350.0,
+     254.0
+    ],
+    [
+     1346.0,
+     246.0
+    ],
+    [
+     1358.0,
+     200.0
+    ],
+    [
+     1404.0,
+     123.0
+    ],
+    [
+     1458.0,
+     62.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "infield grass inside the loop (top)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     1404.0,
+     0.0
+    ],
+    [
+     1496.0,
+     0.0
+    ],
+    [
+     1458.0,
+     62.0
+    ],
+    [
+     1404.0,
+     123.0
+    ],
+    [
+     1358.0,
+     200.0
+    ],
+    [
+     1346.0,
+     246.0
+    ],
+    [
+     1350.0,
+     254.0
+    ],
+    [
+     1381.0,
+     285.0
+    ],
+    [
+     1442.0,
+     308.0
+    ],
+    [
+     1519.0,
+     331.0
+    ],
+    [
+     1596.0,
+     354.0
+    ],
+    [
+     1650.0,
+     369.0
+    ],
+    [
+     1688.0,
+     377.0
+    ],
+    [
+     1700.0,
+     362.0
+    ],
+    [
+     1712.0,
+     323.0
+    ],
+    [
+     1727.0,
+     269.0
+    ],
+    [
+     1742.0,
+     200.0
+    ],
+    [
+     1758.0,
+     165.0
+    ],
+    [
+     1788.0,
+     162.0
+    ],
+    [
+     1920.0,
+     162.0
+    ],
+    [
+     1920.0,
+     188.0
+    ],
+    [
+     1827.0,
+     188.0
+    ],
+    [
+     1819.0,
+     308.0
+    ],
+    [
+     1812.0,
+     385.0
+    ],
+    [
+     1827.0,
+     431.0
+    ],
+    [
+     1881.0,
+     454.0
+    ],
+    [
+     1920.0,
+     462.0
+    ],
+    [
+     1920.0,
+     515.0
+    ],
+    [
+     1842.0,
+     485.0
+    ],
+    [
+     1765.0,
+     454.0
+    ],
+    [
+     1688.0,
+     431.0
+    ],
+    [
+     1573.0,
+     404.0
+    ],
+    [
+     1458.0,
+     388.0
+    ],
+    [
+     1342.0,
+     388.0
+    ],
+    [
+     1265.0,
+     400.0
+    ],
+    [
+     1227.0,
+     431.0
+    ],
+    [
+     1200.0,
+     440.0
+    ],
+    [
+     1100.0,
+     580.0
+    ],
+    [
+     1000.0,
+     740.0
+    ],
+    [
+     955.0,
+     840.0
+    ],
+    [
+     925.0,
+     900.0
+    ],
+    [
+     910.0,
+     940.0
+    ],
+    [
+     935.0,
+     965.0
+    ],
+    [
+     1000.0,
+     940.0
+    ],
+    [
+     1100.0,
+     915.0
+    ],
+    [
+     1300.0,
+     905.0
+    ],
+    [
+     1500.0,
+     903.0
+    ],
+    [
+     1700.0,
+     912.0
+    ],
+    [
+     1820.0,
+     915.0
+    ],
+    [
+     1920.0,
+     880.0
+    ],
+    [
+     1920.0,
+     1080.0
+    ],
+    [
+     560.0,
+     1080.0
+    ],
+    [
+     600.0,
+     1020.0
+    ],
+    [
+     700.0,
+     900.0
+    ],
+    [
+     820.0,
+     760.0
+    ],
+    [
+     930.0,
+     610.0
+    ],
+    [
+     1060.0,
+     450.0
+    ],
+    [
+     1180.0,
+     300.0
+    ],
+    [
+     1158.0,
+     238.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "straight, infield loop and bottom section (kerbs included)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     1627.0,
+     0.0
+    ],
+    [
+     1704.0,
+     0.0
+    ],
+    [
+     1920.0,
+     31.0
+    ],
+    [
+     1920.0,
+     85.0
+    ],
+    [
+     1765.0,
+     54.0
+    ],
+    [
+     1688.0,
+     31.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "track section at the top right"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1300.0,
+     308.0
+    ],
+    [
+     1285.0,
+     346.0
+    ],
+    [
+     1404.0,
+     346.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "small grass island with kerbs at the loop junction"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1827.0,
+     188.0
+    ],
+    [
+     1920.0,
+     188.0
+    ],
+    [
+     1920.0,
+     462.0
+    ],
+    [
+     1881.0,
+     454.0
+    ],
+    [
+     1827.0,
+     431.0
+    ],
+    [
+     1812.0,
+     385.0
+    ],
+    [
+     1819.0,
+     308.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass inside the right loop"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1150.0,
+     282.0
+    ],
+    [
+     1172.0,
+     292.0
+    ],
+    [
+     470.0,
+     1080.0
+    ],
+    [
+     400.0,
+     1080.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre wall between the pit lane and the track"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "Yuxuan Wei",
+ "reviewed_at": "2026-10-18",
+ "mask_sha256": "423850400ccc7c3c421b512bfb6b811a2698dc40d7906b40390d55a83e70ee67",
+ "history": [
+  {
+   "time": "2026-10-17T23:13:56-04:00",
+   "who": "make_region_templates.py",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-17T23:54:00-04:00",
+   "who": "Claude (AI draft)",
+   "what": "16 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-17T23:57:26-04:00",
+   "who": "Claude (AI draft)",
+   "what": "16 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:00:13-04:00",
+   "who": "Claude (AI draft)",
+   "what": "16 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:01:50-04:00",
+   "who": "Claude (AI draft)",
+   "what": "16 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:03:21-04:00",
+   "who": "Claude (AI draft)",
+   "what": "16 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:34:51-04:00",
+   "who": "Yuxuan Wei",
+   "what": "approved (reviewed) by Yuxuan Wei on 2026-10-18; user confirmed in chat (2026-10-18) that the overtaking / single_lap / truck region drafts are correct and approved; version verified identical to the drafts shown (ai_draft_polygons.yaml, mask == record); recorded by Claude on the user's instruction"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 1904)",
+ "draft_source": "AI draft polygons drawn by Claude from the frame (ai_draft_polygons.yaml); no segmentation model; needs human review"
+}

@@ -1,0 +1,25 @@
+{'iter': 50, 'loss': 1.0226, 'minutes': 0.84}
+{'iter': 100, 'loss': 0.3264, 'minutes': 1.64}
+{'iter': 150, 'loss': 0.2889, 'minutes': 2.44}
+{'iter': 200, 'loss': 0.174, 'minutes': 3.24}
+{'iter': 250, 'loss': 0.1651, 'minutes': 4.08}
+{'iter': 300, 'loss': 0.1326, 'minutes': 4.96}
+{'iter': 350, 'loss': 0.1491, 'minutes': 6.05}
+{'iter': 400, 'loss': 0.169, 'minutes': 7.24}
+{'iter': 450, 'loss': 0.187, 'minutes': 8.34}
+{'iter': 500, 'loss': 0.2195, 'minutes': 9.27}
+{'iter': 550, 'loss': 0.1376, 'minutes': 10.17}
+{'iter': 600, 'loss': 0.1664, 'minutes': 11.09}
+{'iter': 650, 'loss': 0.1122, 'minutes': 12.0}
+{'iter': 700, 'loss': 0.1092, 'minutes': 12.88}
+{'iter': 750, 'loss': 0.0758, 'minutes': 13.74}
+{'iter': 800, 'loss': 0.0935, 'minutes': 14.57}
+{'iter': 850, 'loss': 0.0829, 'minutes': 15.4}
+{'iter': 900, 'loss': 0.0487, 'minutes': 16.2}
+{'iter': 950, 'loss': 0.523, 'minutes': 17.08}
+{'iter': 1000, 'loss': 0.057, 'minutes': 17.88}
+{'iter': 1050, 'loss': 0.0603, 'minutes': 18.7}
+{'iter': 1100, 'loss': 0.0531, 'minutes': 19.51}
+{'iter': 1150, 'loss': 0.067, 'minutes': 20.31}
+{'iter': 1200, 'loss': 0.0586, 'minutes': 21.03}
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/hua3+shot01/model/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/hua3+shot01/model/model.json

@@ -1,0 +1,60 @@
+{
+ "video": "data/raw/shot01_aerial.mp4",
+ "truth": "人工标注/最初两个示例/shot01/car_boxes_draft.csv",
+ "pred": "人工标注/training_runs/20261017_multiview_s/eval/shot01/prev_final_s/detections.csv",
+ "classes": [
+  "car"
+ ],
+ "score_threshold": 0.3,
+ "iou": 0.5,
+ "full_frame": {
+  "frames_scored": 47,
+  "true_boxes": 464,
+  "true_positives": 271,
+  "misses": 193,
+  "false_boxes": 323,
+  "precision": 0.456,
+  "recall": 0.584,
+  "f1": 0.512,
+  "ap": 0.394,
+  "matched_iou_mean": 0.596
+ },
+ "attribution": "hits/misses by the truth box's centre zone, false boxes by the predicted box's centre zone; one full-frame matching, no re-matching",
+ "race_area": {
+  "config": "configs/race_areas/shot01.yaml",
+  "status": "confirmed",
+  "provisional": false
+ },
+ "in_area": {
+  "true_boxes": 464,
+  "true_positives": 271,
+  "misses": 193,
+  "false_boxes": 93,
+  "precision": 0.745,
+  "recall": 0.584,
+  "f1": 0.655,
+  "ap": 0.602
+ },
+ "outside_area": {
+  "true_boxes": 0,
+  "true_positives": 0,
+  "misses": 0,
+  "false_boxes": 230,
+  "precision": 0.0,
+  "recall": null,
+  "f1": 0.0,
+  "ap": null
+ },
+ "outside_by_zone": {
+  "bottom_paddock_apron": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 150
+  },
+  "left_paddock_service_road": {
+   "true_boxes": 0,
+   "hits": 0,
+   "false_boxes": 80
+  }
+ }
+}

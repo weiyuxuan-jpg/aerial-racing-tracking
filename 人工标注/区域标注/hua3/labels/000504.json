@@ -1,0 +1,1183 @@
+{
+ "video": "素材/航拍赛车画面3.mp4",
+ "frame": 504,
+ "image": "人工标注/航拍赛车画面3/frames/000504.jpg",
+ "width": 3840,
+ "height": 2160,
+ "status": "reviewed",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     3840.0,
+     0.0
+    ],
+    [
+     3840.0,
+     2160.0
+    ],
+    [
+     0.0,
+     2160.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base: lots and lawns outside the stands, the gaps between the stands, the infield beyond the inner barriers (lawns, fences, small stands, screen)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     3840.0,
+     0.0
+    ],
+    [
+     3840.0,
+     520.0
+    ],
+    [
+     2700.0,
+     520.0
+    ],
+    [
+     1900.0,
+     540.0
+    ],
+    [
+     1000.0,
+     560.0
+    ],
+    [
+     0.0,
+     600.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "sky, far city, trees and industrial buildings"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     0.0,
+     600.0
+    ],
+    [
+     700.0,
+     600.0
+    ],
+    [
+     700.0,
+     720.0
+    ],
+    [
+     0.0,
+     720.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "buildings (left)"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     0.0,
+     720.0
+    ],
+    [
+     900.0,
+     720.0
+    ],
+    [
+     900.0,
+     1120.0
+    ],
+    [
+     600.0,
+     1200.0
+    ],
+    [
+     260.0,
+     1280.0
+    ],
+    [
+     0.0,
+     1310.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "car park and service road (left, behind the stands)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     760.0,
+     540.0
+    ],
+    [
+     1600.0,
+     560.0
+    ],
+    [
+     1600.0,
+     800.0
+    ],
+    [
+     760.0,
+     800.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "wooded strip behind the stands"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     220.0,
+     760.0
+    ],
+    [
+     620.0,
+     760.0
+    ],
+    [
+     620.0,
+     1240.0
+    ],
+    [
+     220.0,
+     1240.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "large trees (left)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     700.0,
+     760.0
+    ],
+    [
+     920.0,
+     760.0
+    ],
+    [
+     920.0,
+     1080.0
+    ],
+    [
+     700.0,
+     1080.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "trees (left centre)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     900.0,
+     750.0
+    ],
+    [
+     1300.0,
+     750.0
+    ],
+    [
+     1300.0,
+     870.0
+    ],
+    [
+     900.0,
+     870.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "building beside the car park"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     0.0,
+     1310.0
+    ],
+    [
+     260.0,
+     1380.0
+    ],
+    [
+     400.0,
+     1520.0
+    ],
+    [
+     400.0,
+     1650.0
+    ],
+    [
+     200.0,
+     1789.0
+    ],
+    [
+     0.0,
+     1924.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "first grandstand (left edge)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     260.0,
+     1280.0
+    ],
+    [
+     960.0,
+     1100.0
+    ],
+    [
+     1160.0,
+     1220.0
+    ],
+    [
+     1160.0,
+     1230.0
+    ],
+    [
+     800.0,
+     1384.0
+    ],
+    [
+     440.0,
+     1560.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "second grandstand"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1100.0,
+     1000.0
+    ],
+    [
+     1800.0,
+     900.0
+    ],
+    [
+     1840.0,
+     1040.0
+    ],
+    [
+     1400.0,
+     1128.0
+    ],
+    [
+     1200.0,
+     1200.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "third grandstand"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1600.0,
+     740.0
+    ],
+    [
+     2360.0,
+     640.0
+    ],
+    [
+     2620.0,
+     820.0
+    ],
+    [
+     2620.0,
+     860.0
+    ],
+    [
+     2000.0,
+     980.0
+    ],
+    [
+     1700.0,
+     1000.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "large grandstand (centre)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     2680.0,
+     560.0
+    ],
+    [
+     3840.0,
+     500.0
+    ],
+    [
+     3840.0,
+     640.0
+    ],
+    [
+     3500.0,
+     690.0
+    ],
+    [
+     3200.0,
+     750.0
+    ],
+    [
+     2760.0,
+     780.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "big grandstand (right)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     0.0,
+     1924.0
+    ],
+    [
+     200.0,
+     1789.0
+    ],
+    [
+     800.0,
+     1384.0
+    ],
+    [
+     1400.0,
+     1128.0
+    ],
+    [
+     2000.0,
+     985.0
+    ],
+    [
+     2600.0,
+     861.0
+    ],
+    [
+     3200.0,
+     750.0
+    ],
+    [
+     3500.0,
+     690.0
+    ],
+    [
+     3840.0,
+     640.0
+    ],
+    [
+     3840.0,
+     656.0
+    ],
+    [
+     3500.0,
+     700.0
+    ],
+    [
+     3200.0,
+     766.0
+    ],
+    [
+     2600.0,
+     893.0
+    ],
+    [
+     2000.0,
+     1003.0
+    ],
+    [
+     1400.0,
+     1152.0
+    ],
+    [
+     800.0,
+     1420.0
+    ],
+    [
+     200.0,
+     1838.0
+    ],
+    [
+     0.0,
+     1978.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "outer wall (SAFER barrier and catch fence)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     0.0,
+     1978.0
+    ],
+    [
+     200.0,
+     1838.0
+    ],
+    [
+     800.0,
+     1420.0
+    ],
+    [
+     1400.0,
+     1152.0
+    ],
+    [
+     2000.0,
+     1003.0
+    ],
+    [
+     2600.0,
+     893.0
+    ],
+    [
+     3200.0,
+     766.0
+    ],
+    [
+     3500.0,
+     700.0
+    ],
+    [
+     3840.0,
+     656.0
+    ],
+    [
+     3840.0,
+     710.0
+    ],
+    [
+     3500.0,
+     808.0
+    ],
+    [
+     3200.0,
+     912.0
+    ],
+    [
+     2600.0,
+     1056.0
+    ],
+    [
+     2000.0,
+     1268.0
+    ],
+    [
+     1876.0,
+     1300.0
+    ],
+    [
+     1725.0,
+     1400.0
+    ],
+    [
+     1525.0,
+     1600.0
+    ],
+    [
+     1440.0,
+     1800.0
+    ],
+    [
+     1430.0,
+     2000.0
+    ],
+    [
+     1470.0,
+     2140.0
+    ],
+    [
+     1475.0,
+     2160.0
+    ],
+    [
+     0.0,
+     2160.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "oval and road course (incl. the blue / white kerb)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     2000.0,
+     1268.0
+    ],
+    [
+     1876.0,
+     1300.0
+    ],
+    [
+     1725.0,
+     1400.0
+    ],
+    [
+     1525.0,
+     1600.0
+    ],
+    [
+     1440.0,
+     1800.0
+    ],
+    [
+     1430.0,
+     2000.0
+    ],
+    [
+     1470.0,
+     2140.0
+    ],
+    [
+     1475.0,
+     2160.0
+    ],
+    [
+     1760.0,
+     2160.0
+    ],
+    [
+     1752.0,
+     2140.0
+    ],
+    [
+     1726.0,
+     2000.0
+    ],
+    [
+     1633.0,
+     1800.0
+    ],
+    [
+     1577.0,
+     1600.0
+    ],
+    [
+     1728.0,
+     1405.0
+    ],
+    [
+     1880.0,
+     1330.0
+    ],
+    [
+     2000.0,
+     1314.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass between the road course's kerb and its concrete wall / fence (thin at the split)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     2000.0,
+     1314.0
+    ],
+    [
+     1880.0,
+     1330.0
+    ],
+    [
+     1728.0,
+     1405.0
+    ],
+    [
+     1577.0,
+     1600.0
+    ],
+    [
+     1633.0,
+     1800.0
+    ],
+    [
+     1726.0,
+     2000.0
+    ],
+    [
+     1752.0,
+     2140.0
+    ],
+    [
+     1760.0,
+     2160.0
+    ],
+    [
+     1855.0,
+     2160.0
+    ],
+    [
+     1850.0,
+     2140.0
+    ],
+    [
+     1792.0,
+     2000.0
+    ],
+    [
+     1667.0,
+     1800.0
+    ],
+    [
+     1595.0,
+     1600.0
+    ],
+    [
+     1764.0,
+     1420.0
+    ],
+    [
+     1900.0,
+     1360.0
+    ],
+    [
+     2000.0,
+     1365.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "concrete wall / fence along the road course"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     3840.0,
+     710.0
+    ],
+    [
+     3500.0,
+     808.0
+    ],
+    [
+     3200.0,
+     912.0
+    ],
+    [
+     2600.0,
+     1056.0
+    ],
+    [
+     2000.0,
+     1268.0
+    ],
+    [
+     2000.0,
+     1284.0
+    ],
+    [
+     2600.0,
+     1072.0
+    ],
+    [
+     3200.0,
+     928.0
+    ],
+    [
+     3500.0,
+     824.0
+    ],
+    [
+     3840.0,
+     726.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "inner catch fence along the oval's inner edge (the grass behind it is not reachable: left uncertain)"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     2440.0,
+     1400.0
+    ],
+    [
+     3400.0,
+     1300.0
+    ],
+    [
+     3840.0,
+     1230.0
+    ],
+    [
+     3840.0,
+     1320.0
+    ],
+    [
+     3420.0,
+     1480.0
+    ],
+    [
+     3380.0,
+     1600.0
+    ],
+    [
+     3600.0,
+     1880.0
+    ],
+    [
+     3840.0,
+     2000.0
+    ],
+    [
+     3800.0,
+     2030.0
+    ],
+    [
+     3200.0,
+     1760.0
+    ],
+    [
+     2500.0,
+     1450.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "paved infield service road and parking (right; CHECK the edges)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     3620.0,
+     860.0
+    ],
+    [
+     3740.0,
+     860.0
+    ],
+    [
+     3740.0,
+     1000.0
+    ],
+    [
+     3700.0,
+     1000.0
+    ],
+    [
+     3700.0,
+     1100.0
+    ],
+    [
+     3660.0,
+     1100.0
+    ],
+    [
+     3660.0,
+     1000.0
+    ],
+    [
+     3620.0,
+     1000.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "video screen on its pole (infield right)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     3080.0,
+     1200.0
+    ],
+    [
+     3360.0,
+     1200.0
+    ],
+    [
+     3360.0,
+     1340.0
+    ],
+    [
+     3080.0,
+     1340.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "building (infield right)"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     83.7,
+     1143.7
+    ],
+    [
+     0.0,
+     1172.3
+    ],
+    [
+     0.0,
+     1236.3
+    ],
+    [
+     0.0,
+     1293.1
+    ],
+    [
+     0.0,
+     1240.6
+    ],
+    [
+     0.0,
+     1231.5
+    ],
+    [
+     0.0,
+     1203.8
+    ],
+    [
+     0.0,
+     1151.3
+    ],
+    [
+     0.0,
+     1090.5
+    ],
+    [
+     0.0,
+     1094.7
+    ],
+    [
+     0.0,
+     1097.5
+    ],
+    [
+     51.2,
+     1133.5
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_08",
+   "note": "draft from race-area zone auto_static_08 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     3839.0,
+     2159.0
+    ],
+    [
+     3839.0,
+     2159.0
+    ],
+    [
+     3839.0,
+     2159.0
+    ],
+    [
+     3839.0,
+     2159.0
+    ],
+    [
+     3839.0,
+     2159.0
+    ],
+    [
+     3326.5,
+     2159.0
+    ],
+    [
+     3566.1,
+     2159.0
+    ],
+    [
+     3712.7,
+     2103.2
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_10",
+   "note": "draft from race-area zone auto_static_10 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     1641.5,
+     547.1
+    ],
+    [
+     1736.3,
+     602.7
+    ],
+    [
+     1638.6,
+     613.3
+    ],
+    [
+     1536.1,
+     605.0
+    ],
+    [
+     1502.4,
+     601.6
+    ],
+    [
+     1464.4,
+     593.8
+    ],
+    [
+     1453.7,
+     587.0
+    ],
+    [
+     1476.1,
+     542.7
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_13",
+   "note": "draft from race-area zone auto_static_13 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     3839.0,
+     1496.1
+    ],
+    [
+     3816.9,
+     1585.6
+    ],
+    [
+     3799.9,
+     1603.0
+    ],
+    [
+     3579.2,
+     1612.6
+    ],
+    [
+     3562.5,
+     1609.1
+    ],
+    [
+     3539.9,
+     1594.7
+    ],
+    [
+     3527.3,
+     1497.3
+    ],
+    [
+     3621.2,
+     1476.4
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_16",
+   "note": "draft from race-area zone auto_static_16 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     1720.2,
+     347.3
+    ],
+    [
+     1732.5,
+     405.5
+    ],
+    [
+     1684.0,
+     409.6
+    ],
+    [
+     1618.2,
+     408.8
+    ],
+    [
+     1583.2,
+     407.1
+    ],
+    [
+     1572.8,
+     348.2
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_17",
+   "note": "draft from race-area zone auto_static_17 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     3839.0,
+     1299.7
+    ],
+    [
+     3839.0,
+     1359.7
+    ],
+    [
+     3839.0,
+     1402.2
+    ],
+    [
+     3839.0,
+     1460.9
+    ],
+    [
+     3822.4,
+     1456.8
+    ],
+    [
+     3594.5,
+     1236.8
+    ],
+    [
+     3595.3,
+     1224.1
+    ],
+    [
+     3644.0,
+     1130.7
+    ],
+    [
+     3649.9,
+     1120.5
+    ],
+    [
+     3789.2,
+     1124.5
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#auto_static_18",
+   "note": "draft from race-area zone auto_static_18 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  },
+  {
+   "label": "parking_paddock",
+   "points": [
+    [
+     0.0,
+     260.0
+    ],
+    [
+     2680.0,
+     260.0
+    ],
+    [
+     2680.0,
+     600.0
+    ],
+    [
+     2610.0,
+     632.0
+    ],
+    [
+     1600.0,
+     716.0
+    ],
+    [
+     1300.0,
+     600.0
+    ],
+    [
+     780.0,
+     560.0
+    ],
+    [
+     0.0,
+     560.0
+    ]
+   ],
+   "source": "race_area:configs/race_areas/candidates/hua3_candidate.yaml#outside_car_parks_beyond_main_stand_f504",
+   "note": "draft from race-area zone outside_car_parks_beyond_main_stand_f504 (candidate); outline drawn to cover parked cars' centres, not the region's true edge: CHECK and redraw"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "Yuxuan Wei",
+ "reviewed_at": "2026-10-18",
+ "mask_sha256": "edf5a14c60bf225d04c96e9dbc6c1dda5f67c8318a37731dd78c95301e542c32",
+ "history": [
+  {
+   "time": "2026-10-17T23:13:55-04:00",
+   "who": "make_region_templates.py",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-17T23:13:55-04:00",
+   "who": "make_region_templates.py",
+   "what": "7 draft polygons from configs/race_areas/candidates/hua3_candidate.yaml"
+  },
+  {
+   "time": "2026-10-17T23:46:30-04:00",
+   "who": "Yuxuan Wei",
+   "what": "approved (reviewed) by Yuxuan Wei on 2026-10-17; user confirmed in chat (2026-10-17) that the current hua2/hua3 region annotations are correct; version verified unchanged since creation (history, changes.csv, mask==json, frame hash); recorded by Claude on the user's instruction"
+  },
+  {
+   "time": "2026-10-18T00:35:27-04:00",
+   "who": "Claude (on Yuxuan Wei's request)",
+   "what": "reopened user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again"
+  },
+  {
+   "time": "2026-10-18T00:52:46-04:00",
+   "who": "Claude (AI draft)",
+   "what": "20 AI draft polygons from ai_draft_polygons.yaml + 7 kept on top"
+  },
+  {
+   "time": "2026-10-18T00:53:25-04:00",
+   "who": "Claude (AI draft)",
+   "what": "21 AI draft polygons from ai_draft_polygons.yaml + 7 kept on top"
+  },
+  {
+   "time": "2026-10-18T00:55:23-04:00",
+   "who": "Claude (AI draft)",
+   "what": "21 AI draft polygons from ai_draft_polygons.yaml + 7 kept on top"
+  },
+  {
+   "time": "2026-10-18T00:57:06-04:00",
+   "who": "Claude (AI draft)",
+   "what": "21 AI draft polygons from ai_draft_polygons.yaml + 7 kept on top"
+  },
+  {
+   "time": "2026-10-18T01:11:23-04:00",
+   "who": "Yuxuan Wei",
+   "what": "approved (reviewed) by Yuxuan Wei on 2026-10-18; user confirmed in chat (2026-10-18) that the hua3 and shot01 region drafts have no problems; version verified identical to the drafts shown (mask == record, no edit since the draft); recorded by Claude on the user's statement"
+  }
+ ],
+ "selection_reason": "forced: shows an area of interest (car parks / plaza / pit)",
+ "draft_source": "AI draft polygons drawn by Claude from the frame (ai_draft_polygons.yaml); no segmentation model; needs human review; 7 earlier shapes kept on top"
+}

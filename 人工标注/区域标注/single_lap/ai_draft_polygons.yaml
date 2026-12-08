@@ -1,0 +1,104 @@
+# AI DRAFT (Claude), drawn by hand-placed polygons from each frame's picture (edge positions
+# checked with per-row colour probes for red / green paint and white lines); no segmentation
+# model, no SAM. Painted in order: later shapes cover earlier ones; "unlabelled" erases.
+# Screen recording: letterbox bars, title text, player controls, avatar / chips, watermark,
+# play icon, progress bar and its waveform are left / set UNLABELLED.
+# Status in the records: draft_pending_review. NOT ground truth until a person reviews it.
+frames:
+  0:
+    - {label: uncertain, note: "base: anything not drawn below (far background, lawns outside the circuit, roads, service strips)", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: parking_paddock, note: "lorry / trailer park (top left)", points: [[92,400],[461,369],[723,446],[677,585],[385,615],[92,600]]}
+    - {label: parking_paddock, note: "large car park (left)", points: [[0,938],[508,769],[861,677],[954,646],[938,769],[861,831],[723,923],[600,1077],[508,1231],[431,1323],[231,1354],[0,1385]]}
+    - {label: parking_paddock, note: "car park right of the Wing building", points: [[1738,277],[2307,330],[2700,470],[2940,560],[2940,1092],[2400,908],[2077,738],[1861,508],[1692,277]]}
+    - {label: fixed_scene, note: "blue building in the right car park", points: [[2354,600],[2600,590],[2723,680],[2723,785],[2450,770],[2354,700]]}
+    - {label: fixed_scene, note: "white building complex (left of the straight)", points: [[754,754],[1061,738],[1061,862],[954,1062],[861,1200],[769,1385],[661,1815],[385,1815],[461,1662],[585,1385],[661,1169]]}
+    - {label: fixed_scene, note: "upper blue grandstand", points: [[1147,640],[1190,420],[1240,413],[1290,413],[1280,520],[1250,640]]}
+    - {label: fixed_scene, note: "lower blue grandstand", points: [[1250,707],[1360,707],[1340,1080],[1200,1080],[1210,900]]}
+    - {label: fixed_scene, note: "Silverstone Wing (pit building roof)", points: [[1561,269],[1692,277],[1861,508],[2077,738],[2400,908],[2940,1092],[2940,1815],[2490,1815],[2429,1700],[2323,1500],[2218,1300],[2087,1097],[1962,960],[1837,785],[1675,535]]}
+    - {label: runoff_grass, note: "grass and painted run-off left of the straight (red strip, orange / green paint at the bottom)", points: [[1375,162],[1420,162],[1432,300],[1448,500],[1466,700],[1490,900],[1516,1300],[1526,1500],[1544,1700],[1552,1815],[1208,1815],[1213,1800],[1232,1700],[1245,1600],[1264,1500],[1274,1400],[1291,1300],[1329,1000],[1341,900],[1355,800],[1370,700],[1365,500],[1372,300]]}
+    - {label: runoff_grass, note: "grass between the track and the pit lane's green line (a thin pit-wall line may run inside: CHECK)", points: [[1515,162],[1525,162],[1527,300],[1570,400],[1612,500],[1655,600],[1698,700],[1741,800],[1784,900],[1824,1000],[1952,1300],[1995,1400],[2037,1500],[2079,1600],[2121,1700],[2164,1800],[2170,1815],[1842,1815],[1838,1800],[1815,1700],[1793,1600],[1769,1500],[1748,1400],[1726,1300],[1632,900],[1584,700],[1540,500],[1500,300]]}
+    - {label: pit, note: "pit lane from its green painted edge to the garages under the Wing", points: [[1527,300],[1570,400],[1612,500],[1655,600],[1698,700],[1741,800],[1784,900],[1824,1000],[1952,1300],[1995,1400],[2037,1500],[2079,1600],[2121,1700],[2164,1800],[2170,1815],[2490,1815],[2429,1700],[2323,1500],[2218,1300],[2087,1097],[1962,960],[1837,785],[1675,535],[1561,269]]}
+    - {label: track, note: "main straight incl. the red kerb on the right", points: [[1420,162],[1515,162],[1500,300],[1540,500],[1584,700],[1632,900],[1726,1300],[1748,1400],[1769,1500],[1793,1600],[1815,1700],[1838,1800],[1842,1815],[1552,1815],[1544,1700],[1526,1500],[1516,1300],[1490,900],[1466,700],[1448,500],[1432,300]]}
+    - {label: fixed_scene, note: "footbridge over the straight with the Silverstone sign", points: [[923,1110],[1453,1050],[1453,969],[1746,969],[1746,1030],[2061,1000],[2077,1080],[923,1195]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: play icon", points: [[2753,1585],[2862,1585],[2862,1692],[2753,1692]]}
+    - {label: unlabelled, note: "overlay: progress bar and cursor", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2860,1740],[2940,1740],[2940,1800],[2860,1800]]}
+  231:
+    - {label: uncertain, note: "base: anything not drawn below (asphalt area / track section at the top left, service road with dashes, far lawns, roads)", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: fixed_scene, note: "long white grandstand roof with blue seats (left)", points: [[723,292],[946,292],[954,400],[723,1815],[0,1815],[0,1631],[354,1077]]}
+    - {label: fixed_scene, note: "pit complex: concrete structure, garages and the Wing roof (right)", points: [[1900,615],[2100,640],[2308,800],[2500,980],[2940,960],[2940,1815],[2708,1815],[2523,1538],[2338,1323],[2185,1046]]}
+    - {label: runoff_grass, note: "grass and gravel trap left of the track, incl. the red / white edge line", points: [[998,402],[1217,415],[1257,482],[1270,562],[1263,695],[1290,829],[1340,1000],[1385,1200],[1430,1400],[1470,1600],[1505,1780],[1510,1815],[1072,1815],[1070,1780],[1061,1600],[1051,1400],[1039,1200],[1028,1000],[1011,800],[1006,600],[998,450]]}
+    - {label: runoff_grass, note: "grass island between the track's chequered kerb and the pit-entry road", points: [[1830,282],[1817,309],[1737,469],[1703,602],[1700,722],[1705,860],[1590,860],[1537,762],[1494,642],[1503,509],[1577,362],[1671,282]]}
+    - {label: runoff_grass, note: "red painted strip between the track and the pit-entry road", points: [[1590,860],[1660,1000],[1758,1200],[1850,1400],[1948,1600],[2035,1780],[2045,1815],[2140,1815],[2125,1780],[2032,1600],[1928,1400],[1825,1200],[1721,1000],[1712,962],[1705,860]]}
+    - {label: pit, note: "pit-entry road, green paint and pit lane up to the pit wall / garages (thin verges and lane lines inside: CHECK)", points: [[1803,162],[1990,162],[1977,282],[1910,509],[1900,615],[2185,1046],[2338,1323],[2523,1538],[2708,1815],[2140,1815],[2125,1780],[2032,1600],[1928,1400],[1825,1200],[1721,1000],[1712,962],[1705,860],[1700,722],[1703,602],[1737,469],[1817,309],[1830,282],[1671,282],[1750,215]]}
+    - {label: track, note: "track (left-hand bend) incl. the chequered kerb on the right", points: [[1697,162],[1803,162],[1750,215],[1577,362],[1503,509],[1494,642],[1537,762],[1590,860],[1660,1000],[1758,1200],[1850,1400],[1948,1600],[2035,1780],[2045,1815],[1510,1815],[1505,1780],[1470,1600],[1430,1400],[1385,1200],[1340,1000],[1290,829],[1263,695],[1270,562],[1350,402],[1643,242]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: progress bar", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2880,1715],[2940,1715],[2940,1790],[2880,1790]]}
+  1039:
+    - {label: uncertain, note: "base: far track / run-off near the horizon, the paved area left of the track (another track section or paved run-off: unclear), the grey asphalt band on the right", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: fixed_scene, note: "sky, horizon trees and buildings", points: [[0,162],[2940,162],[2940,380],[2300,430],[1840,470],[1500,500],[1050,522],[600,530],[0,535]]}
+    - {label: fixed_scene, note: "distant blue grandstand", points: [[615,500],[1046,495],[1046,548],[615,552]]}
+    - {label: fixed_scene, note: "distant red / white wall (left)", points: [[1015,526],[1200,523],[1200,548],[1015,550]]}
+    - {label: fixed_scene, note: "red / white barrier wall on the right", points: [[1500,523],[1738,525],[2940,575],[2940,640],[2700,605],[2261,580],[1738,552],[1500,545]]}
+    - {label: runoff_grass, note: "grass wedge left of the track", points: [[1049,560],[1134,560],[1077,620],[1010,700],[870,760],[760,790],[879,700],[909,620]]}
+    - {label: runoff_grass, note: "grass strip right of the track (widening towards the camera)", points: [[1520,605],[1640,605],[1656,620],[1800,700],[2001,800],[2182,900],[2352,1000],[2545,1100],[2925,1300],[2940,1310],[2940,1815],[2540,1815],[2512,1780],[2443,1700],[2273,1500],[2096,1300],[1929,1100],[1841,1000],[1762,900],[1693,800],[1575,700],[1509,620]]}
+    - {label: runoff_grass, note: "grass between the grey asphalt band and the barrier", points: [[2004,605],[2700,605],[2940,640],[2940,860],[2697,800],[2324,700],[1997,620]]}
+    - {label: track, note: "track the car is on, incl. the white / black kerb on the right", points: [[1150,560],[1490,560],[1509,620],[1575,700],[1693,800],[1762,900],[1841,1000],[1929,1100],[2096,1300],[2273,1500],[2443,1700],[2512,1780],[2540,1815],[0,1815],[0,1415],[18,1400],[306,1200],[593,1000],[725,900],[868,800],[1013,700],[1086,620]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: progress bar", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2880,1715],[2940,1715],[2940,1790],[2880,1790]]}
+  1963:
+    - {label: uncertain, note: "base: far infield / roads at the top, the grey area with machinery beyond the left barrier, the grass bank and fence between the right wall and the grandstand", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: fixed_scene, note: "sky", points: [[0,162],[2940,162],[2940,200],[0,200]]}
+    - {label: fixed_scene, note: "far grandstands (left of the track's end)", points: [[585,200],[1540,200],[1540,295],[585,280]]}
+    - {label: fixed_scene, note: "far buildings and trees (right)", points: [[1615,200],[2940,200],[2940,400],[2200,400],[1800,380],[1615,330]]}
+    - {label: fixed_scene, note: "grandstand with white roof and blue seats (right)", points: [[2200,400],[2940,400],[2940,1010],[2292,660],[2200,560]]}
+    - {label: runoff_grass, note: "grass verge left of the straight, up to the left barrier", points: [[1300,320],[1400,320],[1391,400],[1350,500],[1255,700],[1160,900],[1070,1100],[977,1300],[884,1500],[791,1700],[740,1815],[0,1815],[0,1340],[55,1300],[311,1100],[555,900],[806,700],[1063,500],[1214,400]]}
+    - {label: fixed_scene, note: "left barrier / wall", points: [[1137,400],[1214,400],[1063,500],[806,700],[555,900],[311,1100],[55,1300],[0,1340],[0,1290],[250,1100],[459,900],[735,700],[1030,500]]}
+    - {label: runoff_grass, note: "grass (and paved run-off near the top) right of the straight, up to the red / white wall", points: [[1500,320],[1560,320],[1700,400],[1729,500],[1897,700],[2042,900],[2187,1100],[2332,1300],[2479,1500],[2623,1700],[2700,1815],[1915,1815],[1883,1700],[1829,1500],[1773,1300],[1718,1100],[1663,900],[1606,700],[1548,500],[1527,400]]}
+    - {label: fixed_scene, note: "red / white wall right of the straight", points: [[1560,320],[1590,320],[1740,400],[1760,500],[1935,700],[2092,900],[2251,1100],[2410,1300],[2570,1500],[2728,1700],[2820,1815],[2700,1815],[2623,1700],[2479,1500],[2332,1300],[2187,1100],[2042,900],[1897,700],[1729,500],[1700,400]]}
+    - {label: track, note: "straight between the two white edge lines", points: [[1400,320],[1500,320],[1527,400],[1548,500],[1606,700],[1663,900],[1718,1100],[1773,1300],[1829,1500],[1883,1700],[1915,1815],[740,1815],[791,1700],[884,1500],[977,1300],[1070,1100],[1160,900],[1255,700],[1350,500],[1391,400]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: progress bar", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2880,1715],[2940,1715],[2940,1790],[2880,1790]]}
+  4042:
+    - {label: uncertain, note: "base: far track end, the dirt / gravel band and white line beside the buildings, the red / white strip and grass beyond it (top right)", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: fixed_scene, note: "buildings under construction, cranes and sky (left)", points: [[0,162],[1270,162],[1270,320],[862,470],[385,640],[105,700],[0,720]]}
+    - {label: fixed_scene, note: "sky, far grandstands and buildings (top)", points: [[1270,162],[2940,162],[2940,295],[1923,290],[1600,270],[1270,280]]}
+    - {label: runoff_grass, note: "grass and red painted strip left of the track", points: [[1277,354],[1330,354],[1360,400],[1268,500],[1084,700],[900,900],[717,1100],[534,1300],[351,1500],[167,1700],[60,1815],[0,1815],[0,1100],[239,900],[633,700],[846,615]]}
+    - {label: runoff_grass, note: "grass right of the track's kerb, up to the red / white strip", points: [[1450,330],[1815,323],[2308,408],[2815,531],[2940,546],[2940,1815],[2200,1815],[2190,1700],[2097,1500],[2010,1300],[1911,1100],[1815,900],[1742,700],[1648,500],[1570,400]]}
+    - {label: track, note: "track incl. the white / black kerb on the right", points: [[1330,330],[1450,330],[1570,400],[1648,500],[1742,700],[1815,900],[1911,1100],[2010,1300],[2097,1500],[2190,1700],[2200,1815],[60,1815],[167,1700],[351,1500],[534,1300],[717,1100],[900,900],[1084,700],[1268,500],[1360,400]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: progress bar", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2880,1715],[2940,1715],[2940,1790],[2880,1790]]}
+  6293:
+    - {label: uncertain, note: "base (frame is dimmed by a screen-capture selection overlay): the asphalt left of the grass island (hairpin return / paved area: unclear), the top-left roads, the parallel asphalt band, red / white kerb and grass on the right", points: [[0,162],[2940,162],[2940,1815],[0,1815]]}
+    - {label: runoff_grass, note: "gravel trap on the outside of the bend (top)", points: [[560,162],[1760,162],[1702,250],[1600,295],[900,300],[700,345],[583,355],[560,300]]}
+    - {label: runoff_grass, note: "grass island inside the bend, left of the straight", points: [[360,500],[1061,550],[1063,650],[992,800],[862,1000],[734,1200],[606,1400],[560,1450],[514,1400],[536,1200],[539,1000],[536,800],[461,650],[358,550]]}
+    - {label: runoff_grass, note: "grass right of the straight, up to the parallel asphalt band", points: [[1576,350],[1600,300],[1702,250],[1800,162],[1880,162],[1906,250],[2043,350],[2143,450],[2267,550],[2390,650],[2582,800],[2841,1000],[2940,1080],[2940,1815],[1745,1815],[1734,1700],[1708,1600],[1650,1400],[1618,1200],[1608,1000],[1598,800],[1594,650],[1590,550],[1592,450]]}
+    - {label: track, note: "straight and the start of the bend at the top, between the white edge lines", points: [[900,300],[1600,295],[1576,350],[1592,450],[1590,550],[1594,650],[1598,800],[1608,1000],[1618,1200],[1650,1400],[1708,1600],[1734,1700],[1745,1815],[330,1815],[376,1700],[403,1600],[606,1400],[734,1200],[862,1000],[992,800],[1063,650],[1061,550],[700,500],[360,490],[380,440],[600,390],[700,345]]}
+    - {label: unlabelled, note: "overlay: selection rectangle border and handles (top)", points: [[519,703],[1792,703],[1792,727],[519,727]]}
+    - {label: unlabelled, note: "overlay: selection rectangle border and handles (bottom)", points: [[519,1400],[1792,1400],[1792,1424],[519,1424]]}
+    - {label: unlabelled, note: "overlay: selection rectangle border and handles (left)", points: [[519,703],[543,703],[543,1424],[519,1424]]}
+    - {label: unlabelled, note: "overlay: selection rectangle border and handles (right)", points: [[1768,703],[1792,703],[1792,1424],[1768,1424]]}
+    - {label: unlabelled, note: "overlay: selection rectangle middle handles", points: [[1140,700],[1170,700],[1170,730],[1140,730]]}
+    - {label: unlabelled, note: "overlay: floating toolbar", points: [[1469,1692],[2338,1692],[2338,1792],[1469,1792]]}
+    - {label: unlabelled, note: "overlay: play icon", points: [[2753,1585],[2862,1585],[2862,1692],[2753,1692]]}
+    - {label: unlabelled, note: "overlay: mouse cursor", points: [[2425,1670],[2460,1670],[2460,1715],[2425,1715]]}
+    - {label: unlabelled, note: "overlay: avatar / follow chip", points: [[54,192],[238,192],[238,262],[54,262]]}
+    - {label: unlabelled, note: "overlay: music chip", points: [[54,292],[262,292],[262,335],[54,335]]}
+    - {label: unlabelled, note: "overlay: bilibili watermark", points: [[2353,238],[2892,238],[2892,315],[2353,315]]}
+    - {label: unlabelled, note: "overlay: progress bar", points: [[0,1740],[2940,1740],[2940,1772],[0,1772]]}
+    - {label: unlabelled, note: "overlay: corner icon", points: [[2880,1715],[2940,1715],[2940,1790],[2880,1790]]}

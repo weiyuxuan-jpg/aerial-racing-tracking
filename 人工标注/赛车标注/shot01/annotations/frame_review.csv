@@ -1,0 +1,48 @@
+﻿video,frame,sample_time_s,box_count,status,review_note,checked_by,review_date
+shot01,0,0.0,3,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,12,0.5,4,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,24,1.0,4,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,36,1.5,4,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,48,2.0,5,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,60,2.5,6,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,72,3.0,6,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,84,3.5,6,boxes_corrected_user_reviewed,按用户复核将上方水平直道双车合框拆为单车框，并补标左上弯角出口附近一辆漏标赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,96,4.0,5,boxes_corrected_user_reviewed,按用户复核补标左侧竖直直道上方两辆漏标赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,108,4.5,7,boxes_corrected_user_reviewed,按用户复核拆分上方水平直道双车合框，并补标左侧竖直直道一辆漏标赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,120,5.0,7,boxes_corrected_user_reviewed,按用户复核补标左侧竖直直道漏掉的一辆赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,132,5.5,7,boxes_corrected_user_reviewed,按用户复核删除左侧竖直直道上的空赛道小框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,144,6.0,7,boxes_corrected_user_reviewed,按用户复核将上方弯道相邻两辆车的合框拆为两个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,156,6.5,7,boxes_corrected_user_reviewed,按用户复核将上方弯道相邻两辆车的合框拆为两个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,168,7.0,7,boxes_corrected_user_reviewed,按用户复核将左侧竖直直道上方双车合框拆为两个单车框，并删除直道上的空框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,180,7.5,7,boxes_corrected_user_reviewed,按用户复核将左侧竖直直道相邻两辆车的合框拆为两个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,192,8.0,8,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,204,8.5,8,boxes_present_user_reviewed,AI 辅助生成的框；已由用户人工复核（Yuxuan Wei，2026-10-16），确认本帧标注框无问题。,Yuxuan Wei,2026-10-16
+shot01,216,9.0,9,boxes_corrected_user_reviewed,按用户复核补标左下弯道出口附近一辆漏车，并删除其右侧空赛道小框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,228,9.5,10,boxes_corrected_user_reviewed,按用户复核补标上方水平直道一辆漏车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,240,10.0,10,boxes_corrected_user_reviewed,用户指出白车和红车被合并；已拆成两个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,252,10.5,10,boxes_corrected_user_reviewed,用户指出白车和红车被合并；已拆成两个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,264,11.0,10,boxes_corrected_user_reviewed,已拆分相邻赛车的合并框；左下白车/红车或上方白车/绿车已分开。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,276,11.5,10,boxes_corrected_user_reviewed,按用户复核删除下方直道空赛道小框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,288,12.0,10,boxes_corrected_user_reviewed,按用户复核删除下方直道空赛道小框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,300,12.5,10,boxes_corrected_user_reviewed,按用户复核补标左侧竖直直道及下方直道右侧各一辆漏车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,312,13.0,10,boxes_present_user_reviewed,已按用户复核拆分合框、删除空赛道误框并补标漏车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,324,13.5,10,boxes_present_user_reviewed,已按用户复核拆分合框、删除空赛道误框并补标漏车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,336,14.0,9,boxes_corrected_user_reviewed,已删除下方水平直道空赛道上的误标小框；其余车辆框保留。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,348,14.5,12,boxes_corrected_user_reviewed,已拆分左侧竖直直道两车合框及左上角三车合框；各车现单独标注。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,360,15.0,14,boxes_corrected_user_reviewed,已删除下方水平直道空赛道上的误标小框；邻近真实赛车框保留，已将上方水平直道三车合框拆为三个单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,372,15.5,13,boxes_corrected_user_reviewed,已删除下方水平直道空赛道上的误标小框；邻近真实赛车框保留。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,384,16.0,14,boxes_corrected_user_reviewed,已将上方直道四车合框拆成四个单车框，并补标其左侧漏掉的一辆车；按用户复核删除左侧竖直直道上的空赛道小框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,396,16.5,15,boxes_corrected_user_reviewed,按用户指出补标上方直道漏掉的5辆赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,408,17.0,14,boxes_corrected_user_reviewed,按用户指出补标上方直道漏掉的6辆赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,420,17.5,14,boxes_corrected_user_reviewed,按用户指出补标上方直道末端五辆赛车及左下弯道一辆赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,432,18.0,10,boxes_corrected_user_reviewed,已将相邻赛车的合并框拆分；按用户复核补标左上角漏掉的一辆赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,444,18.5,14,boxes_corrected_user_reviewed,按用户复核拆分左上弯道多车合框，并补标左下弯道附近两辆车及左侧竖直直道上方一辆车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,456,19.0,13,boxes_corrected_user_reviewed,已将左上四车合并框拆为单车框，并补上大框下方漏标车辆。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,468,19.5,14,boxes_corrected_user_reviewed,已将左上多车合并框拆为单车框，并补上框外/框下漏标车辆。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,480,20.0,15,boxes_corrected_user_reviewed,按用户复核将左上弯道大框拆为六个单车框，并补标其左侧两辆漏标赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,492,20.5,14,boxes_corrected_user_reviewed,已根据用户反馈补齐漏标车辆或拆开合并框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,504,21.0,14,boxes_corrected_user_reviewed,根据用户复核，删除左侧直道从下往上数第四个空框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,516,21.5,14,boxes_corrected_user_reviewed,已补上左侧直道下段漏标赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,528,22.0,15,boxes_corrected_user_reviewed,按用户指出补标直道上部两辆、中部一辆绿色及下部一辆绿色赛车。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,540,22.5,15,boxes_corrected_user_reviewed,已将直道中下段两辆偏红色赛车的合并框拆为单车框。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16
+shot01,552,23.0,14,boxes_corrected_user_reviewed,已补标左下弯道漏掉的赛车，并校正相邻白车框的位置。已由用户人工复核（Yuxuan Wei，2026-10-16）。,Yuxuan Wei,2026-10-16

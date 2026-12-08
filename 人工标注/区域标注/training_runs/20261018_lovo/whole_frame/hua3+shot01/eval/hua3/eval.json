@@ -1,0 +1,126 @@
+{
+ "video": "hua3",
+ "status": "reviewed masks",
+ "frames_scored": [
+  0,
+  48,
+  132,
+  288,
+  432,
+  504,
+  528,
+  552
+ ],
+ "frames_not_reviewed": 0,
+ "per_class": {
+  "track": {
+   "gt_pixels": 9619069,
+   "pred_pixels": 15467237,
+   "iou": 0.3902,
+   "dice": 0.5613,
+   "abstained_as_uncertain": 0
+  },
+  "runoff_grass": {
+   "gt_pixels": 3167088,
+   "pred_pixels": 7452588,
+   "iou": 0.3128,
+   "dice": 0.4765,
+   "abstained_as_uncertain": 0
+  },
+  "pit": {
+   "gt_pixels": 0,
+   "pred_pixels": 1785773,
+   "iou": 0.0,
+   "dice": 0.0,
+   "abstained_as_uncertain": 0
+  },
+  "parking_paddock": {
+   "gt_pixels": 11721116,
+   "pred_pixels": 17089321,
+   "iou": 0.1666,
+   "dice": 0.2856,
+   "abstained_as_uncertain": 0
+  },
+  "fixed_scene": {
+   "gt_pixels": 25348497,
+   "pred_pixels": 8060851,
+   "iou": 0.1963,
+   "dice": 0.3281,
+   "abstained_as_uncertain": 0
+  }
+ },
+ "confusion_rows_gt_cols_pred": {
+  "classes": [
+   "track",
+   "runoff_grass",
+   "pit",
+   "parking_paddock",
+   "fixed_scene",
+   "uncertain"
+  ],
+  "counts": [
+   [
+    7040820,
+    1010947,
+    966677,
+    70913,
+    529712,
+    0
+   ],
+   [
+    508403,
+    2530270,
+    25692,
+    0,
+    102723,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3430639,
+    1951445,
+    277111,
+    4114729,
+    1947192,
+    0
+   ],
+   [
+    4487375,
+    1959926,
+    516293,
+    12903679,
+    5481224,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "runoff_predicted_as_parking_or_fixed_scene": {
+  "pixels": 102723,
+  "of_runoff_pixels": 3167088,
+  "share": 0.0324
+ },
+ "box_check": {
+  "truth_boxes": 86,
+  "race_car_predicted_parking": 4,
+  "gt_region_counts": {
+   "track": 75,
+   "uncertain": 10,
+   "fixed_scene": 1
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "decision": "用户决定（Yuxuan Wei，2026-10-19，对话中给出）：被划成赛道的砂石带改为 runoff_grass；第 150 帧黄车车身和第 375 帧暗沥青改为 track；轮胎堆改为 fixed_scene",
+ "status_after": "draft_pending_review / AI draft / 待用户审核; reviewer empty",
+ "frames": {
+  "0": {
+   "changed_px": 29444,
+   "changed_percent": 1.42,
+   "transitions_px": {
+    "track->runoff_grass": 27229,
+    "track->fixed_scene": 111,
+    "runoff_grass->fixed_scene": 504,
+    "pit->fixed_scene": 1600
+   },
+   "gravel_shapes": 29,
+   "fix_shapes": [
+    "fixed_scene"
+   ]
+  },
+  "25": {
+   "changed_px": 40055,
+   "changed_percent": 1.93,
+   "transitions_px": {
+    "track->runoff_grass": 35773,
+    "pit->fixed_scene": 4282
+   },
+   "gravel_shapes": 31,
+   "fix_shapes": [
+    "fixed_scene"
+   ]
+  },
+  "50": {
+   "changed_px": 42449,
+   "changed_percent": 2.05,
+   "transitions_px": {
+    "track->runoff_grass": 39168,
+    "pit->fixed_scene": 3281
+   },
+   "gravel_shapes": 40,
+   "fix_shapes": [
+    "fixed_scene"
+   ]
+  },
+  "88": {
+   "changed_px": 44519,
+   "changed_percent": 2.15,
+   "transitions_px": {
+    "track->runoff_grass": 42023,
+    "track->fixed_scene": 241,
+    "runoff_grass->fixed_scene": 2255
+   },
+   "gravel_shapes": 20,
+   "fix_shapes": [
+    "fixed_scene"
+   ]
+  },
+  "150": {
+   "changed_px": 44605,
+   "changed_percent": 2.15,
+   "transitions_px": {
+    "track->runoff_grass": 41464,
+    "track->fixed_scene": 53,
+    "runoff_grass->track": 2346,
+    "runoff_grass->fixed_scene": 742
+   },
+   "gravel_shapes": 22,
+   "fix_shapes": [
+    "track",
+    "fixed_scene"
+   ]
+  },
+  "375": {
+   "changed_px": 33483,
+   "changed_percent": 1.61,
+   "transitions_px": {
+    "track->runoff_grass": 32365,
+    "runoff_grass->track": 1118
+   },
+   "gravel_shapes": 14,
+   "fix_shapes": [
+    "track"
+   ]
+  }
+ },
+ "files": {
+  "<frame>_before_after.jpg": "left before, right after (class colours as in the legend)",
+  "<frame>_changes.jpg": "only the changed pixels, coloured by kind of change",
+  "overview_before_after.jpg": "all six frames, before | after",
+  "fixes_closeups.jpg": "car body, dark asphalt and tyre stack close-ups"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_lovo/baseline/hua3/model/model.onnx",
+ "model_sha256": "7fab03c9de724687e9ce63ed14d448462ff9c9f4e0b4e945457f64b4738fbfb0",
+ "frames_segmented": [
+  0,
+  48,
+  132,
+  288,
+  432,
+  504,
+  528,
+  552
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {
+  "truth": {
+   "input": "人工标注/航拍赛车画面3/boxes_ai_draft.csv",
+   "rows": 336,
+   "written": 336,
+   "by_region": {
+    "not_segmented": 250,
+    "track": 47,
+    "parking_paddock": 23,
+    "uncertain": 16
+   }
+  }
+ }
+}

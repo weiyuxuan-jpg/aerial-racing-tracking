@@ -1,0 +1,576 @@
+[
+ {
+  "time": "2026-10-23T09:22:41-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 12,
+  "ground": "no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/航拍赛道与停车场赛车: ground not checked",
+  "car_boxes": 13
+ },
+ {
+  "time": "2026-12-07T15:15:40-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 60,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 9,
+     "weak match": 9
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 120,
+    "matched": 18,
+    "rejected": {
+     "ambiguous": 12,
+     "weak match": 4
+    },
+    "new": 0,
+    "total": 18
+   },
+   {
+    "frame": 180,
+    "matched": 20,
+    "rejected": {
+     "ambiguous": 10,
+     "weak match": 4
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 20
+   },
+   {
+    "frame": 240,
+    "matched": 18,
+    "rejected": {
+     "out of view": 4,
+     "ambiguous": 4,
+     "weak match": 8
+    },
+    "new": 0,
+    "from_latest": 2,
+    "total": 18
+   },
+   {
+    "frame": 300,
+    "matched": 16,
+    "rejected": {
+     "out of view": 8,
+     "ambiguous": 4,
+     "weak match": 6
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 360,
+    "matched": 12,
+    "rejected": {
+     "out of view": 14,
+     "ambiguous": 5,
+     "weak match": 3
+    },
+    "new": 0,
+    "total": 12
+   },
+   {
+    "frame": 420,
+    "matched": 9,
+    "rejected": {
+     "out of view": 20,
+     "ambiguous": 3,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 9
+   },
+   {
+    "frame": 480,
+    "matched": 5,
+    "rejected": {
+     "out of view": 24,
+     "ambiguous": 3,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 5
+   },
+   {
+    "frame": 539,
+    "matched": 2,
+    "rejected": {
+     "out of view": 29,
+     "weak match": 2,
+     "patch leaves the source frame or is flat": 1
+    },
+    "new": 0,
+    "from_latest": 2,
+    "total": 2
+   },
+   {
+    "frame": 599,
+    "matched": 0,
+    "rejected": {
+     "out of view": 32,
+     "weak match": 1,
+     "patch leaves the source frame or is flat": 1
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 659,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 719,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 779,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 839,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 899,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 959,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 1019,
+    "matched": 0,
+    "rejected": {
+     "out of view": 34
+    },
+    "new": 0,
+    "total": 0
+   }
+  ],
+  "provenance": {
+   "ai_draft": 150,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T15:17:41-05:00",
+  "step": "propagate",
+  "redo": true,
+  "frames": [
+   {
+    "frame": 60,
+    "matched": 27,
+    "rejected": {
+     "ambiguous": 14,
+     "weak match": 13
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 120,
+    "matched": 31,
+    "rejected": {
+     "ambiguous": 15,
+     "weak match": 8
+    },
+    "new": 0,
+    "from_latest": 2,
+    "total": 31
+   },
+   {
+    "frame": 180,
+    "matched": 29,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 8
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 240,
+    "matched": 26,
+    "rejected": {
+     "out of view": 8,
+     "ambiguous": 9,
+     "weak match": 11
+    },
+    "new": 0,
+    "from_latest": 4,
+    "total": 26
+   },
+   {
+    "frame": 300,
+    "matched": 19,
+    "rejected": {
+     "out of view": 16,
+     "ambiguous": 11,
+     "weak match": 8
+    },
+    "new": 0,
+    "total": 19
+   },
+   {
+    "frame": 360,
+    "matched": 17,
+    "rejected": {
+     "out of view": 26,
+     "ambiguous": 6,
+     "weak match": 5
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 17
+   },
+   {
+    "frame": 420,
+    "matched": 9,
+    "rejected": {
+     "out of view": 36,
+     "ambiguous": 7,
+     "weak match": 2
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 9
+   },
+   {
+    "frame": 480,
+    "matched": 7,
+    "rejected": {
+     "out of view": 43,
+     "ambiguous": 2,
+     "weak match": 2
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 7
+   },
+   {
+    "frame": 539,
+    "matched": 2,
+    "rejected": {
+     "out of view": 48,
+     "ambiguous": 2,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 2
+   },
+   {
+    "frame": 599,
+    "matched": 0,
+    "rejected": {
+     "out of view": 52,
+     "ambiguous": 2
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 659,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 719,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 779,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 839,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 899,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 959,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   },
+   {
+    "frame": 1019,
+    "matched": 0,
+    "rejected": {
+     "out of view": 54
+    },
+    "new": 0,
+    "total": 0
+   }
+  ],
+  "provenance": {
+   "ai_draft": 221,
+   "person": 0
+  }
+ },
+ {
+  "time": "2026-12-07T15:19:22-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 60,
+    "matched": 0,
+    "rejected": {
+     "ambiguous": 14,
+     "weak match": 13
+    },
+    "new": 0,
+    "total": 27
+   },
+   {
+    "frame": 120,
+    "matched": 0,
+    "rejected": {
+     "ambiguous": 15,
+     "weak match": 8
+    },
+    "new": 0,
+    "total": 31
+   },
+   {
+    "frame": 180,
+    "matched": 0,
+    "rejected": {
+     "ambiguous": 17,
+     "weak match": 8
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 240,
+    "matched": 0,
+    "rejected": {
+     "out of view": 8,
+     "ambiguous": 9,
+     "weak match": 11
+    },
+    "new": 0,
+    "total": 26
+   },
+   {
+    "frame": 300,
+    "matched": 0,
+    "rejected": {
+     "out of view": 16,
+     "ambiguous": 11,
+     "weak match": 8
+    },
+    "new": 0,
+    "total": 19
+   },
+   {
+    "frame": 360,
+    "matched": 0,
+    "rejected": {
+     "out of view": 26,
+     "ambiguous": 6,
+     "weak match": 5
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 420,
+    "matched": 0,
+    "rejected": {
+     "out of view": 36,
+     "ambiguous": 7,
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 21
+   },
+   {
+    "frame": 480,
+    "matched": 10,
+    "rejected": {
+     "out of view": 43,
+     "ambiguous": 3,
+     "weak match": 3
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 539,
+    "matched": 11,
+    "rejected": {
+     "out of view": 48,
+     "ambiguous": 3,
+     "weak match": 2
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 13
+   },
+   {
+    "frame": 599,
+    "matched": 11,
+    "rejected": {
+     "out of view": 52,
+     "ambiguous": 3
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 11
+   },
+   {
+    "frame": 659,
+    "matched": 11,
+    "rejected": {
+     "out of view": 54,
+     "weak match": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 11
+   },
+   {
+    "frame": 719,
+    "matched": 8,
+    "rejected": {
+     "out of view": 54,
+     "ambiguous": 3,
+     "off the homography": 1
+    },
+    "new": 0,
+    "from_latest": 3,
+    "total": 8
+   },
+   {
+    "frame": 779,
+    "matched": 7,
+    "rejected": {
+     "out of view": 54,
+     "ambiguous": 3,
+     "weak match": 1,
+     "off the homography": 1
+    },
+    "new": 0,
+    "from_latest": 4,
+    "total": 7
+   },
+   {
+    "frame": 839,
+    "matched": 7,
+    "rejected": {
+     "out of view": 57,
+     "ambiguous": 2
+    },
+    "new": 0,
+    "from_latest": 5,
+    "total": 7
+   },
+   {
+    "frame": 899,
+    "matched": 6,
+    "rejected": {
+     "out of view": 60
+    },
+    "new": 0,
+    "from_latest": 5,
+    "total": 6
+   },
+   {
+    "frame": 959,
+    "matched": 1,
+    "rejected": {
+     "out of view": 64,
+     "ambiguous": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 1
+   },
+   {
+    "frame": 1019,
+    "matched": 0,
+    "rejected": {
+     "out of view": 66
+    },
+    "new": 0,
+    "total": 0
+   }
+  ],
+  "provenance": {
+   "ai_draft": 305,
+   "person": 0
+  }
+ }
+]

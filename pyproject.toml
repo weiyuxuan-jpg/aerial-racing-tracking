@@ -1,0 +1,49 @@
+[project]
+name = "aerialrace"
+version = "0.1.0"
+description = "Racing-car trajectory tracking and stop-candidate detection from a moving aerial viewpoint (EECE 5639, Fall 2026)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    # contrib build: CSRT/KCF trackers live in the contrib "tracking" module
+    "opencv-contrib-python>=4.10",
+    "matplotlib>=3.9",
+    "pandas>=2.2",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+    # bundled ffmpeg binary: cut shots, re-encode review videos to H.264
+    "imageio-ffmpeg>=0.5",
+]
+
+[project.optional-dependencies]
+# Extension (proposal 5.7): learned detector. Large (pulls in PyTorch); install only when needed:
+#   uv sync --extra detector
+detector = ["ultralytics>=8.3"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+    "ipykernel>=6.29",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["素材", "data", "outputs", "课程文档"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

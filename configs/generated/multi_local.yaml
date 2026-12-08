@@ -1,0 +1,28 @@
+# Multi-car tracking entries for the two local clips (scripts/track_cars.py --config this --shot X).
+# Written by hand on 2026-10-16 from the existing real_shots entries; configs/default.yaml is not
+# changed. multi_shots is read only by track_cars.py: run_real_shot.py and the single-target
+# real_shots entries are unaffected.
+#
+# NO DETECTOR: the project has no car-detection weights, so both entries use source: motion
+# (moving-object candidates, not car detections). Add a detector block (see
+# docs/detection_and_multi_tracking.md, section 5) once local ONNX weights exist.
+extends: ../default.yaml
+
+multi_shots:
+  shot01:
+    video: data/raw/shot01_aerial.mp4
+    source: motion
+    detector: null
+    overlay_boxes: []        # drone footage, no overlays
+    tracker: {}              # tracking.multi.MultiTrackParams defaults
+  solberg_crash:             # broadcast clip, licensed (user 2026-10-18); see data/SOURCES.md
+    video: data/raw/solberg_crash.mp4
+    source: motion
+    detector: null
+    overlay_boxes: [[100, 105, 470, 160], [535, 1440, 260, 100]]   # as real_shots.solberg_crash
+    registration:            # as real_shots.solberg_crash (zooming, orbiting broadcast camera)
+      keyframe_max_zoom: 0.1
+      keyframe_max_rotation_deg: 5
+      keyframe_min_overlap: 0.8
+      direct: {max_rms_px: 3.0}
+    tracker: {}

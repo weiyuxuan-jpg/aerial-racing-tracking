@@ -1,0 +1,62 @@
+id,description,x_R,y_R,annotator
+2,"AI-placed on R (zone A, line end): check",3092.4,2081.7,AI-draft
+3,"AI-placed on R (zone A, line crossing): check",3383.0,1786.0,AI-draft
+4,"AI-placed on R (zone A, line crossing): check",2852.0,2058.0,AI-draft
+5,"AI-placed on R (zone A, T-junction of lines): check",2454.5,1820.2,AI-draft
+6,"AI-placed on R (zone A, T-junction of lines): check",2545.6,1806.3,AI-draft
+7,"AI-placed on R (zone A, line end): check",2098.8,1908.3,AI-draft
+8,"AI-placed on R (zone A, line end): check",3217.6,2013.8,AI-draft
+9,"AI-placed on R (zone A, line end): check",3029.6,2122.1,AI-draft
+10,"AI-placed on R (zone A, line end): check",2173.7,1880.2,AI-draft
+11,"AI-placed on R (zone A, junction in the hatched island): check",2594.0,1815.0,AI-draft
+12,"AI-placed on R (zone A, line end): check",3535.2,1827.7,AI-draft
+13,"AI-placed on R (zone A, line crossing): check",3174.0,1897.0,AI-draft
+14,"AI-placed on R (zone A, junction in the hatched island): check",2530.0,1841.0,AI-draft
+15,"AI-placed on R (zone A, T-junction of lines): check",2423.0,1828.0,AI-draft
+16,"AI-placed on R (zone B1, line crossing): check",3467.0,1734.0,AI-draft
+17,"AI-placed on R (zone B2, dash end): check",361.3,1963.6,AI-draft
+18,"AI-placed on R (zone B2, dash end): check",57.6,2007.5,AI-draft
+19,"AI-placed on R (zone B2, dash end): check",234.9,1982.2,AI-draft
+20,"AI-placed on R (zone B2, dash end): check",636.6,1922.2,AI-draft
+21,"AI-placed on R (zone B2, dash end): check",507.7,1941.3,AI-draft
+22,"AI-placed on R (zone B2, dash end): check",58.2,1968.7,AI-draft
+23,"AI-placed on R (zone C, junction in the hatched triangle (tree shadow)): check",1493.0,2024.0,AI-draft
+24,"AI-placed on R (zone C, junction in the hatched triangle (tree shadow)): check",1524.0,2004.0,AI-draft
+25,"AI-placed on R (zone C, line end (tree shadow)): check",1688.4,2065.5,AI-draft
+27,"AI-placed on R (zone C, line end): check",1289.7,2103.5,AI-draft
+28,"AI-placed on R (zone C, line crossing): check",1266.0,2007.0,AI-draft
+29,"AI-placed on R (zone D, parking-box corner): check",3102.0,1430.0,AI-draft
+30,"AI-placed on R (zone D, parking-box corner): check",2754.9,1499.5,AI-draft
+31,"AI-placed on R (zone D, parking-box corner): check",2996.5,1474.2,AI-draft
+32,"AI-placed on R (zone D, parking-box corner): check",3263.7,1419.4,AI-draft
+33,"AI-placed on R (zone D, hatched-triangle tip): check",2922.9,1499.2,AI-draft
+34,"AI-placed on R (zone D, hatched-triangle tip): check",3301.3,1435.7,AI-draft
+35,"AI-placed on R (zone E, dash end on the track edge): check",3129.2,1024.7,AI-draft
+44,"AI candidate on keyframe 96 (flat ground (track, grass, pit, parking) of the region mask of frame 132, carried by ORB features)",,,AI-draft
+46,"AI candidate on keyframe 96 (flat ground (track, grass, pit, parking) of the region mask of frame 132, carried by ORB features)",,,AI-draft
+67,"AI candidate on keyframe 240 (flat ground (track, grass, pit, parking) of the region mask of frame 288, carried by ORB features)",,,AI-draft
+81,"AI candidate on keyframe 336 (flat ground (track, grass, pit, parking) of the region mask of frame 288, carried by ORB features)",,,AI-draft
+128,"AI candidate on keyframe 192 (flat ground (track, grass, pit, parking) of the region mask of frame 132, carried by ORB features)",,,AI-draft
+137,Claude-picked on keyframe 96 (painted mark on pavement),,,AI-draft
+138,Claude-picked on keyframe 96 (painted mark on pavement),,,AI-draft
+139,Claude-picked on keyframe 96 (painted mark on pavement),,,AI-draft
+140,Claude-picked on keyframe 96 (painted mark on pavement),,,AI-draft
+141,Claude-picked on keyframe 96 (painted mark on pavement),,,AI-draft
+142,Claude-picked on keyframe 144 (painted mark on pavement),,,AI-draft
+143,Claude-picked on keyframe 144 (painted mark on pavement),,,AI-draft
+144,Claude-picked on keyframe 144 (painted mark on pavement),,,AI-draft
+145,Claude-picked on keyframe 144 (painted mark on pavement),,,AI-draft
+146,Claude-picked on keyframe 144 (painted mark on pavement),,,AI-draft
+148,Claude-picked on keyframe 192 (painted mark on pavement),,,AI-draft
+149,Claude-picked on keyframe 192 (painted mark on pavement),,,AI-draft
+151,Claude-picked on keyframe 192 (painted mark on pavement),,,AI-draft
+152,Claude-picked (pit-exit lines),,,AI-draft
+153,Claude-picked (pit-exit lines),,,AI-draft
+158,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+159,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+160,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+161,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+162,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+163,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+164,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft
+165,Claude-picked on keyframe 384 (kerb: blue block corner on the asphalt side),,,AI-draft

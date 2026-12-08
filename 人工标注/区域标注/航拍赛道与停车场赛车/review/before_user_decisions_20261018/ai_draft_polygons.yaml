@@ -1,0 +1,1210 @@
+# AI DRAFT (Claude). Polygons per frame as written into labels/<frame>.json; painted in order (later
+# shapes cover earlier ones). No segmentation model, no SAM. Status: draft_pending_review = AI draft /
+# 待用户审核. NOT ground truth until a person reviews and approves it with scripts/annotate_regions.py.
+frames:
+  0:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1010.2
+      - 0.0
+    - - 1022.0
+      - 650.0
+    - - 1018.3
+      - 719.0
+  - label: parking_paddock
+    note: 'infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 222.0
+      - 0.0
+    - - 841.0
+      - 0.0
+    - - 841.0
+      - 300.0
+    - - 834.0
+      - 650.0
+    - - 824.3
+      - 719.0
+    - - 263.9
+      - 719.0
+    - - 262.0
+      - 716.0
+    - - 240.0
+      - 620.0
+    - - 222.0
+      - 500.0
+  - label: parking_paddock
+    note: access road leaving the left straight to the left (service road)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 209.8
+    - - 105.0
+      - 211.0
+    - - 105.0
+      - 305.0
+    - - 0.0
+      - 301.9
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 105.0
+      - 0.0
+    - - 105.0
+      - 300.0
+    - - 108.0
+      - 400.0
+    - - 118.0
+      - 600.0
+    - - 150.0
+      - 650.0
+    - - 166.4
+      - 719.0
+    - - 1015.1
+      - 719.0
+    - - 1019.0
+      - 650.0
+    - - 1003.0
+      - 300.0
+    - - 1003.0
+      - 0.0
+    - - 897.0
+      - 0.0
+    - - 897.0
+      - 650.0
+    - - 899.8
+      - 719.0
+    - - 263.9
+      - 719.0
+    - - 262.0
+      - 716.0
+    - - 240.0
+      - 620.0
+    - - 222.0
+      - 500.0
+    - - 222.0
+      - 0.0
+  - label: pit
+    note: pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 841.0
+      - 0.0
+    - - 897.0
+      - 0.0
+    - - 897.0
+      - 650.0
+    - - 899.8
+      - 719.0
+    - - 824.3
+      - 719.0
+    - - 834.0
+      - 650.0
+    - - 841.0
+      - 300.0
+  - label: fixed_scene
+    note: inner wall along the left straight (upper part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 208.0
+      - 0.0
+    - - 222.0
+      - 0.0
+    - - 222.0
+      - 258.0
+    - - 208.0
+      - 258.0
+  - label: fixed_scene
+    note: inner wall along the left straight (lower part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 205.0
+      - 302.0
+    - - 220.0
+      - 302.0
+    - - 225.0
+      - 500.0
+    - - 244.0
+      - 615.0
+    - - 268.0
+      - 710.0
+    - - 260.5
+      - 719.0
+    - - 257.2
+      - 719.0
+    - - 232.0
+      - 620.0
+    - - 211.0
+      - 500.0
+  - label: fixed_scene
+    note: outer wall of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1007.6
+      - 0.0
+    - - 1017.2
+      - 0.0
+    - - 1024.0
+      - 650.0
+    - - 1019.8
+      - 719.0
+    - - 1011.2
+      - 719.0
+    - - 1015.0
+      - 650.0
+  - label: fixed_scene
+    note: main grandstand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1040.0
+      - 0.0
+    - - 1112.0
+      - 0.0
+    - - 1112.0
+      - 690.0
+    - - 1040.0
+      - 690.0
+  - label: fixed_scene
+    note: second stand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1109.0
+      - 444.0
+    - - 1181.0
+      - 444.0
+    - - 1181.0
+      - 631.0
+    - - 1109.0
+      - 631.0
+  - label: fixed_scene
+    note: building behind the stands
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1149.0
+      - 225.0
+    - - 1209.0
+      - 225.0
+    - - 1209.0
+      - 397.0
+    - - 1149.0
+      - 397.0
+  - label: parking_paddock
+    note: small car park behind the stands (two parked cars)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1150.0
+      - 170.0
+    - - 1202.0
+      - 170.0
+    - - 1202.0
+      - 220.0
+    - - 1150.0
+      - 220.0
+  - label: fixed_scene
+    note: white building in the infield paddock
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 668.0
+      - 168.0
+    - - 722.0
+      - 168.0
+    - - 722.0
+      - 290.0
+    - - 668.0
+      - 290.0
+  240:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1023.6
+      - 0.0
+    - - 1020.9
+      - 485.5
+    - - 1010.9
+      - 613.9
+    - - 984.2
+      - 692.3
+    - - 1012.7
+      - 719.0
+  - label: parking_paddock
+    note: 'infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 231.2
+      - 0.0
+    - - 850.7
+      - 0.0
+    - - 847.9
+      - 134.1
+    - - 833.7
+      - 482.4
+    - - 808.7
+      - 636.1
+    - - 745.6
+      - 714.7
+    - - 735.8
+      - 719.0
+    - - 400.7
+      - 719.0
+    - - 350.4
+      - 677.4
+    - - 301.9
+      - 597.0
+    - - 265.0
+      - 538.2
+    - - 244.3
+      - 443.1
+    - - 227.8
+      - 324.0
+  - label: parking_paddock
+    note: access road leaving the left straight to the left (service road)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 31.1
+    - - 114.2
+      - 34.1
+    - - 113.4
+      - 128.1
+    - - 0.0
+      - 123.0
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 114.5
+      - 0.0
+    - - 113.4
+      - 123.1
+    - - 115.5
+      - 222.8
+    - - 123.7
+      - 421.4
+    - - 154.9
+      - 471.3
+    - - 189.9
+      - 625.5
+    - - 237.5
+      - 719.0
+    - - 976.9
+      - 719.0
+    - - 980.8
+      - 712.9
+    - - 1008.0
+      - 608.9
+    - - 1017.9
+      - 485.4
+    - - 1010.2
+      - 136.5
+    - - 1013.4
+      - 0.0
+    - - 906.9
+      - 0.0
+    - - 896.4
+      - 483.4
+    - - 897.8
+      - 557.7
+    - - 876.5
+      - 667.8
+    - - 827.1
+      - 719.0
+    - - 400.7
+      - 719.0
+    - - 350.4
+      - 677.4
+    - - 301.9
+      - 597.0
+    - - 265.0
+      - 538.2
+    - - 244.3
+      - 443.1
+    - - 227.8
+      - 324.0
+    - - 231.2
+      - 0.0
+  - label: pit
+    note: pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 850.7
+      - 0.0
+    - - 906.9
+      - 0.0
+    - - 896.4
+      - 483.4
+    - - 897.8
+      - 557.7
+    - - 876.5
+      - 667.8
+    - - 827.1
+      - 719.0
+    - - 735.8
+      - 719.0
+    - - 745.6
+      - 714.7
+    - - 808.7
+      - 636.1
+    - - 833.7
+      - 482.4
+    - - 847.9
+      - 134.1
+  - label: fixed_scene
+    note: inner wall along the left straight (upper part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 217.3
+      - 0.0
+    - - 231.2
+      - 0.0
+    - - 230.3
+      - 82.9
+    - - 216.4
+      - 82.7
+  - label: fixed_scene
+    note: inner wall along the left straight (lower part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 212.9
+      - 126.6
+    - - 227.9
+      - 126.8
+    - - 230.7
+      - 324.0
+    - - 248.3
+      - 438.2
+    - - 271.0
+      - 532.4
+    - - 261.0
+      - 544.1
+    - - 236.4
+      - 443.0
+    - - 216.8
+      - 323.8
+  - label: fixed_scene
+    note: outer wall of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1019.8
+      - 0.0
+    - - 1029.3
+      - 0.0
+    - - 1022.9
+      - 485.5
+    - - 1011.9
+      - 613.9
+    - - 1004.0
+      - 611.8
+    - - 1014.0
+      - 485.4
+  - label: fixed_scene
+    note: main grandstand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1050.6
+      - 0.0
+    - - 1123.0
+      - 0.0
+    - - 1109.7
+      - 526.6
+    - - 1037.9
+      - 525.4
+  - label: fixed_scene
+    note: second stand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1112.8
+      - 282.1
+    - - 1184.9
+      - 283.2
+    - - 1180.0
+      - 469.2
+    - - 1108.2
+      - 468.1
+  - label: fixed_scene
+    note: building behind the stands
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1158.5
+      - 63.4
+    - - 1218.8
+      - 64.3
+    - - 1214.2
+      - 236.7
+    - - 1154.1
+      - 235.8
+  - label: parking_paddock
+    note: small car park behind the stands (two parked cars)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1161.0
+      - 8.1
+    - - 1213.3
+      - 8.8
+    - - 1211.9
+      - 59.2
+    - - 1159.7
+      - 58.4
+  - label: fixed_scene
+    note: white building in the infield paddock
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 677.2
+      - 0.0
+    - - 731.3
+      - 0.0
+    - - 729.0
+      - 122.3
+    - - 675.0
+      - 121.5
+  - label: fixed_scene
+    note: tyre barriers at the end of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1005.3
+      - 719.0
+    - - 969.6
+      - 682.2
+    - - 984.5
+      - 680.5
+    - - 1025.2
+      - 719.0
+  390:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1025.4
+      - 0.0
+    - - 1019.7
+      - 315.5
+    - - 1008.1
+      - 443.7
+    - - 980.5
+      - 521.5
+    - - 1085.7
+      - 621.4
+    - - 1081.9
+      - 719.0
+  - label: parking_paddock
+    note: 'infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 229.0
+      - 0.0
+    - - 847.8
+      - 0.0
+    - - 832.4
+      - 311.7
+    - - 806.1
+      - 464.8
+    - - 742.7
+      - 542.5
+    - - 649.2
+      - 583.1
+    - - 580.7
+      - 621.2
+    - - 465.8
+      - 587.6
+    - - 410.5
+      - 553.4
+    - - 350.4
+      - 503.5
+    - - 302.3
+      - 423.5
+    - - 265.6
+      - 365.0
+    - - 244.7
+      - 270.0
+    - - 227.9
+      - 150.6
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 114.3
+      - 0.0
+    - - 115.5
+      - 48.6
+    - - 124.7
+      - 247.8
+    - - 155.9
+      - 297.8
+    - - 191.4
+      - 451.4
+    - - 263.5
+      - 592.6
+    - - 348.3
+      - 678.4
+    - - 422.2
+      - 719.0
+    - - 785.1
+      - 719.0
+    - - 830.7
+      - 702.4
+    - - 918.5
+      - 632.0
+    - - 976.8
+      - 542.0
+    - - 1005.3
+      - 438.7
+    - - 1016.7
+      - 315.5
+    - - 1013.6
+      - 0.0
+    - - 905.0
+      - 0.0
+    - - 895.1
+      - 313.0
+    - - 895.7
+      - 387.1
+    - - 873.4
+      - 496.7
+    - - 803.1
+      - 568.2
+    - - 710.3
+      - 614.6
+    - - 580.7
+      - 621.2
+    - - 465.8
+      - 587.6
+    - - 410.5
+      - 553.4
+    - - 350.4
+      - 503.5
+    - - 302.3
+      - 423.5
+    - - 265.6
+      - 365.0
+    - - 244.7
+      - 270.0
+    - - 227.9
+      - 150.6
+    - - 229.0
+      - 0.0
+  - label: pit
+    note: pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 905.0
+      - 0.0
+    - - 895.1
+      - 313.0
+    - - 895.7
+      - 387.1
+    - - 873.4
+      - 496.7
+    - - 803.1
+      - 568.2
+    - - 710.3
+      - 614.6
+    - - 580.7
+      - 621.2
+    - - 649.2
+      - 583.1
+    - - 742.7
+      - 542.5
+    - - 806.1
+      - 464.8
+    - - 832.4
+      - 311.7
+    - - 847.8
+      - 0.0
+  - label: fixed_scene
+    note: inner wall along the left straight (lower part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 213.6
+      - 0.0
+    - - 228.2
+      - 0.0
+    - - 230.9
+      - 150.7
+    - - 248.7
+      - 265.1
+    - - 271.5
+      - 359.2
+    - - 261.6
+      - 370.8
+    - - 236.8
+      - 269.8
+    - - 217.0
+      - 150.4
+  - label: fixed_scene
+    note: outer wall of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1020.5
+      - 0.0
+    - - 1029.8
+      - 0.0
+    - - 1021.7
+      - 315.6
+    - - 1009.1
+      - 443.7
+    - - 1001.2
+      - 441.6
+    - - 1012.7
+      - 315.4
+  - label: fixed_scene
+    note: main grandstand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1049.3
+      - 0.0
+    - - 1122.2
+      - 0.0
+    - - 1108.1
+      - 357.0
+    - - 1036.2
+      - 355.5
+  - label: fixed_scene
+    note: second stand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1114.7
+      - 111.4
+    - - 1187.3
+      - 112.7
+    - - 1179.4
+      - 299.9
+    - - 1107.4
+      - 298.5
+  - label: fixed_scene
+    note: building behind the stands
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1159.6
+      - 0.0
+    - - 1220.4
+      - 0.0
+    - - 1217.6
+      - 65.8
+    - - 1157.0
+      - 64.7
+  - label: fixed_scene
+    note: tyre barriers at the end of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 966.0
+      - 511.4
+    - - 980.9
+      - 509.8
+    - - 1097.6
+      - 621.6
+    - - 1085.2
+      - 635.9
+  - label: fixed_scene
+    note: tyre wall along the path (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1067.1
+      - 719.0
+    - - 1071.3
+      - 611.3
+    - - 1110.8
+      - 612.2
+    - - 1106.6
+      - 719.0
+  644:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 0.0
+    - - 1018.9
+      - 0.0
+    - - 1018.5
+      - 14.9
+    - - 1005.0
+      - 144.7
+    - - 976.4
+      - 222.9
+    - - 1080.3
+      - 323.0
+    - - 1062.6
+      - 644.7
+    - - 0.0
+      - 613.3
+  - label: parking_paddock
+    note: 'infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 830.2
+      - 0.0
+    - - 829.6
+      - 10.8
+    - - 802.0
+      - 165.6
+    - - 738.1
+      - 243.4
+    - - 644.7
+      - 283.8
+    - - 576.4
+      - 321.6
+    - - 461.9
+      - 287.9
+    - - 406.7
+      - 253.7
+    - - 346.5
+      - 203.7
+    - - 297.7
+      - 123.2
+    - - 260.4
+      - 64.1
+    - - 245.8
+      - 0.0
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 150.7
+      - 0.0
+    - - 187.3
+      - 151.1
+    - - 260.7
+      - 292.4
+    - - 345.7
+      - 377.8
+    - - 460.0
+      - 440.5
+    - - 580.3
+      - 458.9
+    - - 701.7
+      - 447.1
+    - - 824.9
+      - 402.9
+    - - 913.0
+      - 333.2
+    - - 972.4
+      - 243.3
+    - - 1002.3
+      - 139.6
+    - - 1015.5
+      - 14.8
+    - - 1015.5
+      - 0.0
+    - - 893.3
+      - 0.0
+    - - 892.8
+      - 12.2
+    - - 892.7
+      - 87.4
+    - - 869.3
+      - 197.7
+    - - 798.4
+      - 269.3
+    - - 705.5
+      - 315.3
+    - - 576.4
+      - 321.6
+    - - 461.9
+      - 287.9
+    - - 406.7
+      - 253.7
+    - - 346.5
+      - 203.7
+    - - 297.7
+      - 123.2
+    - - 260.4
+      - 64.1
+    - - 245.8
+      - 0.0
+  - label: pit
+    note: pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 893.3
+      - 0.0
+    - - 892.8
+      - 12.2
+    - - 892.7
+      - 87.4
+    - - 869.3
+      - 197.7
+    - - 798.4
+      - 269.3
+    - - 705.5
+      - 315.3
+    - - 576.4
+      - 321.6
+    - - 644.7
+      - 283.8
+    - - 738.1
+      - 243.4
+    - - 802.0
+      - 165.6
+    - - 829.6
+      - 10.8
+    - - 830.2
+      - 0.0
+  - label: fixed_scene
+    note: inner wall along the left straight (lower part)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 251.7
+      - 0.0
+    - - 266.3
+      - 58.3
+    - - 256.5
+      - 70.0
+    - - 238.7
+      - 0.0
+  - label: fixed_scene
+    note: outer wall of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1012.0
+      - 0.0
+    - - 1021.1
+      - 0.0
+    - - 1020.5
+      - 14.9
+    - - 1006.0
+      - 144.7
+    - - 998.1
+      - 142.5
+    - - 1011.4
+      - 14.7
+  - label: fixed_scene
+    note: main grandstand
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1037.4
+      - 0.0
+    - - 1110.2
+      - 0.0
+    - - 1107.0
+      - 57.1
+    - - 1034.6
+      - 55.5
+  - label: fixed_scene
+    note: tyre barriers at the end of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 961.9
+      - 212.7
+    - - 976.9
+      - 211.1
+    - - 1092.1
+      - 323.3
+    - - 1079.5
+      - 337.5
+  - label: fixed_scene
+    note: tyre wall along the path (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1066.0
+      - 312.9
+    - - 1105.5
+      - 313.9
+    - - 1091.0
+      - 571.0
+    - - 1052.1
+      - 569.9
+  - label: fixed_scene
+    note: trees (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 952.8
+      - 719.0
+    - - 955.2
+      - 669.3
+    - - 1279.0
+      - 665.8
+    - - 1279.0
+      - 719.0
+  779:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 0.0
+    - - 1001.4
+      - 0.0
+    - - 976.8
+      - 66.1
+    - - 1080.3
+      - 167.0
+    - - 1060.5
+      - 488.3
+    - - 0.0
+      - 454.5
+  - label: parking_paddock
+    note: 'infield paddock / car park: trucks, trailers, cars, tents (incl. the grass verge along the inner wall where vehicles park)'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 803.5
+      - 0.0
+    - - 802.1
+      - 7.8
+    - - 737.7
+      - 86.0
+    - - 643.8
+      - 126.2
+    - - 575.1
+      - 164.0
+    - - 460.1
+      - 129.7
+    - - 404.6
+      - 95.1
+    - - 344.0
+      - 44.5
+    - - 317.0
+      - 0.0
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 188.2
+      - 0.0
+    - - 257.9
+      - 133.6
+    - - 343.6
+      - 219.6
+    - - 458.4
+      - 282.9
+    - - 579.0
+      - 301.6
+    - - 700.6
+      - 290.1
+    - - 824.2
+      - 246.2
+    - - 912.7
+      - 176.7
+    - - 972.7
+      - 86.7
+    - - 998.2
+      - 0.0
+    - - 878.2
+      - 0.0
+    - - 869.5
+      - 40.4
+    - - 798.1
+      - 112.1
+    - - 704.8
+      - 158.1
+    - - 575.1
+      - 164.0
+    - - 460.1
+      - 129.7
+    - - 404.6
+      - 95.1
+    - - 344.0
+      - 44.5
+    - - 317.0
+      - 0.0
+  - label: pit
+    note: pit road along the inside of the right straight and around the inside of the bottom turn (between the pit-road lines; cars parked in it at the top)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 878.2
+      - 0.0
+    - - 869.5
+      - 40.4
+    - - 798.1
+      - 112.1
+    - - 704.8
+      - 158.1
+    - - 575.1
+      - 164.0
+    - - 643.8
+      - 126.2
+    - - 737.7
+      - 86.0
+    - - 802.1
+      - 7.8
+    - - 803.5
+      - 0.0
+  - label: fixed_scene
+    note: tyre barriers at the end of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 962.4
+      - 55.8
+    - - 977.4
+      - 54.3
+    - - 1092.2
+      - 167.3
+    - - 1079.4
+      - 181.5
+  - label: fixed_scene
+    note: tyre wall along the path (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1066.1
+      - 156.8
+    - - 1105.7
+      - 158.0
+    - - 1089.3
+      - 414.9
+    - - 1050.5
+      - 413.7
+  - label: fixed_scene
+    note: trees (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 942.2
+      - 719.0
+    - - 953.2
+      - 512.4
+    - - 1279.0
+      - 509.8
+    - - 1279.0
+      - 719.0
+  930:
+  - label: uncertain
+    note: 'base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 719.0
+    - - 0.0
+      - 0.0
+    - - 1279.0
+      - 0.0
+    - - 1279.0
+      - 719.0
+  - label: runoff_grass
+    note: grass and dirt outside the oval and around the bottom turn, inside the outer barriers
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 0.0
+      - 0.0
+    - - 1081.0
+      - 0.0
+    - - 1058.5
+      - 315.8
+    - - 0.0
+      - 277.7
+  - label: track
+    note: 'oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line'
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 298.0
+      - 0.0
+    - - 342.0
+      - 44.3
+    - - 457.4
+      - 108.3
+    - - 578.5
+      - 127.7
+    - - 700.5
+      - 116.9
+    - - 824.5
+      - 73.7
+    - - 913.6
+      - 4.7
+    - - 916.8
+      - 0.0
+  - label: fixed_scene
+    note: tyre barriers at the end of the right straight
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1070.6
+      - 0.0
+    - - 1089.9
+      - 0.0
+    - - 1080.2
+      - 10.5
+  - label: fixed_scene
+    note: tyre wall along the path (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 1066.2
+      - 0.0
+    - - 1105.7
+      - 0.0
+    - - 1087.9
+      - 243.1
+    - - 1049.3
+      - 241.7
+  - label: fixed_scene
+    note: trees (bottom right)
+    source: ai_draft:claude_manual_polygons
+    points:
+    - - 928.3
+      - 719.0
+    - - 951.5
+      - 339.3
+    - - 1279.0
+      - 338.0
+    - - 1279.0
+      - 719.0

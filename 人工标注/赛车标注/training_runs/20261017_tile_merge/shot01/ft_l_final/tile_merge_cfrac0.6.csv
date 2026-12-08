@@ -1,0 +1,9 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,fp_cause_merged,cut_orphans
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car,0.3,0.5,0.6,4.0,0.25,464,764,199,265,565,0.26,0.429,0.324,0.183,0.509,0.531,12.021,184,0.467,280,0.404,0,,0.0,0.0,0.0,471.0,3.0,85.0,6.0,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car_iou03,0.3,0.3,0.6,4.0,0.25,464,764,282,182,482,0.369,0.608,0.459,0.34,0.48,0.455,10.255,184,0.473,280,0.696,0,,,,,,,,,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car@0.1,0.1,0.5,0.6,4.0,0.25,464,1203,235,229,968,0.195,0.506,0.282,0.183,0.492,0.521,20.596,184,0.592,280,0.45,0,,,,,,,,,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car@0.5,0.5,0.5,0.6,4.0,0.25,464,387,122,342,265,0.315,0.263,0.287,0.183,0.507,0.522,5.638,184,0.31,280,0.232,0,,,,,,,,,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,contained,car,0.3,0.5,0.6,4.0,0.25,464,742,199,265,543,0.268,0.429,0.33,0.185,0.509,0.531,11.553,184,0.467,280,0.404,0,,0.0,0.0,0.0,449.0,3.0,85.0,6.0,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,contained,car_iou03,0.3,0.3,0.6,4.0,0.25,464,742,282,182,460,0.38,0.608,0.468,0.346,0.48,0.455,9.787,184,0.473,280,0.696,0,,,,,,,,,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,contained,car@0.1,0.1,0.5,0.6,4.0,0.25,464,1062,235,229,827,0.221,0.506,0.308,0.185,0.492,0.521,17.596,184,0.592,280,0.45,0,,,,,,,,,4
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,contained,car@0.5,0.5,0.5,0.6,4.0,0.25,464,384,122,342,262,0.318,0.263,0.288,0.185,0.507,0.522,5.574,184,0.31,280,0.232,0,,,,,,,,,4

@@ -1,0 +1,10 @@
+video,frame,reason_in_manifest,user_confirmed_car_free
+single_lap,6005,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6062,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6120,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6178,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6236,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6293,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+single_lap,6351,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+hua2,1080,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",
+hua2,1104,"sampled frame without a reviewed box: car hidden, out of frame or unconfirmed; not used as a negative for training or scoring",

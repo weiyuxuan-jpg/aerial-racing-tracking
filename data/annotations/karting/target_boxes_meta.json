@@ -1,0 +1,1968 @@
+{
+  "drafts": {
+    "0": [
+      1328.0,
+      883.0,
+      45.0,
+      23.0
+    ],
+    "10": [
+      1460.0,
+      872.0,
+      45.0,
+      23.0
+    ],
+    "20": [
+      1588.0,
+      849.0,
+      41.0,
+      21.0
+    ],
+    "30": [
+      1696.0,
+      815.0,
+      39.0,
+      20.0
+    ],
+    "40": [
+      1777.0,
+      773.0,
+      37.0,
+      19.0
+    ],
+    "50": [
+      1824.0,
+      725.0,
+      38.0,
+      19.0
+    ],
+    "60": [
+      1838.0,
+      675.0,
+      38.0,
+      19.0
+    ],
+    "70": [
+      1820.0,
+      628.0,
+      38.0,
+      19.0
+    ],
+    "80": [
+      1775.0,
+      588.0,
+      38.0,
+      20.0
+    ],
+    "90": [
+      1718.0,
+      557.0,
+      38.0,
+      19.0
+    ],
+    "100": [
+      1643.0,
+      535.0,
+      38.0,
+      19.0
+    ],
+    "110": [
+      1551.0,
+      522.0,
+      38.0,
+      19.0
+    ],
+    "120": [
+      1450.0,
+      517.0,
+      38.0,
+      19.0
+    ],
+    "130": [
+      1344.0,
+      516.0,
+      38.0,
+      19.0
+    ],
+    "140": [
+      1234.0,
+      522.0,
+      38.0,
+      19.0
+    ],
+    "150": [
+      1118.0,
+      544.0,
+      38.0,
+      19.0
+    ],
+    "160": [
+      996.0,
+      589.0,
+      38.0,
+      19.0
+    ],
+    "170": [
+      866.0,
+      645.0,
+      38.0,
+      19.0
+    ],
+    "180": [
+      725.0,
+      672.0,
+      38.0,
+      19.0
+    ],
+    "190": [
+      573.0,
+      690.0,
+      38.0,
+      19.0
+    ],
+    "200": [
+      436.0,
+      712.0,
+      38.0,
+      19.0
+    ],
+    "210": [
+      299.0,
+      738.0,
+      38.0,
+      19.0
+    ],
+    "220": [
+      133.0,
+      775.0,
+      38.0,
+      19.0
+    ],
+    "230": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "240": [
+      -11.0,
+      -3.0,
+      38.0,
+      19.0
+    ],
+    "250": [
+      -2.0,
+      -6.0,
+      38.0,
+      19.0
+    ],
+    "260": [
+      9.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "270": [
+      22.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "280": [
+      36.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "290": [
+      39.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "300": [
+      91.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "310": [
+      143.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "320": [
+      179.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "330": [
+      185.0,
+      -7.0,
+      38.0,
+      19.0
+    ],
+    "340": [
+      220.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "350": [
+      257.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "360": [
+      296.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "370": [
+      338.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "380": [
+      343.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "390": [
+      351.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "400": [
+      389.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "410": [
+      393.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "420": [
+      410.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "430": [
+      449.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "440": [
+      486.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "450": [
+      525.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "460": [
+      571.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "470": [
+      619.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "480": [
+      665.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "490": [
+      713.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "500": [
+      754.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "510": [
+      798.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "520": [
+      840.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "530": [
+      884.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "539": [
+      924.0,
+      -7.0,
+      38.0,
+      19.0
+    ],
+    "540": [
+      929.0,
+      -7.0,
+      38.0,
+      19.0
+    ],
+    "550": [
+      972.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "560": [
+      1011.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "570": [
+      1047.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "580": [
+      1083.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "590": [
+      1117.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "599": [
+      1150.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "600": [
+      1153.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "610": [
+      1191.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "620": [
+      1222.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "630": [
+      1262.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "640": [
+      1294.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "650": [
+      1323.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "659": [
+      1352.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "660": [
+      1355.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "670": [
+      1385.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "680": [
+      1415.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "690": [
+      1444.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "700": [
+      1472.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "710": [
+      1496.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "719": [
+      1500.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "720": [
+      1502.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "730": [
+      1506.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "740": [
+      1511.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "750": [
+      1512.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "760": [
+      1513.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "770": [
+      1513.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "779": [
+      1513.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "780": [
+      1514.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "790": [
+      1534.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "800": [
+      1555.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "810": [
+      1576.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "820": [
+      1595.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "830": [
+      1606.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "839": [
+      1620.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "840": [
+      1621.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "850": [
+      1635.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "860": [
+      1648.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "870": [
+      1664.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "880": [
+      1681.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "890": [
+      1696.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "899": [
+      1711.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "900": [
+      1714.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "910": [
+      1731.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "920": [
+      1751.0,
+      -8.0,
+      38.0,
+      19.0
+    ],
+    "930": [
+      1769.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "940": [
+      1784.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "950": [
+      1802.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "959": [
+      1819.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "960": [
+      1821.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "970": [
+      1842.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "980": [
+      1857.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "990": [
+      1887.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1000": [
+      1912.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1010": [
+      1938.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1019": [
+      1964.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1020": [
+      1968.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1030": [
+      1996.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1040": [
+      2012.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1050": [
+      2031.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1060": [
+      2063.0,
+      -10.0,
+      38.0,
+      19.0
+    ],
+    "1070": [
+      2086.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "1079": [
+      2105.0,
+      -9.0,
+      38.0,
+      19.0
+    ],
+    "1080": [
+      2106.0,
+      -9.0,
+      38.0,
+      19.0
+    ]
+  },
+  "edits": {
+    "0": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "10": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "20": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "30": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "40": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "50": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "60": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "70": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "80": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "90": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "100": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "110": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "120": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "130": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "140": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "150": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "160": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "170": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "180": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "190": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "200": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "210": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "220": {
+      "action": "redrawn",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "230": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "240": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "250": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "260": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "270": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "280": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "290": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "300": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "310": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "320": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "330": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "340": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "350": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "360": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "370": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "380": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "390": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "400": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "410": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "420": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "430": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "440": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "450": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "460": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "470": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "480": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "490": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "500": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "510": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "520": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "530": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "539": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "540": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "550": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "560": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "570": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "580": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "590": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "599": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "600": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "610": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "620": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "630": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "640": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "650": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "659": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "660": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "670": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "680": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "690": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "700": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "710": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "719": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "720": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "730": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "740": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "750": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "760": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "770": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "779": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "780": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "790": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "800": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "810": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "820": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "830": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "839": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "840": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "850": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "860": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "870": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "880": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "890": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "899": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "900": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "910": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "920": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "930": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "940": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "950": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "959": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "960": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "970": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "980": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "990": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1000": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1010": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1019": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1020": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1030": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1040": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1050": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1060": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1070": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1079": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    },
+    "1080": {
+      "action": "not_visible",
+      "by": "Claude",
+      "at": "2026-12-07T15:34:02-05:00"
+    }
+  },
+  "reviews": {
+    "0": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5edd2289f159bfdfcb3dfd50ff5ec3d070940dac21a83495545659d32535f0ba"
+    },
+    "10": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "e7ca0087d029700393b114761982bfc1ede6415737f58b28e19bc810d40e632b"
+    },
+    "20": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "8ba59b3c0f9ae1eb7f3acbf5d4069af8d2f30d57855a1e7fb87e3d2f0a466be5"
+    },
+    "30": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a1d4b82f98843d0ed609aeb67003e59d415760ab5ed01817b18f88ec02963fc5"
+    },
+    "40": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "686e366aa6c0cfd618db271abbc988d447ff737a0557d4c3da0f2a5bc11509f1"
+    },
+    "50": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "04aacf1fae303e2258fe40582ee5ac87ab0a44b1625db561fa2d9576ff5e820a"
+    },
+    "60": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5ddabcaac48ec58c97dc1935dbad54ee9b1e95a9ee532a706c151b482309f8b0"
+    },
+    "70": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "2b7cecc428f54d42b676f6dac027055deb1021c40dd762f1a120dc3423aaa8c5"
+    },
+    "80": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "712fbfdfcfc88add1d383eb84f1ebacde4241369dac8389a012ca730d2101b61"
+    },
+    "90": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "f7ec7730d50288a4440d396580d616691e58103c2adde12c94a824a31575de62"
+    },
+    "100": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "41937d88f7d58d81a64eda20937581a3d0a5c433e58463358da0bbd5dccca5ba"
+    },
+    "110": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5b5490ffae1afa3fe3b685b7c4d6a656ed1c0a3625ca5051fa90470a6393d911"
+    },
+    "120": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "7627e3243e1cefca91b0072eba7f98f1af036db7e67144d017fb6dbbf1490e75"
+    },
+    "130": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "837aacb06cb332335628bf3eb468e2e356d8743f3863938d53943cd0c731b0a1"
+    },
+    "140": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "560cde535fa27132b7240a5522b522ea9b78a5b8e237cdbb6c50e08c51e1be3d"
+    },
+    "150": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "59cb01ee10f9461faef5b0328d84045302a75a0796e2375f4bd22e9de8611f02"
+    },
+    "160": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "72591d1b9baa7a53ccdf8c0d30338c1d2d9eb59a178d42f3e1520a95a21b5d24"
+    },
+    "170": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b4dac63d6ea50059cb2ad35bf2cfeeb12fc2b7f5a27b4fecc05ed3558b533e4f"
+    },
+    "180": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "41817caa7f0af9032467b0329d537a823e236fe0f9bb11e8c30438897014b0e7"
+    },
+    "190": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "04f06b5401f76d2bf306a703f814ccdf50233d1979ccc155da293c07f96c4137"
+    },
+    "200": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b83eabc17ba468e8e0b0001a0404b48f366756552e5667d71f9c741b4572cad2"
+    },
+    "210": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "e4774d997a14d1e98aee056769c251829c5cbc6f550dec30295fe5ecd32e4122"
+    },
+    "220": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "efa03d9c8fe6f5643c5eb3bbfdaa718c05f3b6dc2af9ece15325ab47df483454"
+    },
+    "230": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "85c0000eb2f7f0fcb8f670395272ebb534d7519d0249aa0a6e769a17fae309f7"
+    },
+    "240": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "c353ed45319498b82e8c3bccbb9d2c9ac1d8ed35375d088102cb11ce7354bbec"
+    },
+    "250": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "9af8cabe6c877d6ab6d2eb02c0c9647406a9e65d699a633178fd578137df8e3a"
+    },
+    "260": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "0410d74e7541263bd122c9702ea1cb8a751ab276f98c0898d2d2ff9d5ee772c2"
+    },
+    "270": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5287ca5c9380db6f0cfbd113bc9def84f8d1935a480712987612edc43581c090"
+    },
+    "280": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "d9b74a76b0c3a26676ac49c62b9e6993994034219589a4964410b3a041807b98"
+    },
+    "290": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "ccdae0d27fef95175ca84c804de03c490467e4d69e76925379b29d1aff339fbe"
+    },
+    "300": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "fde53a28bfd620e8a4b5a478a6234a9637b811ecaa01aa6e2d5a17575a44c334"
+    },
+    "310": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "9c74d86b60d1530bb9f162230af9ea6822c32e7f5ddb1c462f87a58e18219449"
+    },
+    "320": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "447912d043d4f10d6158f9d6c79272a0a191a085e99239c09b9195e6f8fc2a74"
+    },
+    "330": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "219e1936202724116a8e8f95362418bc8e22f3e29dad406809cacfdff10a55a9"
+    },
+    "340": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "4c8074f9b43f0923ee37b591e1fc6226515747a85aec1cd708e522936fb87731"
+    },
+    "350": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "8e91749eb29f96b50c0ce8ca6325615d1562ef8cef551529a09d19f38f9bef70"
+    },
+    "360": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "035ceaf39bbf958ea8d4a61aded85bba4dc6a34b9baa5985aa9b8d25f9bceb5f"
+    },
+    "370": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "1cebed4c5516cdf71c22e450bdc2640e69d31e08ee8a5d6d3f1e53a84d273a46"
+    },
+    "380": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "7dce24c4af035979c0f12975aff5f4a5478c0bc62b1bc135b164fe344aca3dc8"
+    },
+    "390": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "114c8729f7e76302e57a6b1c96bb4cb8e5c88efc87de5bc7450278430a18447c"
+    },
+    "400": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "79f08c9992343f779f003422878aa7bce726dd46396a292230d84c88518a4df1"
+    },
+    "410": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "bbd5adc2df8956cd4030b40deb944bbf2e4ab54c55202099c532deada4b031f2"
+    },
+    "420": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "584217de501ed96871829eebce8e86808bcc2b9953ba32771b612c237d34c0cf"
+    },
+    "430": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "9e60140c0550beab2afd05f9496367bc41fe0ec7b6df106be9b12af92c2a7989"
+    },
+    "440": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a262b90b10e6adf5877e9a8dd29fbf0711791ebe01f7e622661eb90927863f8f"
+    },
+    "450": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b075f625e82c312f7c6afce012c7cd1d35484db3a968be2bc933a47f56ff9cf0"
+    },
+    "460": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "716d0f5654f2f86b3b50207166a68008fcb0b819b41fdfb3478fd75069e57f46"
+    },
+    "470": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "acc35bae242ae090c8a79ecdecccc8bf2aefcd6ed8a5be3d39759378aef00ea1"
+    },
+    "480": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "183192fe05919eefa732903867737ebac91f472832a5f96349ba294645752327"
+    },
+    "490": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "57972477033e5e80ca19a2aaba1a93637c8400c27a128480da503cd5b9b4264f"
+    },
+    "500": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "20f3a6d55b5a203912eb3b714ae9a5b85110c9cf021c707d5fb318fbbce8f57e"
+    },
+    "510": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "4348b3f74d116a9d43e17742d975f0c8dcb21e99defcb2e6f5373509d09004f4"
+    },
+    "520": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "e8cc69627eef08105107bd7e306e1e896215341c1e8e9fe600397df57a49fe5f"
+    },
+    "530": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "f0e9fa1071adea873fd8a3c6eb6d46496c83c1ab86b9c790ad14e70e34be3855"
+    },
+    "539": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a8f8a4416e018ee95dc6db5086eb21094adbee4f6dd37b738534aed015a6a8be"
+    },
+    "540": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "2facad5d15210f173a5795d9e34755bc5f47e89846ad0b1c943ccc83993727f7"
+    },
+    "550": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "ccb47498d4e1f936daab2b1ff47060df6a60251577b1f2f8d15e08ae4633a6c9"
+    },
+    "560": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "8608c900c3ce95cd97af466067c7ca7a916002d77aad31e7783cfa491d33c1af"
+    },
+    "570": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "287747602542297f3f428db6acf6b659c2587e44731a7d2bcddcbcf8f2fcf7e4"
+    },
+    "580": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "42ebf0f454027aa43d836b4656de7308686c135f5fb4f32220d33dd922b5897f"
+    },
+    "590": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "56246fe33cf2677c2248b2c725095594f111a510ef21e1d1300a47d464b17129"
+    },
+    "599": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "7c9aac7500e8ff2459652ad73d4c9634ada26e4f354bd54f8107e18c3d91efdb"
+    },
+    "600": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "c8330369a86b2cdb1968717fe63052c707b41cce9a288a1a3e5faa5e5d0c4744"
+    },
+    "610": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b7e0524d57646460ad469916fa9705ccfb3f2e5062c687dcda0e3cef5f1791cd"
+    },
+    "620": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "2e2704a71ed858aac785c92a36b59054788b5f5cfc9599416a8927204c645bf2"
+    },
+    "630": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5d0983a1c14d1a715549bb81ed93e453f313ac804083da2bd53852e4cdcac6ca"
+    },
+    "640": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a12f638f256a4cd36c33e8c00919e3f2e054e3d331da19976a773e61f4cf5b08"
+    },
+    "650": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "096396ea486cc733486ac654fb70591a293e319d46910b8f426d633d312e9571"
+    },
+    "659": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "965ca6620ca186320e3704e950231990434c62a5f436277d5ee3c7afc955395f"
+    },
+    "660": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "cb7c8505570f8349f5c64fdebea544877c21fbf5268835aa9e2bf7a490295047"
+    },
+    "670": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "630d74ca30b0e860748902fd1f13e06884a539b2a7169d88d14d17495ba3a77d"
+    },
+    "680": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "c63e230e47e4c577003f982f6884847254ad811e98cad4cfec7c06e83a4eff17"
+    },
+    "690": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "be4b89a81d8437ca8644df0e7b9cb76e8cea381331273e39c519c953c24537e5"
+    },
+    "700": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "5181f01eba800947b2491ea58b617c0d5225cf93d4b08ecae17bd7d1d43d233b"
+    },
+    "710": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "7bc2f313d159e2ac5548468fca07724e1e52497f237d2f84c4258260c3b3c3d9"
+    },
+    "719": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "f7e0c3338afc87bff93ae3e6e7661f48481cad24ce4821d1f99fd8f90be3d6c9"
+    },
+    "720": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "19e891b865516aea5eb6e5777d4d2141edda72a237783515352e4cce4c6f7260"
+    },
+    "730": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "e49ccb5ee3409b2e69fb93416e9fb092d8cb0fe512d91261bfc5cb35406a33ac"
+    },
+    "740": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "435be3ce5b64be7e3e46ee9b076b29a1ead6de137268384eddc8e14e28de467f"
+    },
+    "750": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "dc25504dcc2f80dfd396d3e13f5d1c130635c01491242853ee0669c60ab2a370"
+    },
+    "760": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "772782902d8bf5c9d9f930ca62bbcc795b06eb46a35ecc3190dfd40b331bd699"
+    },
+    "770": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "7dc5bf981c1e525671b3c80211072437113ad2039c2c83c2c9bae519bb83265a"
+    },
+    "779": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "768535defa50fdd531a0cdfff0f6b3591ca47f076a753ffe148bdff16c083d72"
+    },
+    "780": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "6d2e1d072cfc8a3ed85a34ecf466cc8a528251c21cc1ce84e7376458398f0201"
+    },
+    "790": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "6ffd442cdadb55cd43e011db28dbd3abb77b4bb3388b42f28f2ba54ff6d6ebb7"
+    },
+    "800": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "4b70ac4fb00d8b54051d70473df7819540bfba23e88026ce0558653470d27ca7"
+    },
+    "810": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "d0601303790865f24dcf7042991702b3f903e1e622a6424188f7d44365e3d2b8"
+    },
+    "820": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "46e320d64782b5c18f95e78f82da741bba82f7cf122ca689737bf866da6eaf00"
+    },
+    "830": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "028a857c53adc567b7ba5ff2936380f86c08145a71fe05b56fa3e831c85bfb26"
+    },
+    "839": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "acf0521aeb4b996b293c18f59a6a4157a2ab305c82d5f29d1fbd076af925848f"
+    },
+    "840": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "f2e857f3b22d3049209333a95d53c12acfa9156b7a3eb447ef52f332c2d0637b"
+    },
+    "850": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "c28a0b4520817e83d468d21f7d38b2e0ef17d4304943739f53530e887092cb25"
+    },
+    "860": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "979379d0a5a23721ae0a7427a53429576d216bb9413afed3b985cdc0a6aceeb1"
+    },
+    "870": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "efdc81da0293de1ccf1070ae714e7fdb9b74531ccc2c9a49172a1a889b75fbe6"
+    },
+    "880": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "8989dc07aafba0b05231b687117b3c28448383a1253127388be8332cc3b441bf"
+    },
+    "890": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "c70a972038d3c094c41c1c5d9f69bfffc3253b045a6d659422ad36cc679d75a3"
+    },
+    "899": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "0ecb720e2a3cac8d13ece5d6411ae48e8723209bb916d6d0eae1406885dc4c00"
+    },
+    "900": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "f2c488e5dcf3baf06a23d5966aa10207e1aba95f1e9c2ec88aefaf2334c61d55"
+    },
+    "910": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "3b941b5c1254421b57b60cad38db9dd57a5a11465c15435493999972d5e401e6"
+    },
+    "920": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "521063a37ba37b76937b57942ffe5b5105c10f75e85b1aa5ce9bed4879b1ef5f"
+    },
+    "930": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "57898ba3976353da60808a8c0b075d6d8a8cec657f1562cd55f3748dc17b3e67"
+    },
+    "940": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "1ce06ed8d3014db355d6e77bfae9552fa68da91011cc1bcdf40f2fb809e8c189"
+    },
+    "950": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a1b880be7a8da779a925d1f61b3f9e46b3d3da7bf43a10c8e4c843e1cbe5ca97"
+    },
+    "959": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b6f47111656ff864b57ab47103c2cdf56b7124fb2b0bab52b35ebc2a3b759b0d"
+    },
+    "960": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "54b20ee051c12a4f86112aa9afa5e5cc3cf6e0a2c8b7a2ea726afc6594c5faf6"
+    },
+    "970": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "4aa1efe7d31ed5dadec08d9e12dc71ca505c54e6df5ad28f2ef4e1be0df509ee"
+    },
+    "980": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "4df0f47f341eec2c17182e640570e130b585a0b0280be32363502106afcde02b"
+    },
+    "990": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "16792dc92ad4d196a2c7e83b1f02c818ab01629dbe77338f31bc91da016af0ba"
+    },
+    "1000": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "1182159b77bc81e50ce395a53f98c8029356b6861219cdbbb023a1649b8bccfa"
+    },
+    "1010": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "82725c673c8348bbf2d5c2b94748ef8eba91f35a7db4172c4c868248bd9a2220"
+    },
+    "1019": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "74c854460b544f9e073d357159ae5e84da74a631bb55c89a30e3e0c644911fb5"
+    },
+    "1020": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "8051fdcc335c010dec2601cf0160b77ab37f676ad94517d7ed99a70df42b0c14"
+    },
+    "1030": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a734c8b41524db182677d3bd0266a237c5363936617e54258fa01c21bae8e82a"
+    },
+    "1040": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "31e311e175798b97394e8ac4706c02f31d867ff552d07c0728f1cf7607a60f4c"
+    },
+    "1050": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "858b765cc015fc0147a2065761082d335e8e4b348b36de6d591e6e9184c05a6f"
+    },
+    "1060": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "e9cdb945f4eccb45e300f50ede6aee2c2bd5a96a4cc976ed06532c8a9ba4d64f"
+    },
+    "1070": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "b3b611c6769012ef2ba02ce150de8069d475d9a05e0d33589000dfb798f5bd4d"
+    },
+    "1079": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "d7f83c0facaf70c3481286a38c39543de770c0eddcb94e3f23108002157d7395"
+    },
+    "1080": {
+      "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "reviewed_at": "2026-12-07T20:09:41-05:00",
+      "sha256": "a31efe318e67c9f0756571a4792bca2b37b530a085704459a3be2f6bb308051f"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-12-07T15:05:44-05:00",
+      "who": "AI (scripts/annotate_target_boxes.py)",
+      "what": "drafted from outputs/real/karting/front_end.npz: added 119, replaced 0, kept_human 0, unchanged 0, dropped 0"
+    },
+    {
+      "time": "2026-12-07T15:34:02-05:00",
+      "who": "Claude",
+      "what": "judged all 119 target-box rows ({'full': 23, 'not_visible': 96}) with detector boxes + visual check; draft for Yuxuan Wei to review"
+    },
+    {
+      "time": "2026-12-07T20:09:41-05:00",
+      "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+      "what": "119 boxes approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:09:41-05:00"
+    }
+  ],
+  "shot": "karting",
+  "draft_source": {
+    "front_end": "outputs/real/karting/front_end.npz",
+    "sha256": "6089f2a3fd915e0cdf8c90d5dd8a067361307d2370c15a1cccfbf69eeed2f9fb",
+    "boxes": "csrt_boxes",
+    "video": "data/raw/karting.mp4",
+    "fps": 29.97002997002997,
+    "step": 10,
+    "frames": [
+      0,
+      1086
+    ],
+    "landmark_keyframes": [
+      0,
+      60,
+      120,
+      180,
+      240,
+      300,
+      360,
+      420,
+      480,
+      539,
+      599,
+      659,
+      719,
+      779,
+      839,
+      899,
+      959,
+      1019,
+      1079
+    ],
+    "front_end_version": 5,
+    "at": "2026-12-07T15:05:44-05:00"
+  },
+  "video": "data/raw/karting.mp4",
+  "fps": 29.97002997002997,
+  "step": 10
+}

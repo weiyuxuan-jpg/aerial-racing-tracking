@@ -1,0 +1,24 @@
+=== hua2 official_s 16:48:35
+yolox_s.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (6 labelled) ...
+9021 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/hua2/official_s
+=== hua2 multiview_final_s 16:51:19
+model.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (6 labelled) ...
+1495 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/hua2/multiview_final_s
+=== hua2 official_l 16:54:39
+yolox_l.onnx: 59 frames of 素材/航拍赛车画面2.mp4 (6 labelled) ...
+9004 boxes on 59 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/hua2/official_l
+=== truck official_s 17:11:14
+yolox_s.onnx: 26 frames of 素材/航拍卡车比赛.mp4 (6 labelled) ...
+6550 boxes on 26 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/truck/official_s
+=== truck multiview_final_s 17:11:32
+model.onnx: 26 frames of 素材/航拍卡车比赛.mp4 (6 labelled) ...
+374 boxes on 26 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/truck/multiview_final_s
+=== truck official_l 17:11:50
+yolox_l.onnx: 26 frames of 素材/航拍卡车比赛.mp4 (6 labelled) ...
+5901 boxes on 26 frames -> /Users/yuxuanwei/Desktop/racing detect project/人工标注/training_runs/20261017_multiview_s/timing/truck/official_l
+hua2   multiview_final_s  median 3.36 s/frame
+hua2   official_l         median 16.61 s/frame
+hua2   official_s         median 2.6 s/frame
+truck  multiview_final_s  median 0.68 s/frame
+truck  official_l         median 3.72 s/frame
+truck  official_s         median 0.68 s/frame

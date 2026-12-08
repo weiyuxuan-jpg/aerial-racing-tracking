@@ -1,0 +1,384 @@
+{
+ "video": "素材/航拍俯视赛道赛车.mp4",
+ "frame": 175,
+ "image": "人工标注/赛车标注/航拍俯视赛道赛车/frames/000175.jpg",
+ "width": 1920,
+ "height": 1080,
+ "status": "draft_pending_review",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     1079.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1919.0,
+     0.0
+    ],
+    [
+     1919.0,
+     1079.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base: far-left paved area beyond the catch fence (cones, marshals, a red service tractor with trailer: run-off, paddock or skid pad, cannot tell); lane between the fence and the tyre wall; chevron lane and painted island where that lane meets the track; hatched band and lower lane along the straight (pit lane, service road or alternative layout: cannot tell)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1919.0,
+     1079.0
+    ],
+    [
+     1264.1,
+     1079.0
+    ],
+    [
+     1919.0,
+     622.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "gravel trap beyond the lower lane (bottom right)"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1041.1,
+     0.0
+    ],
+    [
+     1056.1,
+     37.9
+    ],
+    [
+     1081.5,
+     133.8
+    ],
+    [
+     1103.7,
+     211.7
+    ],
+    [
+     1137.0,
+     277.4
+    ],
+    [
+     1187.1,
+     321.9
+    ],
+    [
+     1276.3,
+     340.7
+    ],
+    [
+     1371.3,
+     321.5
+    ],
+    [
+     1477.6,
+     264.3
+    ],
+    [
+     1803.5,
+     40.8
+    ],
+    [
+     1862.3,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "infield inside the hairpin: dry grass, dirt and a gravel patch"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     708.5,
+     0.0
+    ],
+    [
+     1041.1,
+     0.0
+    ],
+    [
+     1056.1,
+     37.9
+    ],
+    [
+     1067.0,
+     133.8
+    ],
+    [
+     1087.0,
+     211.8
+    ],
+    [
+     1120.3,
+     283.0
+    ],
+    [
+     1175.9,
+     338.6
+    ],
+    [
+     1276.3,
+     360.7
+    ],
+    [
+     1376.8,
+     338.2
+    ],
+    [
+     1477.6,
+     264.3
+    ],
+    [
+     1803.5,
+     40.8
+    ],
+    [
+     1862.3,
+     0.0
+    ],
+    [
+     1919.0,
+     0.0
+    ],
+    [
+     1919.0,
+     307.3
+    ],
+    [
+     1543.9,
+     560.0
+    ],
+    [
+     1130.4,
+     839.4
+    ],
+    [
+     1192.0,
+     631.5
+    ],
+    [
+     1019.5,
+     628.3
+    ],
+    [
+     919.5,
+     583.9
+    ],
+    [
+     852.9,
+     528.3
+    ],
+    [
+     764.2,
+     417.3
+    ],
+    [
+     769.8,
+     300.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "main circuit used by the cars: left-hand lane up to the top, the hairpin, and the straight below the infield down to the long white line (the hatched band and lane below it stay uncertain); the cut from the painted island tip down to that line is arbitrary (kerbs added below)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     1067.0,
+     133.8
+    ],
+    [
+     1087.0,
+     211.8
+    ],
+    [
+     1120.3,
+     283.0
+    ],
+    [
+     1175.9,
+     338.6
+    ],
+    [
+     1276.3,
+     360.7
+    ],
+    [
+     1376.8,
+     338.2
+    ],
+    [
+     1488.8,
+     276.6
+    ],
+    [
+     1466.5,
+     251.0
+    ],
+    [
+     1365.7,
+     302.6
+    ],
+    [
+     1276.3,
+     321.7
+    ],
+    [
+     1192.7,
+     302.9
+    ],
+    [
+     1142.6,
+     260.7
+    ],
+    [
+     1114.8,
+     205.0
+    ],
+    [
+     1098.3,
+     133.7
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "red-white kerb of the hairpin (kerbs count as track)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     1797.9,
+     33.0
+    ],
+    [
+     1846.5,
+     0.0
+    ],
+    [
+     1915.3,
+     0.0
+    ],
+    [
+     1820.2,
+     59.8
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "cyan-white kerb along the straight (upper right)"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     676.0,
+     0.0
+    ],
+    [
+     708.5,
+     0.0
+    ],
+    [
+     769.8,
+     300.5
+    ],
+    [
+     747.6,
+     317.3
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "cyan-white kerb on the left edge of the left-hand lane"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     570.3,
+     1079.0
+    ],
+    [
+     274.2,
+     0.0
+    ],
+    [
+     321.6,
+     0.0
+    ],
+    [
+     610.5,
+     1079.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "catch fence along the far-left paved area (the fence itself and its posts)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     527.3,
+     0.0
+    ],
+    [
+     653.2,
+     546.3
+    ],
+    [
+     710.6,
+     783.7
+    ],
+    [
+     697.3,
+     811.5
+    ],
+    [
+     666.3,
+     803.7
+    ],
+    [
+     576.7,
+     546.4
+    ],
+    [
+     462.4,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre wall between the lane along the fence and the chevron lane"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "",
+ "reviewed_at": "",
+ "mask_sha256": "",
+ "history": [
+  {
+   "time": "2026-10-18T21:55:54-04:00",
+   "who": "Claude (AI draft)",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T21:55:54-04:00",
+   "who": "Claude (AI draft)",
+   "what": "9 AI draft polygons (draft_pending_review); not reviewed"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 784)",
+ "annotation_status": "AI draft / 待用户审核",
+ "draft_source": "AI draft polygons drawn by Claude (hand polygons in frame 250 coordinates mapped by the SIFT homography chain); no segmentation model; needs human review"
+}

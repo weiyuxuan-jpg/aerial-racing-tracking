@@ -1,0 +1,4 @@
+analysis_frame,car_visible,source
+200,partial,"frames.csv says no; on 2x crops of frames 185-207 the front of the car and its white roof come out of the bushes from ~198 (Claude, 2026-10-15; DRAFT, needs human checking)"
+205,partial,"frames.csv says no; front half of the car out of the bushes, rear still in them (Claude, 2026-10-15; DRAFT)"
+207,partial,"frames.csv says no; front half of the car out of the bushes (Claude, 2026-10-15; DRAFT)"

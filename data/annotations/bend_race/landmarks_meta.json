@@ -1,0 +1,273 @@
+{
+ "shot": "bend_race",
+ "video": "data/raw/bend_race.mp4",
+ "width": 3840,
+ "height": 2160,
+ "fps": 24.0,
+ "frame_count": 661,
+ "reference_frame": 0,
+ "keyframe_interval_s": 2.0,
+ "pair_offset_s": null,
+ "keyframes": [
+  0,
+  48,
+  96,
+  144,
+  192,
+  240,
+  288,
+  336,
+  384,
+  432,
+  480,
+  528,
+  576,
+  624
+ ],
+ "pairs": {},
+ "t_s": {
+  "0": 0.0,
+  "48": 2.0,
+  "96": 4.0,
+  "144": 6.0,
+  "192": 8.0,
+  "240": 10.0,
+  "288": 12.0,
+  "336": 14.0,
+  "384": 16.0,
+  "432": 18.0,
+  "480": 20.0,
+  "528": 22.0,
+  "576": 24.0,
+  "624": 26.0
+ },
+ "split_seed": 0,
+ "protocol": "docs/annotation_protocol.md",
+ "frames": {
+  "0": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "5567eb4f07d5e7c2c7b92370a5a484be0b5a21fc0d8c14657e7b34a7163d5b6a"
+  },
+  "48": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "bd8b3f8ba80edeaf21a4c34bb40857344d5a5496f438edf7e9a4962ad170d4eb"
+  },
+  "96": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "418a1afbb19892f29e8a235695b9e3e2eb6944f4efdcebcb9e29bf8c55f1b9bb"
+  },
+  "144": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "60e4f1ab9cae60d4582ddb177a5008a1f6fa6bdccb4128f897b373f0ee0fe4a4"
+  },
+  "192": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "29a88dcafead1988a2d93d9d098994c2e213b2846462ea5c0430034833f0ee34"
+  },
+  "240": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "da2e674e4cb082c09feb1c6c64e4b7ba8efffbdb3436e12a54115758df08478b"
+  },
+  "288": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "e88953326012bef656a5f10613a00cc54f852fba53508a466797b50b584b9de4"
+  },
+  "336": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "1532fa465a938df39ee702f6ce9c4440c4fcd72f80d5fcbdf26088f3f2dbe031"
+  },
+  "384": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "3a6120a1750cef4b00bd8c99a266643b1ad8e0c33c652949e295843f04e26ad4"
+  },
+  "432": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "5319dc8b44be3f886a9c7ecb5af1dc8c1e77a16af3e02b3bc0da774aafca3b4b"
+  },
+  "480": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "e0e56fa921b6a973ad2fe49f449329b8e72364528483eb318a153576afbb3401"
+  },
+  "528": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "1989e729a3b0b701a2bbb9863f68e40cd296fc85f351f3a6f7ed49b568fd2936"
+  },
+  "576": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "65c2e9c4d2262f2e1a672b1f1c6ead3a1f9b77058ba98927baa7f9c2eaeb05d6"
+  },
+  "624": {
+   "status": "reviewed",
+   "annotator": "Claude",
+   "updated_at": "2026-12-07T15:05:47-05:00",
+   "reviewer": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "reviewed_at": "2026-12-07T20:32:23-05:00",
+   "sha256": "47d12ec8e5f65b66e8bc54b507083f1f81f5ca0a69647a4ee7c915b49102919b"
+  }
+ },
+ "history": [
+  {
+   "time": "2026-10-23T09:22:18-04:00",
+   "who": "",
+   "what": "created: 14 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:18-04:00",
+   "who": "Claude (setup for Yuxuan Wei)",
+   "what": "created from data/raw/bend_race.mp4: 14 keyframes"
+  },
+  {
+   "time": "2026-10-23T09:22:40-04:00",
+   "who": "AI-draft",
+   "what": "draft: 4 candidate landmarks on R (no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/bend_race: ground not checked)"
+  },
+  {
+   "time": "2026-10-23T09:23:41-04:00",
+   "who": "Claude (AI drafter)",
+   "what": "removed AI candidates on R that are not on the ground or have no corner: [3, 4] (3 on a parked vehicle, 4 inside a kerb block (no corner)); kept [1, 2]; ids not reused"
+  },
+  {
+   "time": "2026-12-07T15:04:27-05:00",
+   "who": "Claude",
+   "what": "Claude picked 21 landmarks on R (dash ends, line junctions, kerb block corners at the asphalt edge, parking-area line corners): ids [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]; removed R candidates [1, 2]"
+  },
+  {
+   "time": "2026-12-07T15:04:48-05:00",
+   "who": "AI-draft",
+   "what": "draft: propagated to 212 points"
+  },
+  {
+   "time": "2026-12-07T15:05:47-05:00",
+   "who": "Claude",
+   "what": "Claude deleted ids [16]: kerb tip tapers along the edge line: the corner cannot be placed along the line (LOO 2.0-2.7 px)"
+  },
+  {
+   "time": "2026-12-07T15:05:47-05:00",
+   "who": "Claude",
+   "what": "Claude picked 0 landmarks on R (R cleanup): ids []; removed R candidates [12, 13, 14, 15, 16]"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 0 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 48 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 96 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 144 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 192 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 240 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 288 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 336 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 384 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 432 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 480 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 528 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 576 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  },
+  {
+   "time": "2026-12-07T20:32:23-05:00",
+   "who": "Claude (delegated by Yuxuan Wei, 2026-12-07)",
+   "what": "keyframe 624 approved by Claude (delegated by Yuxuan Wei, 2026-12-07) on 2026-12-07T20:32:23-05:00; delegated review: R points checked (dash ends, kerb block corners, hatch tips; ids 22-25 sit ~3 px beyond the hatch tip, propagated consistently); blind check by a separate-context Claude subagent (26 points, median 0.55 px, max 1.6 px); leave-one-out check between keyframes, nothing flagged"
+  }
+ ],
+ "max_id": 25
+}

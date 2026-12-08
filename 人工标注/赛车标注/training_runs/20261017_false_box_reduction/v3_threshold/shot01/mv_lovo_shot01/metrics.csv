@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+data/raw/shot01_aerial.mp4,model.onnx,car,car,0.6,0.5,True,47,464,893,374,90,519,0.419,0.806,0.551,0.551,0.59,0.587,11.043
+data/raw/shot01_aerial.mp4,model.onnx,car_strict,car,0.6,0.5,False,47,464,893,302,162,591,0.338,0.651,0.445,0.34,0.632,0.62,12.574
+data/raw/shot01_aerial.mp4,model.onnx,car_iou03,car,0.6,0.3,True,47,464,893,437,27,456,0.489,0.942,0.644,0.724,0.567,0.563,9.702
+data/raw/shot01_aerial.mp4,model.onnx,vehicle,"car,truck,bus,motorcycle",0.6,0.5,True,47,464,893,374,90,519,0.419,0.806,0.551,0.551,0.59,0.587,11.043
+data/raw/shot01_aerial.mp4,model.onnx,car@0.1,car,0.1,0.5,True,47,464,1442,397,67,1045,0.275,0.856,0.417,0.551,0.592,0.588,22.234
+data/raw/shot01_aerial.mp4,model.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,47,464,1442,397,67,1045,0.275,0.856,0.417,0.551,0.592,0.588,22.234
+data/raw/shot01_aerial.mp4,model.onnx,car@0.2,car,0.2,0.5,True,47,464,1261,392,72,869,0.311,0.845,0.454,0.551,0.591,0.588,18.489
+data/raw/shot01_aerial.mp4,model.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,47,464,1261,392,72,869,0.311,0.845,0.454,0.551,0.591,0.588,18.489
+data/raw/shot01_aerial.mp4,model.onnx,car@0.5,car,0.5,0.5,True,47,464,982,381,83,601,0.388,0.821,0.527,0.551,0.591,0.587,12.787
+data/raw/shot01_aerial.mp4,model.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,47,464,982,381,83,601,0.388,0.821,0.527,0.551,0.591,0.587,12.787

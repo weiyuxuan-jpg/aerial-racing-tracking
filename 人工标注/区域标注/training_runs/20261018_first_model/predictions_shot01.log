@@ -1,0 +1,31 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_first_model/model/model.onnx",
+ "model_sha256": "09349ae9a3f74d3b99abbb4c9fd81b1211d7e879a1bf66769e2c06a6a93242e0",
+ "frames_segmented": [
+  0,
+  192,
+  312,
+  372,
+  432,
+  552
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {
+  "truth": {
+   "input": "人工标注/最初两个示例/shot01/car_boxes_draft.csv",
+   "rows": 464,
+   "written": 464,
+   "by_region": {
+    "not_segmented": 406,
+    "track": 40,
+    "runoff_grass": 8,
+    "uncertain": 6,
+    "fixed_scene": 2,
+    "pit": 2
+   }
+  }
+ }
+}

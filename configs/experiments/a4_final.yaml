@@ -1,0 +1,16 @@
+# Task A-4, implemented: registration.direct still decides which fit the chain uses (bounds as
+# before); registration.direct_valid, the bounds chosen on dev shots, only decides whether a frame
+# counts as registered (A-1). The validation run before it became the default (2026-10-19; the
+# same values are now in configs/default.yaml); outputs under outputs/a4_direct/final/.
+extends: ../default.yaml
+paths:
+  outputs: outputs/a4_direct/final
+registration:
+  quality_valid: null   # C1 validity = registration.quality, as before A-5 (2026-10-19)
+  direct_valid:
+    min_inliers: 0
+    min_inlier_ratio: 0.1
+    max_correction_px: 25
+tracking:
+  kalman:
+    split_on_invalid: true

@@ -1,0 +1,13 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,fp_cause_merged,cut_orphans
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car,0.3,0.5,0.8,8.0,0.25,464,764,199,265,565,0.26,0.429,0.324,0.183,0.509,0.531,12.021,184,0.467,280,0.404,0,,0.0,0.0,0.0,471.0,3.0,85.0,6.0,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car_iou03,0.3,0.3,0.8,8.0,0.25,464,764,282,182,482,0.369,0.608,0.459,0.34,0.48,0.455,10.255,184,0.473,280,0.696,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car@0.1,0.1,0.5,0.8,8.0,0.25,464,1203,235,229,968,0.195,0.506,0.282,0.183,0.492,0.521,20.596,184,0.592,280,0.45,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,nms,car@0.5,0.5,0.5,0.8,8.0,0.25,464,387,122,342,265,0.315,0.263,0.287,0.183,0.507,0.522,5.638,184,0.31,280,0.232,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border,car,0.3,0.5,0.8,8.0,0.25,464,741,200,264,541,0.27,0.431,0.332,0.188,0.51,0.531,11.511,184,0.467,280,0.407,0,,0.0,1.0,0.0,449.0,3.0,83.0,6.0,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border,car_iou03,0.3,0.3,0.8,8.0,0.25,464,741,281,183,460,0.379,0.606,0.466,0.347,0.481,0.456,9.787,184,0.473,280,0.693,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border,car@0.1,0.1,0.5,0.8,8.0,0.25,464,1161,236,228,925,0.203,0.509,0.29,0.188,0.492,0.52,19.681,184,0.592,280,0.454,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border,car@0.5,0.5,0.5,0.8,8.0,0.25,464,372,122,342,250,0.328,0.263,0.292,0.188,0.511,0.522,5.319,184,0.304,280,0.236,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border+contained,car,0.3,0.5,0.8,8.0,0.25,464,732,200,264,532,0.273,0.431,0.334,0.19,0.51,0.531,11.319,184,0.467,280,0.407,0,,0.0,1.0,0.0,440.0,3.0,83.0,6.0,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border+contained,car_iou03,0.3,0.3,0.8,8.0,0.25,464,732,281,183,451,0.384,0.606,0.47,0.349,0.481,0.456,9.596,184,0.473,280,0.693,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border+contained,car@0.1,0.1,0.5,0.8,8.0,0.25,464,1084,236,228,848,0.218,0.509,0.305,0.19,0.492,0.52,18.043,184,0.592,280,0.454,0,,,,,,,,,6
+data/raw/shot01_aerial.mp4,yolox_l_racecar_final.onnx,border+contained,car@0.5,0.5,0.5,0.8,8.0,0.25,464,372,122,342,250,0.328,0.263,0.292,0.19,0.511,0.522,5.319,184,0.304,280,0.236,0,,,,,,,,,6

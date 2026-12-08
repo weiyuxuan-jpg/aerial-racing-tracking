@@ -1,0 +1,13 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,cut_orphans
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,nms,car,0.3,0.5,0.8,1.0,0.25,104,198,77,27,121,0.389,0.74,0.51,0.438,0.709,0.721,1.163,0,,18,0.667,86,0.756,0.0,0.0,0.0,30.0,56.0,35.0,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,nms,car_iou03,0.3,0.3,0.8,1.0,0.25,104,198,102,2,96,0.515,0.981,0.675,0.673,0.626,0.61,0.923,0,,18,1.0,86,0.977,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,nms,car@0.1,0.1,0.5,0.8,1.0,0.25,104,260,78,26,182,0.3,0.75,0.429,0.438,0.711,0.726,1.75,0,,18,0.722,86,0.756,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,nms,car@0.5,0.5,0.5,0.8,1.0,0.25,104,152,72,32,80,0.474,0.692,0.562,0.438,0.711,0.726,0.769,0,,18,0.5,86,0.733,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border,car,0.3,0.5,0.8,1.0,0.25,104,137,78,26,59,0.569,0.75,0.647,0.574,0.71,0.727,0.567,0,,18,0.667,86,0.767,0.0,1.0,0.0,19.0,11.0,29.0,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border,car_iou03,0.3,0.3,0.8,1.0,0.25,104,137,102,2,35,0.745,0.981,0.846,0.86,0.636,0.625,0.337,0,,18,1.0,86,0.977,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border,car@0.1,0.1,0.5,0.8,1.0,0.25,104,175,79,25,96,0.451,0.76,0.566,0.574,0.712,0.73,0.923,0,,18,0.722,86,0.767,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border,car@0.5,0.5,0.5,0.8,1.0,0.25,104,110,73,31,37,0.664,0.702,0.682,0.574,0.712,0.73,0.356,0,,18,0.5,86,0.744,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border+contained,car,0.3,0.5,0.8,1.0,0.25,104,132,78,26,54,0.591,0.75,0.661,0.583,0.71,0.727,0.519,0,,18,0.667,86,0.767,0.0,1.0,0.0,18.0,8.0,28.0,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border+contained,car_iou03,0.3,0.3,0.8,1.0,0.25,104,132,101,3,31,0.765,0.971,0.856,0.872,0.639,0.634,0.298,0,,18,0.944,86,0.977,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border+contained,car@0.1,0.1,0.5,0.8,1.0,0.25,104,164,78,26,86,0.476,0.75,0.582,0.583,0.71,0.727,0.827,0,,18,0.667,86,0.767,,,,,,,8
+素材/航拍单车跑圈素材.mov,yolox_s_racecar_final.onnx,border+contained,car@0.5,0.5,0.5,0.8,1.0,0.25,104,107,73,31,34,0.682,0.702,0.692,0.583,0.712,0.73,0.327,0,,18,0.5,86,0.744,,,,,,,8

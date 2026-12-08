@@ -1,0 +1,339 @@
+{
+ "video": "素材/航拍超车素材.mov",
+ "frame": 0,
+ "image": "人工标注/new_video_annotations_20261016/overtaking/frames/000000.jpg",
+ "width": 2940,
+ "height": 1912,
+ "status": "reviewed",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     166.0
+    ],
+    [
+     208.0,
+     166.0
+    ],
+    [
+     1425.0,
+     1808.0
+    ],
+    [
+     0.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "beyond the left guardrail: grass bank with spectators, path, trees"
+  },
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     1195.0,
+     166.0
+    ],
+    [
+     2940.0,
+     166.0
+    ],
+    [
+     2940.0,
+     1808.0
+    ],
+    [
+     2428.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "beyond the right guardrail: grass bank / slope"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     228.0,
+     166.0
+    ],
+    [
+     474.0,
+     166.0
+    ],
+    [
+     1650.0,
+     1808.0
+    ],
+    [
+     1468.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass verge between the left guardrail and the track"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     1013.0,
+     166.0
+    ],
+    [
+     1162.0,
+     166.0
+    ],
+    [
+     2370.0,
+     1808.0
+    ],
+    [
+     2215.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass verge between the kerb and the right guardrail"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     474.0,
+     166.0
+    ],
+    [
+     1013.0,
+     166.0
+    ],
+    [
+     2215.0,
+     1808.0
+    ],
+    [
+     1650.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "track incl. the red-white kerb on the right"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     208.0,
+     166.0
+    ],
+    [
+     228.0,
+     166.0
+    ],
+    [
+     1468.0,
+     1808.0
+    ],
+    [
+     1425.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "left guardrail (the barrier itself)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1162.0,
+     166.0
+    ],
+    [
+     1195.0,
+     166.0
+    ],
+    [
+     2428.0,
+     1808.0
+    ],
+    [
+     2370.0,
+     1808.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "right guardrail (the barrier itself)"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2360.0,
+     205.0
+    ],
+    [
+     2875.0,
+     205.0
+    ],
+    [
+     2875.0,
+     340.0
+    ],
+    [
+     2360.0,
+     340.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: ADAC / Nurburgring logo"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2515.0,
+     350.0
+    ],
+    [
+     2845.0,
+     350.0
+    ],
+    [
+     2845.0,
+     450.0
+    ],
+    [
+     2515.0,
+     450.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: clock"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     2395.0,
+     1645.0
+    ],
+    [
+     2905.0,
+     1645.0
+    ],
+    [
+     2905.0,
+     1775.0
+    ],
+    [
+     2395.0,
+     1775.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: bilibili watermark"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     40.0,
+     180.0
+    ],
+    [
+     255.0,
+     180.0
+    ],
+    [
+     255.0,
+     270.0
+    ],
+    [
+     40.0,
+     270.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: uploader avatar / follow button"
+  },
+  {
+   "label": "unlabelled",
+   "points": [
+    [
+     0.0,
+     1742.0
+    ],
+    [
+     2940.0,
+     1742.0
+    ],
+    [
+     2940.0,
+     1772.0
+    ],
+    [
+     0.0,
+     1772.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "overlay: player progress bar"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "Yuxuan Wei",
+ "reviewed_at": "2026-10-18",
+ "mask_sha256": "f0b699511f05d9f54519c74f3f86e15b522c48b6759ef513f0beae844d447325",
+ "history": [
+  {
+   "time": "2026-10-17T23:13:50-04:00",
+   "who": "make_region_templates.py",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T00:04:52-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:05:02-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:06:26-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:07:39-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:08:27-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:09:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:11:22-04:00",
+   "who": "Claude (AI draft)",
+   "what": "12 AI draft polygons from ai_draft_polygons.yaml"
+  },
+  {
+   "time": "2026-10-18T00:34:46-04:00",
+   "who": "Yuxuan Wei",
+   "what": "approved (reviewed) by Yuxuan Wei on 2026-10-18; user confirmed in chat (2026-10-18) that the overtaking / single_lap / truck region drafts are correct and approved; version verified identical to the drafts shown (ai_draft_polygons.yaml, mask == record); recorded by Claude on the user's instruction"
+  }
+ ],
+ "selection_reason": "first frame",
+ "draft_source": "AI draft polygons drawn by Claude from the frame (ai_draft_polygons.yaml); no segmentation model; needs human review"
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "video": "hua2",
+  "frame": 0,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 759709,
+  "changes": {
+   "parking_paddock->pit": 759709
+  }
+ },
+ {
+  "video": "hua2",
+  "frame": 336,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 759414,
+  "changes": {
+   "parking_paddock->pit": 750635,
+   "uncertain->pit": 8779
+  }
+ },
+ {
+  "video": "hua2",
+  "frame": 648,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 753762,
+  "changes": {
+   "parking_paddock->pit": 727842,
+   "uncertain->pit": 25920
+  }
+ },
+ {
+  "video": "hua2",
+  "frame": 816,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 743135,
+  "changes": {
+   "parking_paddock->pit": 707199,
+   "uncertain->pit": 35936
+  }
+ },
+ {
+  "video": "hua2",
+  "frame": 1056,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 764426,
+  "changes": {
+   "parking_paddock->pit": 751292,
+   "uncertain->pit": 13134
+  }
+ },
+ {
+  "video": "hua2",
+  "frame": 1104,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 1,
+  "changed_pixels": 748336,
+  "changes": {
+   "parking_paddock->pit": 727217,
+   "uncertain->pit": 21119
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 0,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 13,
+  "changed_pixels": 42862,
+  "changes": {
+   "parking_paddock->uncertain": 8951,
+   "parking_paddock->fixed_scene": 33911
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 192,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 22,
+  "changed_pixels": 22811,
+  "changes": {
+   "parking_paddock->uncertain": 2628,
+   "parking_paddock->fixed_scene": 20183
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 312,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 9,
+  "changed_pixels": 3641,
+  "changes": {
+   "parking_paddock->uncertain": 574,
+   "parking_paddock->fixed_scene": 3067
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 372,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 9,
+  "changed_pixels": 3656,
+  "changes": {
+   "parking_paddock->fixed_scene": 3199,
+   "parking_paddock->uncertain": 457
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 432,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 3,
+  "changed_pixels": 1705,
+  "changes": {
+   "parking_paddock->uncertain": 786,
+   "parking_paddock->fixed_scene": 919
+  }
+ },
+ {
+  "video": "shot01",
+  "frame": 552,
+  "status_before": "reviewed",
+  "reviewer_before": "Yuxuan Wei",
+  "new_polygons": 0,
+  "changed_pixels": 0,
+  "changes": {}
+ }
+]

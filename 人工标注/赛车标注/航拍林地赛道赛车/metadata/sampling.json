@@ -1,0 +1,226 @@
+{
+ "video": "素材/航拍林地赛道赛车.mp4",
+ "sha256": "ca145720b74c30d4a96eeafa089b8269a9139fea91e86782868d5c0aa07412b2",
+ "width": 1920,
+ "height": 1080,
+ "fps": 25.0,
+ "frames_total": 392,
+ "duration_s": 15.68,
+ "decoder": "OpenCV FFmpeg 顺序解码，帧号从 0 开始；时间戳 = 帧号 / fps（已与解码器时间戳逐帧核对）",
+ "base_interval_s": 1.0,
+ "dense_segments": [
+  {
+   "start_s": 3.5,
+   "end_s": 8.0,
+   "interval_s": 0.5,
+   "reason": "红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "start_s": 10.0,
+   "end_s": 14.0,
+   "interval_s": 0.5,
+   "reason": "车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  }
+ ],
+ "sample_count": 33,
+ "samples": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "decoder_pts_s": 0.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 25,
+   "time_s": 1.0,
+   "decoder_pts_s": 1.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 50,
+   "time_s": 2.0,
+   "decoder_pts_s": 2.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 75,
+   "time_s": 3.0,
+   "decoder_pts_s": 3.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 88,
+   "time_s": 3.52,
+   "decoder_pts_s": 3.52,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 100,
+   "time_s": 4.0,
+   "decoder_pts_s": 4.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 112,
+   "time_s": 4.48,
+   "decoder_pts_s": 4.48,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 124,
+   "time_s": 4.96,
+   "decoder_pts_s": 4.96,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 125,
+   "time_s": 5.0,
+   "decoder_pts_s": 5.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 136,
+   "time_s": 5.44,
+   "decoder_pts_s": 5.44,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 148,
+   "time_s": 5.92,
+   "decoder_pts_s": 5.92,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 150,
+   "time_s": 6.0,
+   "decoder_pts_s": 6.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 160,
+   "time_s": 6.4,
+   "decoder_pts_s": 6.4,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 172,
+   "time_s": 6.88,
+   "decoder_pts_s": 6.88,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 175,
+   "time_s": 7.0,
+   "decoder_pts_s": 7.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 184,
+   "time_s": 7.36,
+   "decoder_pts_s": 7.36,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 196,
+   "time_s": 7.84,
+   "decoder_pts_s": 7.84,
+   "reason": "加密（约每 0.5 秒）：红、绿、黄三车在远处弯道前后紧跟"
+  },
+  {
+   "frame": 200,
+   "time_s": 8.0,
+   "decoder_pts_s": 8.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 225,
+   "time_s": 9.0,
+   "decoder_pts_s": 9.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 250,
+   "time_s": 10.0,
+   "decoder_pts_s": 10.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 262,
+   "time_s": 10.48,
+   "decoder_pts_s": 10.48,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 274,
+   "time_s": 10.96,
+   "decoder_pts_s": 10.96,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 275,
+   "time_s": 11.0,
+   "decoder_pts_s": 11.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 286,
+   "time_s": 11.44,
+   "decoder_pts_s": 11.44,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 298,
+   "time_s": 11.92,
+   "decoder_pts_s": 11.92,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 300,
+   "time_s": 12.0,
+   "decoder_pts_s": 12.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 310,
+   "time_s": 12.4,
+   "decoder_pts_s": 12.4,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 322,
+   "time_s": 12.88,
+   "decoder_pts_s": 12.88,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 325,
+   "time_s": 13.0,
+   "decoder_pts_s": 13.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 334,
+   "time_s": 13.36,
+   "decoder_pts_s": 13.36,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 346,
+   "time_s": 13.84,
+   "decoder_pts_s": 13.84,
+   "reason": "加密（约每 0.5 秒）：车辆在环形弯接近、可能超车，部分车辆靠近画面右边缘"
+  },
+  {
+   "frame": 350,
+   "time_s": 14.0,
+   "decoder_pts_s": 14.0,
+   "reason": "常规（约每 1 秒）"
+  },
+  {
+   "frame": 375,
+   "time_s": 15.0,
+   "decoder_pts_s": 15.0,
+   "reason": "常规（约每 1 秒）"
+  }
+ ]
+}

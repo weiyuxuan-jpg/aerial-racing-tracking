@@ -1,0 +1,15 @@
+outer_fold,merge,inner_videos,inner_models,chosen_threshold,inner_mean_f1_at_chosen,inner_mean_f1_at_0.3,inner_f1_single_lap_at_chosen,inner_f1_overtaking_at_chosen,inner_f1_hua2_at_chosen,inner_f1_hua3_at_chosen,inner_f1_single_lap_at_0.3,inner_f1_overtaking_at_0.3,inner_f1_hua2_at_0.3,inner_f1_hua3_at_0.3,inner_f1_shot01_at_chosen,inner_f1_shot01_at_0.3
+lovo_shot01,nms,"single_lap,overtaking,hua2,hua3","l2o_shot01_single_lap,l2o_shot01_overtaking,l2o_shot01_hua2,venue_ims_out",0.6,0.687,0.574,0.369,0.84,0.772,0.768,0.214,0.708,0.621,0.754,,
+lovo_shot01,contained,"single_lap,overtaking,hua2,hua3","l2o_shot01_single_lap,l2o_shot01_overtaking,l2o_shot01_hua2,venue_ims_out",0.55,0.711,0.633,0.384,0.898,0.778,0.785,0.239,0.889,0.634,0.771,,
+lovo_single_lap,nms,"shot01,overtaking,hua2,hua3","l2o_shot01_single_lap,l2o_single_lap_overtaking,l2o_single_lap_hua2,l2o_single_lap_hua3",0.65,0.803,0.665,,0.764,0.951,0.76,,0.495,0.717,0.839,0.735,0.609
+lovo_single_lap,contained,"shot01,overtaking,hua2,hua3","l2o_shot01_single_lap,l2o_single_lap_overtaking,l2o_single_lap_hua2,l2o_single_lap_hua3",0.6,0.835,0.731,,0.824,0.967,0.818,,0.694,0.742,0.862,0.731,0.625
+lovo_overtaking,nms,"shot01,single_lap,hua2,hua3","l2o_shot01_overtaking,l2o_single_lap_overtaking,l2o_overtaking_hua2,l2o_overtaking_hua3",0.4,0.605,0.588,0.067,,0.83,0.853,0.061,,0.809,0.843,0.672,0.639
+lovo_overtaking,contained,"shot01,single_lap,hua2,hua3","l2o_shot01_overtaking,l2o_single_lap_overtaking,l2o_overtaking_hua2,l2o_overtaking_hua3",0.4,0.616,0.6,0.068,,0.835,0.877,0.062,,0.815,0.869,0.686,0.653
+lovo_hua2,nms,"shot01,single_lap,overtaking,hua3","l2o_shot01_hua2,l2o_single_lap_hua2,l2o_overtaking_hua2,l2o_hua2_hua3",0.4,0.604,0.579,0.328,0.714,,0.762,0.257,0.705,,0.781,0.614,0.574
+lovo_hua2,contained,"shot01,single_lap,overtaking,hua3","l2o_shot01_hua2,l2o_single_lap_hua2,l2o_overtaking_hua2,l2o_hua2_hua3",0.4,0.635,0.613,0.377,0.772,,0.774,0.289,0.782,,0.803,0.619,0.579
+lovo_hua3,nms,"shot01,single_lap,overtaking,hua2","venue_ims_out,l2o_single_lap_hua3,l2o_overtaking_hua3,l2o_hua2_hua3",0.55,0.645,0.552,0.451,0.756,0.765,,0.288,0.64,0.729,,0.61,0.552
+lovo_hua3,contained,"shot01,single_lap,overtaking,hua2","venue_ims_out,l2o_single_lap_hua3,l2o_overtaking_hua3,l2o_hua2_hua3",0.5,0.694,0.622,0.451,0.867,0.851,,0.32,0.839,0.766,,0.606,0.563
+venue_ims_out,nms,"single_lap,overtaking,hua2","l3o_single_lap,l3o_overtaking,l3o_hua2",0.45,0.628,0.603,0.419,0.764,0.702,,0.355,0.728,0.726,,,
+venue_ims_out,contained,"single_lap,overtaking,hua2","l3o_single_lap,l3o_overtaking,l3o_hua2",0.4,0.68,0.657,0.471,0.847,0.72,,0.412,0.837,0.723,,,
+final,nms,"shot01,single_lap,overtaking,hua2,hua3","lovo_shot01,lovo_single_lap,lovo_overtaking,lovo_hua2,lovo_hua3",0.6,0.67,0.574,0.36,0.755,0.922,0.763,0.203,0.664,0.717,0.809,0.551,0.478
+final,contained,"shot01,single_lap,overtaking,hua2,hua3","lovo_shot01,lovo_single_lap,lovo_overtaking,lovo_hua2,lovo_hua3",0.55,0.687,0.611,0.36,0.81,0.91,0.812,0.222,0.785,0.728,0.831,0.545,0.486

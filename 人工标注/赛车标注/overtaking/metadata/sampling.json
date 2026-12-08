@@ -1,0 +1,12 @@
+{
+  "shot": "overtaking",
+  "source_video": "素材/航拍超车素材.mov",
+  "width": 2940,
+  "height": 1912,
+  "fps": 57.58536585365854,
+  "frames_total": 2361,
+  "duration_s": 41.0,
+  "sample_count": 82,
+  "sampling_interval_s": 0.5,
+  "extra_dense_sampling": null
+}

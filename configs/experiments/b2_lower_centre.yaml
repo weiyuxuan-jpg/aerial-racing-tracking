@@ -1,0 +1,9 @@
+# Task B-2 (synthetic): Stage C with ground-point proxy lower_centre (reference.ground_point), on the
+# dev shot and the five test realisations of follow_car; R and q are re-tuned for the proxy on
+# follow_car_dev. Outputs under outputs/ground_point/synthetic/lower_centre/; compared by
+# scripts/compare_ground_points.py.
+extends: ../default.yaml
+paths:
+  outputs: outputs/ground_point/synthetic/lower_centre
+reference:
+  ground_point: lower_centre

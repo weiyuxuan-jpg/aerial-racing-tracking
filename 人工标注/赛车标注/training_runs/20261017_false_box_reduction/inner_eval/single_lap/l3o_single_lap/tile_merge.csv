@@ -1,0 +1,9 @@
+video,model,merge,setting,score_threshold,iou,contained_frac,border_margin,large_frac,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame,true_small,recall_small,true_medium,recall_medium,true_large,recall_large,hits_lost_vs_nms,hits_gained_vs_nms,small_hits_lost_vs_nms,fp_cause_background,fp_cause_duplicate,fp_cause_loose_box,cut_orphans
+素材/航拍单车跑圈素材.mov,model.onnx,nms,car,0.3,0.5,0.8,4.0,0.25,104,268,66,38,202,0.246,0.635,0.355,0.44,0.712,0.718,1.942,0,,18,0.611,86,0.64,0.0,0.0,0.0,115.0,53.0,34.0,41
+素材/航拍单车跑圈素材.mov,model.onnx,nms,car_iou03,0.3,0.3,0.8,4.0,0.25,104,268,87,17,181,0.325,0.837,0.468,0.753,0.617,0.643,1.74,0,,18,0.889,86,0.826,,,,,,,41
+素材/航拍单车跑圈素材.mov,model.onnx,nms,car@0.1,0.1,0.5,0.8,4.0,0.25,104,452,66,38,386,0.146,0.635,0.237,0.44,0.712,0.718,3.712,0,,18,0.611,86,0.64,,,,,,,41
+素材/航拍单车跑圈素材.mov,model.onnx,nms,car@0.5,0.5,0.5,0.8,4.0,0.25,104,195,65,39,130,0.333,0.625,0.435,0.44,0.714,0.722,1.25,0,,18,0.611,86,0.628,,,,,,,41
+素材/航拍单车跑圈素材.mov,model.onnx,contained,car,0.3,0.5,0.8,4.0,0.25,104,216,66,38,150,0.306,0.635,0.412,0.45,0.712,0.718,1.442,0,,18,0.611,86,0.64,0.0,0.0,0.0,109.0,8.0,33.0,41
+素材/航拍单车跑圈素材.mov,model.onnx,contained,car_iou03,0.3,0.3,0.8,4.0,0.25,104,216,87,17,129,0.403,0.837,0.544,0.775,0.617,0.643,1.24,0,,18,0.889,86,0.826,,,,,,,41
+素材/航拍单车跑圈素材.mov,model.onnx,contained,car@0.1,0.1,0.5,0.8,4.0,0.25,104,367,66,38,301,0.18,0.635,0.28,0.45,0.712,0.718,2.894,0,,18,0.611,86,0.64,,,,,,,41
+素材/航拍单车跑圈素材.mov,model.onnx,contained,car@0.5,0.5,0.5,0.8,4.0,0.25,104,152,65,39,87,0.428,0.625,0.508,0.45,0.714,0.722,0.837,0,,18,0.611,86,0.628,,,,,,,41

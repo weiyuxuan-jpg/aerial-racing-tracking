@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍超车素材.mov,yolox_l.onnx,car,car,0.3,0.5,True,82,163,255,159,4,96,0.624,0.975,0.761,0.92,0.939,0.999,1.171
+素材/航拍超车素材.mov,yolox_l.onnx,car_strict,car,0.3,0.5,False,82,163,255,159,4,96,0.624,0.975,0.761,0.92,0.939,0.999,1.171
+素材/航拍超车素材.mov,yolox_l.onnx,car_iou03,car,0.3,0.3,True,82,163,255,159,4,96,0.624,0.975,0.761,0.924,0.928,0.999,1.171
+素材/航拍超车素材.mov,yolox_l.onnx,vehicle,"car,truck,bus,motorcycle",0.3,0.5,True,82,163,281,160,3,121,0.569,0.982,0.721,0.863,0.932,0.999,1.476
+素材/航拍超车素材.mov,yolox_l.onnx,car@0.1,car,0.1,0.5,True,82,163,346,163,0,183,0.471,1.0,0.64,0.92,0.94,0.999,2.232
+素材/航拍超车素材.mov,yolox_l.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,82,163,386,163,0,223,0.422,1.0,0.594,0.863,0.933,0.999,2.72
+素材/航拍超车素材.mov,yolox_l.onnx,car@0.2,car,0.2,0.5,True,82,163,294,162,1,132,0.551,0.994,0.709,0.92,0.94,0.999,1.61
+素材/航拍超车素材.mov,yolox_l.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,82,163,326,162,1,164,0.497,0.994,0.663,0.863,0.933,0.999,2.0
+素材/航拍超车素材.mov,yolox_l.onnx,car@0.5,car,0.5,0.5,True,82,163,197,147,16,50,0.746,0.902,0.817,0.92,0.94,0.999,0.61
+素材/航拍超车素材.mov,yolox_l.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,82,163,219,147,16,72,0.671,0.902,0.77,0.863,0.933,0.999,0.878

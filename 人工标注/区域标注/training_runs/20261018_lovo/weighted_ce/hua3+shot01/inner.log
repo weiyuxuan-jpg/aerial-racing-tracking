@@ -1,0 +1,26 @@
+{'iter': 50, 'loss': 0.4085, 'minutes': 0.74}
+{'iter': 100, 'loss': 0.1703, 'minutes': 1.48, 'val_mean_iou_per_video': '{"single_lap": 0.2336}'}
+{'iter': 150, 'loss': 0.1434, 'minutes': 2.23}
+{'iter': 200, 'loss': 0.0891, 'minutes': 2.96, 'val_mean_iou_per_video': '{"single_lap": 0.3483}'}
+{'iter': 250, 'loss': 0.0903, 'minutes': 3.7}
+{'iter': 300, 'loss': 0.0513, 'minutes': 4.46, 'val_mean_iou_per_video': '{"single_lap": 0.4342}'}
+{'iter': 350, 'loss': 0.0913, 'minutes': 5.21}
+{'iter': 400, 'loss': 0.0808, 'minutes': 5.94, 'val_mean_iou_per_video': '{"single_lap": 0.2909}'}
+{'iter': 450, 'loss': 0.0394, 'minutes': 6.65}
+{'iter': 500, 'loss': 0.0326, 'minutes': 7.34, 'val_mean_iou_per_video': '{"single_lap": 0.3742}'}
+{'iter': 550, 'loss': 0.0546, 'minutes': 8.07}
+{'iter': 600, 'loss': 0.0337, 'minutes': 8.8, 'val_mean_iou_per_video': '{"single_lap": 0.4418}'}
+{'iter': 650, 'loss': 0.0295, 'minutes': 9.53}
+{'iter': 700, 'loss': 0.0384, 'minutes': 10.25, 'val_mean_iou_per_video': '{"single_lap": 0.36}'}
+{'iter': 750, 'loss': 0.0299, 'minutes': 10.99}
+{'iter': 800, 'loss': 0.0336, 'minutes': 11.71, 'val_mean_iou_per_video': '{"single_lap": 0.4092}'}
+{'iter': 850, 'loss': 0.0375, 'minutes': 12.48}
+{'iter': 900, 'loss': 0.0239, 'minutes': 13.22, 'val_mean_iou_per_video': '{"single_lap": 0.3639}'}
+{'iter': 950, 'loss': 0.018, 'minutes': 13.95}
+{'iter': 1000, 'loss': 0.047, 'minutes': 14.66, 'val_mean_iou_per_video': '{"single_lap": 0.3592}'}
+{'iter': 1050, 'loss': 0.0266, 'minutes': 15.39}
+{'iter': 1100, 'loss': 0.0211, 'minutes': 16.11, 'val_mean_iou_per_video': '{"single_lap": 0.4119}'}
+{'iter': 1150, 'loss': 0.0404, 'minutes': 16.84}
+{'iter': 1200, 'loss': 0.0394, 'minutes': 17.55, 'val_mean_iou_per_video': '{"single_lap": 0.3982}'}
+early stop at iteration 1200: 6 validations without a new best
+wrote 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/hua3+shot01/inner/model.onnx and 人工标注/region_segmentation/training_runs/20261018_lovo/weighted_ce/hua3+shot01/inner/model.json

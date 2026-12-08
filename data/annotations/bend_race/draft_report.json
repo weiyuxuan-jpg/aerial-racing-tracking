@@ -1,0 +1,148 @@
+[
+ {
+  "time": "2026-10-23T09:22:40-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 4,
+  "ground": "no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/bend_race: ground not checked",
+  "car_boxes": 3
+ },
+ {
+  "time": "2026-12-07T15:04:48-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 48,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 96,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 144,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 192,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 240,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 288,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 336,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 384,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 432,
+    "matched": 16,
+    "rejected": {
+     "ambiguous": 4,
+     "out of view": 1
+    },
+    "new": 0,
+    "total": 16
+   },
+   {
+    "frame": 480,
+    "matched": 17,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 528,
+    "matched": 17,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 576,
+    "matched": 17,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 17
+   },
+   {
+    "frame": 624,
+    "matched": 17,
+    "rejected": {
+     "ambiguous": 4
+    },
+    "new": 0,
+    "total": 17
+   }
+  ],
+  "provenance": {
+   "ai_draft": 233,
+   "person": 0
+  }
+ }
+]

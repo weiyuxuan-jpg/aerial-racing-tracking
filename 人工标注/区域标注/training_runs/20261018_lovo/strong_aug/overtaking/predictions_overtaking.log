@@ -1,0 +1,27 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_lovo/strong_aug/overtaking/model/model.onnx",
+ "model_sha256": "733c44f1ae5f04bb62a5dc4b4426ae81dab9e3234dc4ad3970f765344c2a1cfe",
+ "frames_segmented": [
+  0,
+  288,
+  777,
+  979,
+  2275,
+  2332
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {
+  "truth": {
+   "input": "人工标注/new_video_annotations_20261016/overtaking/boxes_ai_draft.csv",
+   "rows": 163,
+   "written": 163,
+   "by_region": {
+    "not_segmented": 152,
+    "track": 11
+   }
+  }
+ }
+}

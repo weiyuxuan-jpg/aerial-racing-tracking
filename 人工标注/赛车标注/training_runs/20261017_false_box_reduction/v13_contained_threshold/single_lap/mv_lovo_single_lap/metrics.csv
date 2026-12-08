@@ -1,0 +1,11 @@
+video,model,setting,classes,score_threshold,iou,centre_rule_for_small_boxes,frames_scored,true_boxes,predicted_boxes,true_positives,misses,false_boxes,precision,recall,f1,ap,matched_iou_mean,matched_iou_median,false_boxes_per_frame
+素材/航拍单车跑圈素材.mov,model.onnx,car,car,0.6,0.5,True,104,104,191,59,45,132,0.309,0.567,0.4,0.327,0.708,0.721,1.269
+素材/航拍单车跑圈素材.mov,model.onnx,car_strict,car,0.6,0.5,False,104,104,191,59,45,132,0.309,0.567,0.4,0.327,0.708,0.721,1.269
+素材/航拍单车跑圈素材.mov,model.onnx,car_iou03,car,0.6,0.3,True,104,104,191,83,21,108,0.435,0.798,0.563,0.633,0.591,0.575,1.038
+素材/航拍单车跑圈素材.mov,model.onnx,vehicle,"car,truck,bus,motorcycle",0.6,0.5,True,104,104,191,59,45,132,0.309,0.567,0.4,0.327,0.708,0.721,1.269
+素材/航拍单车跑圈素材.mov,model.onnx,car@0.1,car,0.1,0.5,True,104,104,708,62,42,646,0.088,0.596,0.153,0.327,0.702,0.692,6.212
+素材/航拍单车跑圈素材.mov,model.onnx,vehicle@0.1,"car,truck,bus,motorcycle",0.1,0.5,True,104,104,707,62,42,645,0.088,0.596,0.153,0.327,0.702,0.692,6.202
+素材/航拍单车跑圈素材.mov,model.onnx,car@0.2,car,0.2,0.5,True,104,104,540,60,44,480,0.111,0.577,0.186,0.327,0.705,0.707,4.615
+素材/航拍单车跑圈素材.mov,model.onnx,vehicle@0.2,"car,truck,bus,motorcycle",0.2,0.5,True,104,104,540,60,44,480,0.111,0.577,0.186,0.327,0.705,0.707,4.615
+素材/航拍单车跑圈素材.mov,model.onnx,car@0.5,car,0.5,0.5,True,104,104,251,59,45,192,0.235,0.567,0.332,0.327,0.708,0.721,1.846
+素材/航拍单车跑圈素材.mov,model.onnx,vehicle@0.5,"car,truck,bus,motorcycle",0.5,0.5,True,104,104,251,59,45,192,0.235,0.567,0.332,0.327,0.708,0.721,1.846

@@ -1,0 +1,193 @@
+{
+ "backend": "onnx",
+ "model": "人工标注/region_segmentation/training_runs/20261018_first_model/model/model.onnx",
+ "model_sha256": "09349ae9a3f74d3b99abbb4c9fd81b1211d7e879a1bf66769e2c06a6a93242e0",
+ "meta": {
+  "classes": [
+   "track",
+   "runoff_grass",
+   "pit",
+   "parking_paddock",
+   "fixed_scene"
+  ],
+  "input_size": [
+   1024,
+   576
+  ],
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ],
+  "smoke_test": false,
+  "split": {
+   "train": [
+    "single_lap",
+    "overtaking",
+    "truck"
+   ],
+   "val": [
+    "hua2"
+   ],
+   "test": [
+    "shot01",
+    "hua3"
+   ]
+  },
+  "split_file": "人工标注/region_segmentation/splits_proposal.yaml",
+  "train_frames": [
+   [
+    "single_lap",
+    0,
+    "Yuxuan Wei"
+   ],
+   [
+    "single_lap",
+    231,
+    "Yuxuan Wei"
+   ],
+   [
+    "single_lap",
+    1039,
+    "Yuxuan Wei"
+   ],
+   [
+    "single_lap",
+    1963,
+    "Yuxuan Wei"
+   ],
+   [
+    "single_lap",
+    4042,
+    "Yuxuan Wei"
+   ],
+   [
+    "single_lap",
+    6293,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    0,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    288,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    777,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    979,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    2275,
+    "Yuxuan Wei"
+   ],
+   [
+    "overtaking",
+    2332,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    0,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    150,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    240,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    300,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    315,
+    "Yuxuan Wei"
+   ],
+   [
+    "truck",
+    360,
+    "Yuxuan Wei"
+   ]
+  ],
+  "val_frames": [
+   [
+    "hua2",
+    0
+   ],
+   [
+    "hua2",
+    336
+   ],
+   [
+    "hua2",
+    648
+   ],
+   [
+    "hua2",
+    816
+   ],
+   [
+    "hua2",
+    1056
+   ],
+   [
+    "hua2",
+    1104
+   ]
+  ],
+  "refused_frames": 0,
+  "best_val_mean_iou": 0.1725,
+  "best_iter": 250,
+  "iters": 2000,
+  "batch": 8,
+  "lr": 0.001,
+  "seed": 0,
+  "device": "mps",
+  "init_weights": "/Users/yuxuanwei/Desktop/racing detect project/models/yolox_s/yolox_s.pth",
+  "backbone_load": {
+   "loaded": 354,
+   "missing": 0,
+   "unexpected": 0
+  },
+  "software": {
+   "torch": "2.14.1",
+   "opencv": "5.0.0",
+   "python": "3.12.15"
+  }
+ },
+ "frames_segmented": [
+  0,
+  231,
+  1039,
+  1963,
+  4042,
+  6293
+ ],
+ "min_conf": 0.5,
+ "box_point": "bottom_centre (x + w/2, y + h), 5x5 window",
+ "reviewed_masks_only": null,
+ "tables": {}
+}

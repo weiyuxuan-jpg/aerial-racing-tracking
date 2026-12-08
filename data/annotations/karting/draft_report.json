@@ -1,0 +1,192 @@
+[
+ {
+  "time": "2026-10-23T09:22:41-04:00",
+  "step": "propose",
+  "reference": 0,
+  "existing": 0,
+  "added": 12,
+  "ground": "no reviewed region mask under /Users/yuxuanwei/Desktop/racing detect project/人工标注/区域标注/karting: ground not checked",
+  "car_boxes": 24
+ },
+ {
+  "time": "2026-12-07T15:23:29-05:00",
+  "step": "propagate",
+  "redo": false,
+  "frames": [
+   {
+    "frame": 60,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 120,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 180,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 240,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 300,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 360,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 420,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 480,
+    "matched": 26,
+    "rejected": {
+     "weak match": 3,
+     "peak at the edge of the search window": 1
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 26
+   },
+   {
+    "frame": 539,
+    "matched": 19,
+    "rejected": {
+     "weak match": 9,
+     "peak at the edge of the search window": 2
+    },
+    "new": 0,
+    "from_latest": 6,
+    "total": 19
+   },
+   {
+    "frame": 599,
+    "matched": 23,
+    "rejected": {
+     "weak match": 7
+    },
+    "new": 0,
+    "from_latest": 1,
+    "total": 23
+   },
+   {
+    "frame": 659,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 719,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 779,
+    "matched": 28,
+    "rejected": {
+     "weak match": 2
+    },
+    "new": 0,
+    "total": 28
+   },
+   {
+    "frame": 839,
+    "matched": 23,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 6
+    },
+    "new": 0,
+    "total": 23
+   },
+   {
+    "frame": 899,
+    "matched": 29,
+    "rejected": {
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 959,
+    "matched": 23,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 6
+    },
+    "new": 0,
+    "total": 23
+   },
+   {
+    "frame": 1019,
+    "matched": 29,
+    "rejected": {
+     "weak match": 1
+    },
+    "new": 0,
+    "total": 29
+   },
+   {
+    "frame": 1079,
+    "matched": 23,
+    "rejected": {
+     "weak match": 1,
+     "off the homography": 6
+    },
+    "new": 0,
+    "total": 23
+   }
+  ],
+  "provenance": {
+   "ai_draft": 505,
+   "person": 0
+  }
+ }
+]

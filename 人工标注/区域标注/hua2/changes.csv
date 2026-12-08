@@ -1,0 +1,67 @@
+time,frame,who,what
+2026-10-17T23:13:52-04:00,0,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:13:52-04:00,336,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:13:53-04:00,648,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:13:53-04:00,816,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:13:53-04:00,1056,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:13:54-04:00,1104,make_region_templates.py,created (draft_pending_review; 2 draft polygons)
+2026-10-17T23:46:28-04:00,0,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-17T23:46:28-04:00,336,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-17T23:46:29-04:00,648,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-17T23:46:29-04:00,816,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-17T23:46:29-04:00,1056,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-17T23:46:30-04:00,1104,Yuxuan Wei,approved (reviewed) on 2026-10-17
+2026-10-18T00:35:25-04:00,0,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:35:25-04:00,336,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:35:26-04:00,648,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:35:26-04:00,816,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:35:26-04:00,1056,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:35:26-04:00,1104,Claude (on Yuxuan Wei's request),reopened: user (Yuxuan Wei) asked on 2026-10-18 for a full-frame region draft like the other videos; reviewed 2026-10-17 polygons are kept on top; needs review again
+2026-10-18T00:37:22-04:00,0,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T00:37:23-04:00,336,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T00:37:24-04:00,648,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T00:37:24-04:00,816,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T00:37:25-04:00,1056,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T00:37:25-04:00,1104,Claude (AI draft),AI draft: 7 polygons (draft_pending_review)
+2026-10-18T01:19:28-04:00,0,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:29-04:00,336,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:29-04:00,648,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:30-04:00,816,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:30-04:00,1056,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:31-04:00,1104,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:46-04:00,0,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:46-04:00,336,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:47-04:00,648,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:47-04:00,816,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:48-04:00,1056,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:19:49-04:00,1104,Claude (AI draft),AI draft: 8 polygons (draft_pending_review)
+2026-10-18T01:24:40-04:00,0,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T01:24:41-04:00,336,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T01:24:41-04:00,648,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T01:24:42-04:00,816,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T01:24:42-04:00,1056,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T01:24:43-04:00,1104,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T16:53:18-04:00,0,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1750249 px); draft_pending_review
+2026-10-18T16:53:19-04:00,336,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1747714 px); draft_pending_review
+2026-10-18T16:53:20-04:00,648,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1755878 px); draft_pending_review
+2026-10-18T16:53:20-04:00,816,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1764106 px); draft_pending_review
+2026-10-18T16:53:21-04:00,1056,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1739858 px); draft_pending_review
+2026-10-18T16:53:21-04:00,1104,Claude (AI revision),reopened; buildings parking_paddock -> fixed_scene (1752220 px); draft_pending_review
+2026-10-18T17:41:32-04:00,0,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:41:33-04:00,336,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:41:33-04:00,648,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:41:34-04:00,816,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:41:35-04:00,1056,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:41:35-04:00,1104,Yuxuan Wei,approved (reviewed) on 2026-10-18
+2026-10-18T17:47:37-04:00,0,Claude (applying the user's decision),reopened; applied user decision: {'parking_paddock->pit': 759709}
+2026-10-18T17:47:38-04:00,0,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"
+2026-10-18T17:47:38-04:00,336,Claude (applying the user's decision),"reopened; applied user decision: {'parking_paddock->pit': 750635, 'uncertain->pit': 8779}"
+2026-10-18T17:47:39-04:00,336,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"
+2026-10-18T17:47:39-04:00,648,Claude (applying the user's decision),"reopened; applied user decision: {'parking_paddock->pit': 727842, 'uncertain->pit': 25920}"
+2026-10-18T17:47:40-04:00,648,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"
+2026-10-18T17:47:41-04:00,816,Claude (applying the user's decision),"reopened; applied user decision: {'parking_paddock->pit': 707199, 'uncertain->pit': 35936}"
+2026-10-18T17:47:41-04:00,816,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"
+2026-10-18T17:47:42-04:00,1056,Claude (applying the user's decision),"reopened; applied user decision: {'parking_paddock->pit': 751292, 'uncertain->pit': 13134}"
+2026-10-18T17:47:42-04:00,1056,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"
+2026-10-18T17:47:43-04:00,1104,Claude (applying the user's decision),"reopened; applied user decision: {'parking_paddock->pit': 727217, 'uncertain->pit': 21119}"
+2026-10-18T17:47:43-04:00,1104,Yuxuan Wei,"approved (reviewed) on 2026-10-18: classes decided by the user in chat 2026-10-18 (E track, B pit, left plaza of C pit); applied by Claude at the user's request and recorded as reviewed on the user's instruction"

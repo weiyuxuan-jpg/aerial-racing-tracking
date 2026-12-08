@@ -1,0 +1,179 @@
+{
+ "video": "素材/航拍赛道与停车场赛车.mp4",
+ "frame": 930,
+ "image": "人工标注/赛车标注/航拍赛道与停车场赛车/frames/000930.jpg",
+ "width": 1280,
+ "height": 720,
+ "status": "draft_pending_review",
+ "shapes": [
+  {
+   "label": "uncertain",
+   "points": [
+    [
+     0.0,
+     719.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1279.0,
+     0.0
+    ],
+    [
+     1279.0,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "base: area beyond the right outer wall (grass between wall and stands, paths), hedge line and crop field at the bottom"
+  },
+  {
+   "label": "runoff_grass",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     1081.0,
+     0.0
+    ],
+    [
+     1058.5,
+     315.8
+    ],
+    [
+     0.0,
+     277.7
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "grass and dirt outside the oval and around the bottom turn, inside the outer barriers"
+  },
+  {
+   "label": "track",
+   "points": [
+    [
+     298.0,
+     0.0
+    ],
+    [
+     342.0,
+     44.3
+    ],
+    [
+     457.4,
+     108.3
+    ],
+    [
+     578.5,
+     127.7
+    ],
+    [
+     700.5,
+     116.9
+    ],
+    [
+     824.5,
+     73.7
+    ],
+    [
+     913.6,
+     4.7
+    ],
+    [
+     916.8,
+     0.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "oval: left straight, bottom turn and right straight, from the outer edge to the inner wall / pit-road line"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1070.6,
+     0.0
+    ],
+    [
+     1089.9,
+     0.0
+    ],
+    [
+     1080.2,
+     10.5
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre barriers at the end of the right straight"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     1066.2,
+     0.0
+    ],
+    [
+     1105.7,
+     0.0
+    ],
+    [
+     1087.9,
+     243.1
+    ],
+    [
+     1049.3,
+     241.7
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "tyre wall along the path (bottom right)"
+  },
+  {
+   "label": "fixed_scene",
+   "points": [
+    [
+     928.3,
+     719.0
+    ],
+    [
+     951.5,
+     339.3
+    ],
+    [
+     1279.0,
+     338.0
+    ],
+    [
+     1279.0,
+     719.0
+    ]
+   ],
+   "source": "ai_draft:claude_manual_polygons",
+   "note": "trees (bottom right)"
+  }
+ ],
+ "annotator": "",
+ "reviewer": "",
+ "reviewed_at": "",
+ "mask_sha256": "",
+ "history": [
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "empty template"
+  },
+  {
+   "time": "2026-10-18T21:55:57-04:00",
+   "who": "Claude (AI draft)",
+   "what": "6 AI draft polygons (draft_pending_review); not reviewed"
+  }
+ ],
+ "selection_reason": "most different view so far (thumbnail distance 1690)",
+ "annotation_status": "AI draft / 待用户审核",
+ "draft_source": "AI draft polygons drawn by Claude (hand polygons in frame 0 coordinates mapped by the SIFT homography chain); no segmentation model; needs human review"
+}

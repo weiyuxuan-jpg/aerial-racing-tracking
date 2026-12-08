@@ -1,0 +1,7 @@
+stop_id,start_s,end_s,context,in_pit_or_grid,annotator,checked_by,notes
+s_c01,0.0,6.006,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)
+s_c02,0.0,7.007,neutralisation,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)
+s_c03,0.0,9.009,congestion,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)
+s_c04,0.0,9.009,congestion,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)
+s_c05,0.0,10.01,congestion,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)
+s_c06,0.0,11.011,congestion,1,AI candidate (scripts/stop_candidates.py),Yuxuan Wei,times from sampled frames (one sample interval); time base 素材/航拍赛道与停车场赛车.mp4; region unknown (no reviewed region mask)

@@ -1,0 +1,80 @@
+{
+ "mask": "data/reference/overtaking_overlay_mask.png",
+ "video": "data/raw/overtaking.mp4",
+ "video_note": "analysis copy of 素材/航拍超车素材.mov made by scripts/make_analysis_copy.py --crop-y 162 1816 --source-fps 30 (docs/shot_check_20261019.md); coordinates are pixels of this copy",
+ "size": [
+  2940,
+  1654
+ ],
+ "frames": 1149,
+ "convention": "255 = usable background, 0 = overlay (excluded from registration); one static mask for every frame",
+ "regions": [
+  {
+   "name": "top_right_logos_and_race_clock",
+   "box": [
+    2332,
+    16,
+    561,
+    301
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "source": "prepare_video.py overlay candidate (confidence 1.0, outputs/prepare/overtaking_check/report.md); checked on 8 sampled frames"
+  },
+  {
+   "name": "bottom_right_bilibili_watermark",
+   "box": [
+    2379,
+    1460,
+    547,
+    180
+   ],
+   "pad_px": 16,
+   "frames": "all",
+   "source": "prepare_video.py overlay candidate (confidence 1.0); checked on 8 sampled frames"
+  },
+  {
+   "name": "top_left_uploader_avatar_follow_button",
+   "box": [
+    0,
+    0,
+    270,
+    125
+   ],
+   "pad_px": 0,
+   "frames": "about 0-16 (player UI, gone by frame 18)",
+   "source": "added 2026-10-19 after looking at frames 0, 10, 14, 18 (button at x 15-245, y 20-105)"
+  },
+  {
+   "name": "bottom_player_progress_bar",
+   "box": [
+    0,
+    1580,
+    2940,
+    40
+   ],
+   "pad_px": 0,
+   "frames": "about 0-12 (player UI, gone by frame 14)",
+   "source": "added 2026-10-19: horizontal edges at rows 1592-1601 on frames 0 and 8, none on 14"
+  },
+  {
+   "name": "bottom_player_control_strip",
+   "box": [
+    900,
+    1636,
+    1080,
+    18
+   ],
+   "pad_px": 0,
+   "frames": "about 0-16 (player UI, gone by frame 20)",
+   "source": "added 2026-10-19 after the first preview: a rounded control strip at rows 1646-1654, x 920-1950 on frames 6-14, cut by the analysis copy's crop"
+  }
+ ],
+ "excluded_fraction": 0.0959,
+ "mask_sha256": "af5ec6a1baa497b16a8a10af96c7adb11ef92188064ba272e7037a229998b8a4",
+ "created": "2026-10-19",
+ "created_by": "Claude (AI) from sampled frames",
+ "review": "confirmed by the user (Yuxuan Wei) on 2026-10-20 after looking at outputs/overlay_masks/overtaking/preview.jpg (task A-2; the draft there agrees with this mask) and outputs/feasibility/overtaking_masked/mask_preview.jpg (task 0-2)",
+ "preview": "outputs/feasibility/overtaking_masked/mask_preview.jpg",
+ "status": "confirmed"
+}
