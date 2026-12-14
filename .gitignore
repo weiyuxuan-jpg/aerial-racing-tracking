@@ -42,3 +42,7 @@ models/
 # Training environment and third-party training code (downloaded, never committed)
 .venv-train/
 third_party/
+
+# Submission copies (videos and the deck with footage frames)
+提交文件夹/
+期末报告提交文件夹/

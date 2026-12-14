@@ -16,8 +16,8 @@ The detailed working guide is in Chinese: [README.zh-CN.md](README.zh-CN.md). Mo
 
 | Stage | Method | Code |
 |---|---|---|
-| A. Registration | Grid-bucketed Shi–Tomasi corners and pyramidal KLT with a forward–backward check. A RANSAC homography is refined by least squares, with broadcast overlays masked. There are four conditions: C0 no compensation, C1 frame-to-frame chaining, C2 adaptive keyframe chaining, C3 direct anchoring to the reference frame | `src/aerialrace/registration/` |
-| B. Reference and units | Reference-frame pixels and car lengths; the ground point is the box centre. There is no metric calibration | `src/aerialrace/reference/` |
+| A. Registration | Grid-bucketed Shi–Tomasi corners and pyramidal KLT with a forward–backward check. A RANSAC homography is refined by least squares, with broadcast overlays masked. There are four conditions: C0 no compensation, C1 frame-to-frame chaining, C2 keyframe chaining (a keyframe every 2 s), C3 direct anchoring to the reference frame | `src/aerialrace/registration/` |
+| B. Reference and units | Reference-frame pixels and car sizes (sqrt(w·h) of the initial box, shorter than a car length); the ground point is the box centre. There is no metric calibration | `src/aerialrace/reference/` |
 | C. Tracking | CSRT guided by the background, with a health monitor and automatic re-acquisition. Smoothing uses a constant-velocity Kalman filter (Mahalanobis gate) and an RTS smoother | `src/aerialrace/tracking/`, `src/aerialrace/pipeline/stage_c.py` |
 | D. Stop candidates | A stop is flagged when the speed stays below α × the preceding speed for at least T_d. Stops are matched one to one at a temporal IoU of at least 0.3 | `src/aerialrace/events/`, `src/aerialrace/pipeline/stage_d.py` |
 
@@ -59,8 +59,8 @@ table and the command that makes it.
 
   ![RQ1 on real shots](docs/figures/rq1_real_landmarks.png)
 - **RQ2, position:**
-  - The median position error falls from 2–3 car lengths (C0) to 0.35 car lengths (C2) on full-size
-    shots with camera motion.
+  - The median position error falls from 2.2–3.1 car sizes (C0) to 0.29–0.36 car sizes (C2) on
+    full-size shots with camera motion (a car size is sqrt(w·h) of the initial box).
   - With the annotated ground point, registration alone is 0.66 px on shot01 under C2, against 13.1 px
     for the full pipeline. What remains is tracking and the ground-point proxy.
 

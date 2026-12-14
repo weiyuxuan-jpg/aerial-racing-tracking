@@ -182,7 +182,7 @@ def rq2_real() -> None:
             for _, r in df.iterrows()}  # fmt: skip
     fig, ax = plt.subplots(figsize=(10, 5.2))
     _grouped(ax, labels, vals)
-    ax.set_ylabel("median position error (car lengths, log)")
+    ax.set_ylabel("median position error (car sizes = √ of box area, log)")
     ax.set_title("RQ2 real: target-car position error against tyre points")
     ax.legend(ncol=4, loc="lower left", bbox_to_anchor=(0.0, 1.0), fontsize=10)
     ax.set_title(ax.get_title(loc="left"), pad=30)

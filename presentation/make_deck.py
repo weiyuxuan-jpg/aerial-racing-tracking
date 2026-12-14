@@ -27,7 +27,9 @@ FIG = {
     "traj": ROOT / "outputs/real/shot01/trajectory_frame0.png",
     "review": ASSETS / "review_frame278.jpg",
     "poster": ASSETS / "live_demo_poster.jpg",
-    "demo": OUT / "live_demo_20261208_0936.mov",
+    # The 2000x1238 variable-frame-rate .mov re-encoded to 1080p, 30 fps H.264 MP4 (no cuts): plays
+    # in PowerPoint on Windows as well, and shrinks the deck from 180 MB to about 20 MB.
+    "demo": OUT / "live_demo_20261208_0936.mp4",
     "rq1": OUT / "rq1_real_landmarks.png",
     "rq2": OUT / "rq2_real_position.png",
     "rq4": OUT / "rq4_signal_auc.png",
@@ -60,16 +62,17 @@ THEME = {
 }
 FONT = "Arial"
 TEAM = ("Yuxuan Wei", "Tong Xiaoxing")  # Tong Xiaoxing = 童晓星
-ROLES = ("Code, data and experiments", "Slides, recording, checks")
+ROLES = ("Code, data and experiments", "Presentation lead")
 # Slide 1 intro lines per member: degree and program, societies, interests. None keeps the yellow
-# placeholders; Tong Xiaoxing fills in their own (Yuxuan Wei's were given on 2026-12-08).
+# placeholders. Yuxuan Wei's were given on 2026-12-08. Tong Xiaoxing's role and lines are copied
+# from slide 1 of the team's recorded video (2026-12-08), as Tong Xiaoxing edited it in PowerPoint.
 INTROS = (
     (
         "MS student, Electrical and Computer Engineering",
         "Member of the Badminton Club",
         "Interests: fitness, badminton",
     ),
-    None,
+    ("Slides, narration and editing", "Annotation checks and figures"),
 )
 INTRO_PLACEHOLDERS = ("[Degree and program]", "[Societies or clubs, if any]", "[Special interests]")
 # The public repository (a curated snapshot, tools/publish_snapshot.py), linked on slides 1 and 14.
@@ -282,11 +285,11 @@ def slide_title() -> Slide:
     s.notes = (
         "[about 0:45]\nHello, I'm Yuxuan Wei, a master's student in Electrical and Computer "
         "Engineering at Northeastern. I'm a member of the badminton club, and I enjoy fitness "
-        "and badminton. [Tong Xiaoxing: one sentence on your degree and program, any "
-        "societies, and your interests.]\nOur EECE 5639 project tracks race cars in aerial "
-        "footage when the camera itself moves. The picture shows the core problem: measured "
-        "in the image, the car seems to cut across the grass; once we compensate for the "
-        "camera motion, the same car follows the track."
+        "and badminton. I'm Tong Xiaoxing, the presentation lead, responsible for the slides, "
+        "narration and editing, and for annotation checks and figures.\nOur EECE 5639 project "
+        "tracks race cars in aerial footage when the camera itself moves. The picture shows "
+        "the core problem: measured in the image, the car seems to cut across the grass; once "
+        "we compensate for the camera motion, the same car follows the track."
     )
     return s
 
@@ -664,7 +667,7 @@ def slide_approach() -> Slide:
         (
             "B",
             "Reference and units",
-            "Reference-frame pixels and car lengths; ground point = box centre",
+            "Reference-frame pixels and car sizes; ground point = box centre",
         ),
         ("C", "Tracking", "CSRT with a health monitor; Kalman filter + RTS smoother"),
         ("D", "Stop candidates", "Speed below α × previous speed for ≥ T_d; one-to-one matching"),
@@ -747,7 +750,8 @@ def slide_approach() -> Slide:
         "[about 0:50]\nThe pipeline has four stages. A registers every frame to a reference "
         "frame under four conditions: C0 no compensation, C1 frame-to-frame chaining, C2 "
         "keyframe chaining, and C3 direct anchoring. B measures in reference-frame pixels and "
-        "car lengths. C tracks the car with CSRT and smooths it with a Kalman filter and an "
+        "car sizes, the square root of the first box's area. C tracks the car with CSRT and "
+        "smooths it with a Kalman filter and an "
         "RTS smoother. D flags a stop when the speed stays below a fraction of its previous "
         "value.\nWe built it in three levels. Level 1 ran end to end on synthetic data and "
         "checked six real shots. Level 2 answers the four research questions. Level 3 was only "
@@ -766,7 +770,7 @@ def slide_algorithms() -> Slide:
             "Grid-bucketed Shi–Tomasi corners, pyramidal KLT with a forward–backward check",
         ],
         ["Model", "RANSAC homography + least-squares refinement; broadcast overlays masked"],
-        ["Chaining", "C1 frame-to-frame · C2 adaptive keyframes · C3 direct to the reference"],
+        ["Chaining", "C1 frame-to-frame · C2 keyframes every 2 s · C3 direct to the reference"],
         [
             "Tracking",
             "CSRT guided by the background, with a health monitor and automatic re-acquisition",
@@ -1071,7 +1075,8 @@ def slide_rq2_rq3() -> Slide:
         1.45,
         5.18,
         "2–3 → 0.35",
-        "car lengths: median position error, C0 → C2, on full-size shots with camera motion",
+        "car sizes (√ of box area): median position error, C0 → C2, full-size shots with "
+        "camera motion",
         size=40,
     )
     stat(
@@ -1104,8 +1109,8 @@ def slide_rq2_rq3() -> Slide:
     )
     s.notes = (
         "[about 0:50]\nRQ2: how much does compensation reduce position error? Against annotated "
-        "tyre-contact points, the median error drops from two to three car lengths without "
-        "compensation to about a third of a car length with keyframe chaining. The rest is not "
+        "tyre-contact points, the median error drops from two to three car sizes without "
+        "compensation to about a third of a car size with keyframe chaining. The rest is not "
         "registration: with the annotated ground point, registration alone is 0.66 pixels on "
         "shot01, against 13 pixels for the full pipeline.\nRQ3, stops: without compensation "
         "none of the 44 synthetic stops is found, because the camera stops with the car. With "
@@ -1211,7 +1216,7 @@ def slide_takeaways() -> Slide:
         ),
         (
             "Compensate before you measure",
-            "Position error falls from 2–3 car lengths to about a third of one; the rest is "
+            "Position error falls from 2–3 car sizes to about a third of one; the rest is "
             "tracking, not registration.",
         ),
         (
@@ -1249,7 +1254,7 @@ def slide_takeaways() -> Slide:
                 "a person",
                 "Few test shots: 2 full-size (one at the dev venue, IMS) and 1 kart",
                 "No scorable real stops: RQ3's main result is synthetic",
-                "No metric calibration: speeds in reference px/s and car lengths",
+                "No metric calibration: speeds in reference px/s and car sizes",
                 "Planar ground: parallax is measured, not modelled",
             ]
         ],
@@ -1259,7 +1264,7 @@ def slide_takeaways() -> Slide:
         "Four take-home points. One: anchor or use keyframes; frame-to-frame chaining drifts by 3 "
         "to 87 pixels on "
         "real shots. Two: compensate before you measure; position error falls to about a third of "
-        "a car length, "
+        "a car size, "
         "and what remains is tracking. Three: without compensation, stops in follow shots simply "
         "vanish. Four: "
         "the keyframe-chain residual is a useful early warning.\n"

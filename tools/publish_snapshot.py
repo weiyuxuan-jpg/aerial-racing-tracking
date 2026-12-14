@@ -26,6 +26,8 @@ EXCLUDE = {
     "课程文档/": "course documents: the proposal PDFs carry a personal e-mail address",
     "人工标注/整理记录_20261018/": "bookkeeping of the 2026-10-18 file move (old paths, hashes)",
     "presentation/README.md": "the slide team's working notes; make_deck.py builds the deck",
+    "presentation/make_package.py": "the presenter handover guide: internal team notes, as in "
+    "presentation/README.md",
 }
 # Per-box prediction dumps of the Level 3 detector experiments; their reports and summaries stay.
 DUMP_DIR = re.compile(r"^人工标注/.*/(training_runs|evaluations|race_area)/")
